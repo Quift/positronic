@@ -1,0 +1,156 @@
+{
+  "slug": "google-gemini-4-kodstold-8k",
+  "led": "makt",
+  "profiler": [
+    "google-deepmind"
+  ],
+  "etikett": "AI-säkerhet",
+  "rubrik": "Google bekräftar kodstöld från Gemini 4 – tiger om modellvikterna",
+  "ingress": "Under julhelgen bröt sig en angripare in i en av Googles testmiljöer och kom över kopior av kod från Gemini 4 Hydrogen och Gemini 4 Carbon. Moderbolaget Alphabet klassar intrånget som en väsentlig cybersäkerhetsincident i en SEC-anmälan, men varken bloggposten eller börsrapporten säger om modellernas vikter påverkades. Enligt Google finns inga tecken på att kund-, användar- eller träningsdata nåddes.",
+  "publicerad": "2026-12-30",
+  "uppdaterad": "2026-12-30",
+  "kort": "Alphabet kallar julintrånget väsentligt men undviker ordet modellvikter.",
+  "instrument": {
+    "typ": "flode",
+    "titel": "Vad Google bekräftar – och vad som saknas i beskedet",
+    "ingress": "Genomgång av Googles bloggpost och Alphabets Form 8-K från 29 december 2026.",
+    "steg": [
+      {
+        "nr": "01",
+        "namn": "Intrång",
+        "varde": "24–25 dec",
+        "text": "En angripare utnyttjade en sårbarhet kopplad till en anställds inloggningsuppgifter för att ta sig in i en fristående molnbaserad testmiljö.",
+        "belagg": "g4-datum-miljo"
+      },
+      {
+        "nr": "02",
+        "namn": "Bekräftad stöld",
+        "varde": "Kodkopior",
+        "text": "Kopior av kod från versioner av de publika modellerna Gemini 4 Hydrogen och Gemini 4 Carbon exfiltrerades.",
+        "belagg": "g4-kodkopior"
+      },
+      {
+        "nr": "03",
+        "namn": "Utelämnad uppgift",
+        "varde": "Oklart",
+        "text": "Google har inte uppgett om modellvikter – de tränade parametrarna – påverkades; ordet saknas även i Alphabets Form 8-K.",
+        "belagg": "g4-cs-vikter"
+      },
+      {
+        "nr": "04",
+        "namn": "Avgränsning",
+        "varde": "Enligt Google",
+        "text": "Åtkomsten blockerades. Inga tecken finns på manipulation, insiderinblandning eller åtkomst till kund-, användar- eller träningsdata.",
+        "belagg": "g4-ingen-kunddata"
+      }
+    ],
+    "not": "Sammanställt från Googles bloggpost och Alphabets SEC-rapport (Form 8-K, Item 1.05). Uppgifterna om avgränsning är bolagets egna."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "Intrånget skedde den [[24 och 25 december 2026|g4-datum-miljo]] i en fristående molnbaserad testmiljö där Google körde Gemini-modeller. Via en sårbarhet kopplad till en anställds inloggningsuppgifter lyckades en angripare komma över [[kopior av kod från Gemini 4 Hydrogen och Gemini 4 Carbon|g4-kodkopior]], två modeller som lanserades publikt i november."
+    },
+    {
+      "typ": "text",
+      "text": "Google uppger att säkerhetsteamen [[blockerade angriparens åtkomst|g4-blockerad]] och att man nu samarbetar med [[brottsbekämpande myndigheter|g4-polis]]. Enligt bolaget finns det [[inga tecken på manipulation eller obehörig åtkomst till kund-, användar- eller träningsdata|g4-ingen-kunddata]], och inte heller några indikationer på att [[kommande, ännu inte lanserade modeller|g4-inga-andra]] påverkats."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Börsanmälan skruvar upp tyngden"
+    },
+    {
+      "typ": "text",
+      "text": "Samma dag som bloggposten lämnade moderbolaget Alphabet in en Form 8-K till den amerikanska finansinspektionen SEC under [[Item 1.05, väsentliga cybersäkerhetsincidenter|g4-sec-klassning]]. Rapporten undertecknades den [[29 december av bolagssekreteraren Kent Walker|g4-sec-signatur]] och upprepar samma formulering ordagrant: kopior av kod från versioner av två allmänt tillgängliga modeller."
+    },
+    {
+      "typ": "text",
+      "text": "Ordet modellvikter förekommer inte i någon av texterna, och inte heller ordet parametrar. Det är just tystnaden som fått säkerhetsforskare att reagera. Som [[Computer Sweden konstaterar|g4-cs-vikter]] har Google inte klargjort om själva vikterna påverkades. [[Helen Toner vid tankesmedjan CSET kräver svar direkt|g4-toner-klarhet]] och menar att den nuvarande formuleringen får det att låta som om vikterna kan ha stulits – något som i så fall vore det första kända fallet hos ett ledande AI-bolag."
+    },
+    {
+      "typ": "varning",
+      "rubrik": "Kod är inte samma sak som modellvikter",
+      "text": "Viss teknikpress har dragit längre slutsatser än källorna täcker. [[Tom's Hardware skriver att publika modellvikter är opåverkade|g4-th-overtolkning]], men varken Googles bloggpost eller Alphabets Form 8-K nämner modellvikter. Till Reuters påpekar [[Juan Andres Guerrero-Saade vid säkerhetsbolaget SentinelOne|g4-guerrero-saade]] att intrånget inte vore lika oroande om ”modellkod” bara avser inferensstacken eller omkringliggande system – men att det rör sig om en helt annan allvarsnivå om formuleringen döljer stulna modellvikter."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Därför spelar Gemini 4 Carbon roll"
+    },
+    {
+      "typ": "text",
+      "text": "Skillnaden mellan kod och vikter är avgörande för riskbilden. Google beskriver Gemini 4 Carbon som sin [[mest kapabla resonemangsmodell|g4-carbon-beskrivning]], och innan den släpptes brett gav bolaget tillgång till den via [[Fairwind-programmet för utvalda cybersäkerhetsförsvarare|g4-carbon-lancering]]. Programmet syftar till att sätta Googles starkaste cybermodeller i händerna på [[betrodda försvarare som skyddar kritisk infrastruktur|g4-fairwind]]."
+    },
+    {
+      "typ": "text",
+      "text": "I Googles egna simulerade tester blockerade Carbon [[99 procent av attackkedjorna|g4-carbon-cyber-test]] från en adaptiv red-teaming-agent. Med stulna vikter skulle en aktör kunna köra modellen utanför Googles kontroll och ta bort sådana spärrar, utan att först behöva destillera svar genom stora volymer API-anrop. Google konstaterar självt att man ser en rad försök att [[komma åt, destillera eller exfiltrera AI-modellkod|g4-branschtrend]] från både Google och andra AI-bolag, och hänvisar till [[SAIF-ramverket och antidestilleringsåtgärder|g4-saif]] som sitt motmedel."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Vad svenska företag bör ta med sig"
+    },
+    {
+      "typ": "text",
+      "text": "Utifrån det Google har redovisat pekar inget på att europeiska kunders personuppgifter eller prompter läckte – det handlar i nuläget alltså inte om en bekräftad GDPR-incident för svenska användare. Däremot testar händelsen förtroendet för själva molnplattformen. [[Dino Dai Zovi, säkerhetschef på betalbolaget Adyen|g4-daizovi]], påpekar att troligen ingen organisation driver Google Cloud säkrare än Google självt. Om en sårbarhet kopplad till en enskild anställds inloggningsuppgifter räcker för att nå en testmiljö med spetsmodeller höjer det ribban för hur svenska bolag och myndigheter måste isolera egna utvecklings- och testmiljöer, rotera nycklar och skilja på produktion och experiment."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Tidslinje och reaktioner",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "10 november 2026",
+        "rubrik": "Gemini 4 Carbon släpps brett",
+        "text": "Modellen görs tillgänglig publikt efter [[två veckor i Fairwind-programmet|g4-carbon-lancering]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "12 november 2026",
+        "rubrik": "Gemini 4 Hydrogen dokumenteras",
+        "text": "Google DeepMind publicerar [[modellkortet för Hydrogen|g4-hydrogen-kort]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "24–25 december 2026",
+        "rubrik": "Intrång i testmiljö",
+        "text": "En angripare utnyttjar en sårbarhet kopplad till en anställds inloggningsuppgifter och tar [[kodkopior från två Gemini 4-modeller|g4-kodkopior]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "29 december 2026",
+        "rubrik": "Google och Alphabet går ut",
+        "text": "Bloggposten publiceras samtidigt som Alphabet lämnar in [[Form 8-K under Item 1.05|g4-sec-klassning]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "30 december 2026",
+        "belagg": "g4-toner-klarhet"
+      },
+      {
+        "slag": "rost",
+        "datum": "30 december 2026",
+        "belagg": "g4-toner-race"
+      },
+      {
+        "slag": "rost",
+        "datum": "30 december 2026",
+        "belagg": "g4-daizovi"
+      }
+    ]
+  },
+  "fragor": [
+    "Ingick modellvikterna för Gemini 4 Carbon eller Hydrogen i det material som exfiltrerades, eller enbart inferens- och kringkod?",
+    "Vem låg bakom intrånget och hur länge var angriparen inne i testmiljön innan åtkomsten blockerades?",
+    "Varför räckte en anställds inloggningsuppgifter för att nå en miljö med versioner av två av Googles främsta publika modeller?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2026-12-30",
+      "text": "Rättad före publicering: SentinelOne-forskaren Juan Andres Guerrero-Saade namngavs och citerades via Reuters i stället för som anonym källa via Tom's Hardware; formuleringar om intrångsväg, dataläcka, Fairwind, SAIF och API-volym preciserades."
+    },
+    {
+      "datum": "2026-12-30",
+      "text": "Första versionen publicerad utifrån Googles bloggpost, Alphabets Form 8-K och expertkommentarer."
+    }
+  ]
+}

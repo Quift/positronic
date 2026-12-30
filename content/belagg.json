@@ -292,5 +292,194 @@
     "text": "Kraften som bokas utanför räkningen är också växande förbrukning, på en annan väg.",
     "original": "This is load growth arriving by another route",
     "kontrollerad": "2026-12-30"
+  },
+  "g4-datum-miljo": {
+    "kalla": "g4-google-blog",
+    "vem": "Heather Adkins och Chris Betz, Google Cloud",
+    "text": "Intrånget inträffade 24 och 25 december 2026 i en fristående molnbaserad testmiljö för Gemini-modeller.",
+    "original": "On December 24 and 25, 2026, Google experienced a cyber intrusion into a standalone cloud testing environment hosting Gemini models.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-kodkopior": {
+    "kalla": "g4-google-blog",
+    "vem": "Heather Adkins och Chris Betz, Google Cloud",
+    "text": "Angriparen utnyttjade en sårbarhet kopplad till en anställds inloggningsuppgifter och kom över kopior av kod från versioner av Gemini 4 Hydrogen och Gemini 4 Carbon.",
+    "original": "The attacker exploited a vulnerability involving an employee credential to obtain copies of code from versions of two widely available AI models — Gemini 4 Hydrogen and Gemini 4 Carbon.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-blockerad": {
+    "kalla": "g4-google-blog",
+    "vem": "Heather Adkins och Chris Betz, Google Cloud",
+    "text": "Googles säkerhetsteam blockerade angriparens åtkomst till testmiljön.",
+    "original": "Our security teams blocked the attacker’s access to the testing environment.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-ingen-kunddata": {
+    "kalla": "g4-google-blog",
+    "vem": "Heather Adkins och Chris Betz, Google Cloud",
+    "text": "Google ser inga tecken på manipulation av modeller, insiderinblandning eller obehörig åtkomst till kund-, användar- eller träningsdata.",
+    "original": "There are no signs of model tampering, insider involvement, or unauthorized access to customer, user, or training data.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-inga-andra": {
+    "kalla": "g4-google-blog",
+    "vem": "Heather Adkins och Chris Betz, Google Cloud",
+    "text": "Google har inte sett några indikationer på att angriparen kom åt andra modeller, inklusive ännu inte lanserade nästa generations modeller.",
+    "original": "We have seen no indication that the perpetrator accessed our other models — including our unreleased, next-generation offerings.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-branschtrend": {
+    "kalla": "g4-google-blog",
+    "vem": "Heather Adkins och Chris Betz, Google Cloud",
+    "text": "Google uppger att man ser flera försök att komma åt, destillera eller exfiltrera kod för AI-modeller från både Google och andra AI-bolag.",
+    "original": "More broadly, we have seen a number of attempts to access, distill, or exfiltrate code of AI models from Google and other AI companies.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-saif": {
+    "kalla": "g4-google-blog",
+    "vem": "Heather Adkins och Chris Betz, Google Cloud",
+    "text": "Google kombinerar automatiserad upptäckt, antidestilleringsåtgärder och snabb kontospärrning med säkerhetsramverket SAIF.",
+    "original": "we combine automated detection, anti-distillation sampling, and rapid account enforcement with the layered controls of Google’s Secure AI Framework (SAIF).",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-polis": {
+    "kalla": "g4-google-blog",
+    "vem": "Heather Adkins och Chris Betz, Google Cloud",
+    "text": "Google samarbetar med brottsbekämpande myndigheter för att utreda incidenten och identifiera angriparen.",
+    "original": "We are working with law enforcement to investigate the incident and identify the attacker.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-sec-klassning": {
+    "kalla": "g4-alphabet-8k",
+    "vem": "Alphabet Inc., Form 8-K till SEC",
+    "text": "Alphabet rapporterade intrånget under Item 1.05 i Form 8-K, avsnittet för väsentliga cybersäkerhetsincidenter.",
+    "original": "Item 1.05. Material Cybersecurity Incidents.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-sec-signatur": {
+    "kalla": "g4-alphabet-8k",
+    "vem": "Alphabet Inc., Form 8-K till SEC",
+    "text": "Rapporten undertecknades 29 december 2026 av Alphabets bolagssekreterare Kent Walker.",
+    "original": "Date: December 29, 2026 /s/ KENT WALKER Kent Walker Corporate Secretary",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-alphabet-nasdaq": {
+    "kalla": "g4-alphabet-8k",
+    "vem": "Alphabet Inc., Form 8-K till SEC",
+    "text": "Alphabet är börsnoterat på Nasdaq Global Select Market med stamaktier av klass A (GOOGL) och klass C (GOOG).",
+    "original": "Class A Common Stock, $0.001 par value GOOGL Nasdaq Stock Market LLC (Nasdaq Global Select Market) Class C Capital Stock, $0.001 par value GOOG Nasdaq Stock Market LLC (Nasdaq Global Select Market)",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-toner-klarhet": {
+    "kalla": "g4-simon-toner",
+    "vem": "Helen Toner, CSET, återgiven av Simon Willison",
+    "text": "Helen Toner uppmanar Google att omedelbart klargöra om modellvikterna inte stals, och påpekar att nuvarande formulering får det att låta som om de kan ha tagits – vilket vore det första kända fallet hos ett ledande AI-bolag.",
+    "original": "If Google's model weights were not stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI company.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-toner-race": {
+    "kalla": "g4-fortune",
+    "vem": "Helen Toner, CSET, i inlägg på X återgivet av Fortune",
+    "text": "Toner beskriver risken att motståndare kan stjäla spetsmodeller rakt av som ett gapande hål i kapplöpningsstrategin mot Kina, och säger att det vore mycket dåliga nyheter om det drabbat Google.",
+    "original": "The possibility that adversaries (eg China) could wholesale exfiltrate cutting edge AI models has always been a gaping hole in the ‘race as fast as possible to stay ahead of China’ plan,",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-daizovi": {
+    "kalla": "g4-fortune",
+    "vem": "Dino Dai Zovi, säkerhetschef på Adyen, återgiven av Fortune",
+    "text": "Adyens säkerhetschef skriver att ingen organisation troligen konfigurerar och driver Google Cloud säkrare än Google självt, och ifrågasätter om någon annan kan skydda lika känsliga tillgångar där.",
+    "original": "there is probably no organization that configures and uses Google Cloud more securely than Google. If they weren’t able to adequately protect such a high-value asset on [Google Cloud Platform], then I’m not sure any other organization on the planet can right now.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-cs-vikter": {
+    "kalla": "g4-computersweden",
+    "vem": "Computer Sweden",
+    "text": "Computer Sweden konstaterar i sin rapportering att Google inte har sagt om även modellvikter påverkats.",
+    "original": "Google har inte sagt ifall även modellvikter påverkats.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-th-overtolkning": {
+    "kalla": "g4-tomshardware",
+    "vem": "Tom's Hardware",
+    "text": "Tom's Hardware uppger att Google sagt att publika modellvikter och kunddata är opåverkade – en uppgift om modellvikter som inte återfinns i Googles bloggpost eller Alphabets Form 8-K.",
+    "original": "that its public AI model weights and customer data are unaffected.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-reuters-stack": {
+    "kalla": "g4-tomshardware",
+    "vem": "Anonym cybersäkerhetsexpert till Reuters, återgiven av Tom's Hardware",
+    "text": "Enligt en anonym cybersäkerhetsexpert kan det stulna materialet handla om inferensstacken eller omkringliggande system snarare än själva modellvikterna.",
+    "original": "the stolen information could be the \"inferencing stack or surrounding systems.\"",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-carbon-lancering": {
+    "kalla": "g4-carbon-blog",
+    "vem": "Koray Kavukcuoglu, Google DeepMind",
+    "text": "Gemini 4 Carbon lanserades brett 10 november 2026 efter att två veckor tidigare ha getts ut till utvalda cybersäkerhetsförsvarare via Fairwind-programmet.",
+    "original": "Two weeks ago, we released Carbon to a set of cybersecurity defenders via our Fairwind Program.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-carbon-cyber-test": {
+    "kalla": "g4-carbon-blog",
+    "vem": "Google DeepMind",
+    "text": "I Googles egna simulerade cyberattacktester blockerade Gemini 4 Carbon 99 procent av attackkedjorna från en adaptiv red-teaming-agent.",
+    "original": "In simulated cyberattack testing environments seeded with ExploitBench and CyScenarioBench, Carbon blocked 99% of attack trajectories",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-hydrogen-kort": {
+    "kalla": "g4-hydrogen-card",
+    "vem": "Google DeepMind",
+    "text": "Google DeepMind publicerade modellkortet för Gemini 4 Hydrogen den 12 november 2026.",
+    "original": "Published 12 November 2026 Gemini 4 Hydrogen",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-fairwind": {
+    "kalla": "g4-fairwind",
+    "vem": "Google DeepMind",
+    "text": "Fairwind-programmet ger utvalda försvarare och kritisk infrastruktur tillgång till Googles mest avancerade modeller för cybersäkerhet.",
+    "original": "puts Google’s most advanced cybersecurity models into the hands of trusted defenders, helping them protect critical infrastructure",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-carbon-pris": {
+    "kalla": "g4-gemini-pricing",
+    "vem": "Google AI for Developers",
+    "text": "Gemini 4 Carbon finns enbart i betald API-nivå till priset 4,00 USD per miljon in-tokens och 20,00 USD per miljon ut-tokens (inklusive resonemangstokens).",
+    "original": "Input price Not available $4.00 Output price (including thinking tokens) Not available $20.00",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-carbon-beskrivning": {
+    "kalla": "g4-gemini-pricing",
+    "vem": "Google AI for Developers",
+    "text": "Google beskriver Gemini 4 Carbon som sin mest kapabla resonemangsmodell med stöd för upp till 1 miljon tokens.",
+    "original": "Our most capable reasoning model, built for complex software engineering, deep mathematical and scientific problem solving, high factual accuracy, autonomous multi-step agents, and long-decode generation up to 1M tokens.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-hydrogen-pris": {
+    "kalla": "g4-gemini-pricing",
+    "vem": "Google AI for Developers",
+    "text": "Gemini 4 Hydrogen har både gratisnivå och betald API-nivå till priset 1,50 USD per miljon in-tokens och 7,50 USD per miljon ut-tokens.",
+    "original": "Input price Free of charge $1.50 Output price (including thinking tokens) Free of charge $7.50",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-eu-betald": {
+    "kalla": "g4-gemini-terms",
+    "vem": "Google AI for Developers, villkor för Gemini API",
+    "text": "Utvecklare får enbart använda betalda tjänster när API-klienter görs tillgängliga för användare i EES, Schweiz eller Storbritannien.",
+    "original": "You may use only Paid Services when making API Clients available to users in the European Economic Area, Switzerland, or the United Kingdom.",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-eu-ingen-traning": {
+    "kalla": "g4-gemini-terms",
+    "vem": "Google AI for Developers, villkor för Gemini API",
+    "text": "För betalda tjänster – och i EES, Schweiz och Storbritannien även för obetald AI Studio- och API-kvot – använder Google enligt villkoren inte prompter eller svar för att förbättra sina produkter.",
+    "original": "Google doesn't use your prompts (including associated system instructions, cached content, and files such as images, videos, or documents) or responses to improve our products",
+    "kontrollerad": "2026-12-30"
+  },
+  "g4-guerrero-saade": {
+    "kalla": "g4-reuters",
+    "vem": "Juan Andres Guerrero-Saade, SentinelOne, till Reuters",
+    "text": "Om ”modellkod” avser inferensstacken eller omkringliggande system är det enligt Guerrero-Saade inte särskilt oroande, men om det är en omskrivning för modellvikter rör det sig om en helt annan allvarsnivå.",
+    "original": "\"Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying,\" said Juan Andres Guerrero-Saade, distinguished fellow for security and AI research at cybersecurity firm SentinelOne, referring to the software setup that runs a trained AI model to produce answers. \"If it's opaque shorthand for 'model weights,' then that's a different level of concern altogether.",
+    "kontrollerad": "2026-12-30"
   }
 }

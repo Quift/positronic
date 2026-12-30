@@ -1,89 +1,98 @@
 {
   "datum": "2026-12-30",
-  "huvud": "pjm-saknar-16313-mw",
+  "huvud": "google-gemini-4-kodstold-8k",
   "nytt": [
+    "google-gemini-4-kodstold-8k",
     "pjm-saknar-16313-mw"
   ],
   "uppdaterat": [
+    "google-deepmind",
     "pjm"
   ],
   "signaler": [
     {
-      "led": "infrastruktur",
-      "utgivare": "Data Center Dynamics",
+      "led": "makt",
+      "utgivare": "Anthropic (via Internet Archive)",
+      "datum": "2026-12-29",
+      "titel": "Anthropic ignores training opt-out if your account is flagged for safety review",
+      "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy"
+    },
+    {
+      "led": "makt",
+      "utgivare": "Computer Sweden",
       "datum": "2026-12-30",
-      "titel": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
-      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/"
-    },
-    {
-      "led": "infrastruktur",
-      "utgivare": "Data Center Dynamics",
-      "datum": "2026-12-28",
-      "titel": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
-      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/"
-    },
-    {
-      "led": "infrastruktur",
-      "utgivare": "Data Center Dynamics",
-      "datum": "2026-12-23",
-      "titel": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
-      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/"
-    },
-    {
-      "led": "infrastruktur",
-      "utgivare": "Data Center Dynamics",
-      "datum": "2026-12-23",
-      "titel": "Humain signs deals for AI data center power infrastructure",
-      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/"
-    },
-    {
-      "led": "infrastruktur",
-      "utgivare": "Ars Technica",
-      "datum": "2026-12-23",
-      "titel": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
-      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+      "titel": "Techjättarnas chefer ska vittna om AI-säkerhet inför USA:s kongress",
+      "url": "https://computersweden.se/article/4265648/techjattarnas-chefer-ska-vittna-om-ai-sakerhet-infor-usas-kongress.html"
     },
     {
       "led": "vetenskap",
-      "utgivare": "OpenAI",
-      "datum": "2026-12-23",
-      "titel": "A Sonnet for Another Machine",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+      "utgivare": "GitHub (simeronAI)",
+      "datum": "2026-12-29",
+      "titel": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+      "url": "https://github.com/simeronAI/marlin"
     },
     {
       "led": "vetenskap",
-      "utgivare": "Google DeepMind",
-      "datum": "2026-12-27",
-      "titel": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
-    },
-    {
-      "led": "marknad",
-      "utgivare": "OpenAI",
-      "datum": "2026-12-22",
-      "titel": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+      "utgivare": "Tom's Hardware",
+      "datum": "2026-12-30",
+      "titel": "AI researcher claims to have ‘completely solved’ the KV cache problem with 10x savings",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-researcher-claims-to-have-completely-solved-the-kv-cache-problem-with-10x-savings-lastkvs-memory-cut-is-conditionally-valid-but-the-post-follows-a-trend-of-hype"
     },
     {
       "led": "praktik",
-      "utgivare": "Google DeepMind",
-      "datum": "2026-12-22",
-      "titel": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      "utgivare": "trinkle23897.github.io",
+      "datum": "2026-12-30",
+      "titel": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/"
     },
     {
-      "led": "makt",
-      "utgivare": "Data Center Dynamics",
-      "datum": "2026-12-24",
-      "titel": "Megaspeed to face criminal charges in Singapore - report",
-      "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/"
+      "led": "praktik",
+      "utgivare": "Computer Sweden",
+      "datum": "2026-12-30",
+      "titel": "Microsoft skärper inloggningskraven för Exchange Online",
+      "url": "https://computersweden.se/article/4265699/microsoft-skarper-inloggningskraven-for-exchange-online.html"
     },
     {
-      "led": "makt",
-      "utgivare": "Ars Technica",
-      "datum": "2026-12-22",
-      "titel": "Congress just made it a lot harder for Trump to keep his trade truce with China",
-      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+      "led": "marknad",
+      "utgivare": "Breakit",
+      "datum": "2026-12-30",
+      "titel": "AI tog över – då försvann två tredjedelar av mellanchefsjobben på Unit4",
+      "url": "https://www.breakit.se/artikel/48398/ai-tog-over-da-forsvann-tva-tredjedelar-av-mellanchefsjobben-pa-unit4"
+    },
+    {
+      "led": "marknad",
+      "utgivare": "Breakit",
+      "datum": "2026-12-30",
+      "titel": "Svenska robot-doldisen Rerun tar in 380 miljoner kronor",
+      "url": "https://www.breakit.se/artikel/48388/svenska-robot-doldisen-rerun-tar-in-380-miljoner-kronor"
+    },
+    {
+      "led": "marknad",
+      "utgivare": "Soulless Music",
+      "datum": "2026-12-30",
+      "titel": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months",
+      "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026"
+    },
+    {
+      "led": "infrastruktur",
+      "utgivare": "Tom's Hardware",
+      "datum": "2026-12-30",
+      "titel": "China's Innosilicon demos shipping DRAM-on-Logic chip with 32 TB/s of bandwidth, matches 16 stacks of HBM4",
+      "url": "https://www.tomshardware.com/pc-components/dram/chinas-innosilicon-demos-shipping-dram-on-logic-chip-with-32-tb-s-of-bandwidth-matches-16-stacks-of-hbm4-mystery-client-and-application-kept-under-wraps"
+    },
+    {
+      "led": "infrastruktur",
+      "utgivare": "Tom's Hardware",
+      "datum": "2026-12-29",
+      "titel": "Moore Threads S180 graphics card touts RTX 5080-class performance with 96GB of VRAM",
+      "url": "https://www.tomshardware.com/pc-components/gpus/moore-threads-s180-graphics-card-touts-rtx-5080-class-performance-with-96gb-of-vram-new-high-end-chinese-gpu-promises-to-do-it-all-for-gaming-and-local-ai"
+    },
+    {
+      "led": "infrastruktur",
+      "utgivare": "380kV",
+      "datum": "2026-12-29",
+      "titel": "Europe's Electricity, Live",
+      "url": "https://380kv.eu/"
     }
   ]
 }

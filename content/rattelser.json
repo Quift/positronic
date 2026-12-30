@@ -1,6 +1,33 @@
 [
   {
     "datum": "2026-12-30",
+    "artikel": "google-gemini-4-kodstold-8k",
+    "skede": "före publicering",
+    "poster": [
+      {
+        "fel": "Utkastet hänvisade via Tom's Hardware till en ”anonym cybersäkerhetsexpert till Reuters” och tog bara med halva resonemanget.",
+        "ratt": "Reuters namnger experten som Juan Andres Guerrero-Saade vid SentinelOne. Artikeln citerar nu Reuters direkt och återger även hans förbehåll om modellvikter."
+      },
+      {
+        "fel": "Ingressen och profilen påstod som faktum att ingen kund- eller träningsdata läckte respektive nåddes, och profilen nämnde ”skärpta säkerhetskrav”.",
+        "ratt": "Formuleringarna följer nu Googles faktiska besked: inga tecken på obehörig åtkomst, samt pågående säkerhetsutredning."
+      },
+      {
+        "fel": "Steg 01, tidslinjen och avslutningen förenklade intrånget till att en anställds inloggningsuppgifter användes.",
+        "ratt": "Texten anger nu en sårbarhet kopplad till en anställds inloggningsuppgifter, i linje med Googles bloggpost och Form 8-K."
+      },
+      {
+        "fel": "Belägget g4-sec-signatur kallade Kent Walker ”chefsjurist och bolagssekreterare”, trots att den länkade Form 8-K bara anger Corporate Secretary.",
+        "ratt": "Beskrivningen i belägget följer nu källan."
+      },
+      {
+        "fel": "Texten skrev ”miljontals API-anrop” och antydde att intrången skedde ”trots” SAIF.",
+        "ratt": "Formuleringarna ändrades till ”stora volymer API-anrop” respektive att Google hänvisar till SAIF som sitt motmedel."
+      }
+    ]
+  },
+  {
+    "datum": "2026-12-30",
     "artikel": "pjm-saknar-16313-mw",
     "skede": "före publicering",
     "poster": [

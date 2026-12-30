@@ -1,0 +1,95 @@
+{
+  "id": "google-deepmind",
+  "led": "marknad",
+  "lins": "ai_lab",
+  "namn": "Google DeepMind",
+  "kort": "Google",
+  "roll": "Alphabet Inc.:s AI-labb bakom Gemini-modellerna och säkerhetsramverket SAIF.",
+  "ingress": "Google DeepMind bygger Gemini 4-familjen som säljs via Google Cloud och Gemini API, med särskilda dataskyddsvillkor i EES och pågående säkerhetsutredning efter julintrånget 2026.",
+  "instrument": {
+    "typ": "serie",
+    "titel": "API-pris för Gemini 4-modellerna i intrånget, USD per miljon tokens",
+    "enhet": "USD/MTok",
+    "tak": 25,
+    "serier": [
+      {
+        "etikett": "Hydrogen in",
+        "varde": 1.5,
+        "belagg": "g4-hydrogen-pris"
+      },
+      {
+        "etikett": "Carbon in",
+        "varde": 4,
+        "belagg": "g4-carbon-pris"
+      },
+      {
+        "etikett": "Hydrogen ut",
+        "varde": 7.5,
+        "belagg": "g4-hydrogen-pris"
+      },
+      {
+        "etikett": "Carbon ut",
+        "varde": 20,
+        "belagg": "g4-carbon-pris"
+      }
+    ],
+    "not": "Standardpris i betald nivå hos Google AI for Developers. Ut-pris inkluderar resonemangstokens. Skalan börjar på noll."
+  },
+  "lage": [
+    {
+      "namn": "Flaggskeppsmodell",
+      "varde": "Gemini 4 Carbon",
+      "not": "4,00 / 20,00 USD per MTok, upp till 1M tokens",
+      "belagg": "g4-carbon-pris"
+    },
+    {
+      "namn": "EU-datapolicy",
+      "varde": "Ingen träning på API-data",
+      "not": "Betald nivå krävs för klienter i EES, CH, UK",
+      "belagg": "g4-eu-ingen-traning"
+    },
+    {
+      "namn": "Snabbmodell i incidenten",
+      "varde": "Gemini 4 Hydrogen",
+      "not": "1,50 / 7,50 USD per MTok; gratisnivå finns",
+      "belagg": "g4-hydrogen-pris"
+    },
+    {
+      "namn": "Ägarbolag & börs",
+      "varde": "Alphabet Inc., Nasdaq",
+      "not": "GOOGL / GOOG; börsnoterat, ej privat värdering",
+      "belagg": "g4-alphabet-nasdaq"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Modellfamiljen och säkerhetsprogrammet",
+      "text": "Gemini 4 Carbon positioneras som Googles [[mest kapabla resonemangsmodell|g4-carbon-beskrivning]] och gavs först till utvalda försvarare via [[Fairwind-programmet|g4-fairwind]]. Gemini 4 Hydrogen dokumenterades i november som den snabbare modellen för vardaglig kodning och agenter."
+    },
+    {
+      "rubrik": "Villkor för europeiska utvecklare",
+      "text": "Enligt villkoren för Gemini API får utvecklare enbart använda [[betalda tjänster för API-klienter i EES, Schweiz och Storbritannien|g4-eu-betald]]. Google uppger att prompter och svar i betalda tjänster – och i EES även obetald AI Studio-kvot – [[inte används för att förbättra bolagets produkter|g4-eu-ingen-traning]]."
+    },
+    {
+      "rubrik": "Säkerhetsläget efter december 2026",
+      "text": "Efter intrånget 24–25 december där [[kodkopior från två Gemini 4-modeller|g4-kodkopior]] stals lämnade Alphabet en [[Form 8-K under Item 1.05|g4-sec-klassning]]. Bolaget uppger att det inte finns några tecken på att kund-, användar- eller träningsdata nåddes, men har ännu inte preciserat om modellvikterna berördes."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "Pågående utredning",
+      "text": "[[Samarbete med brottsbekämpande myndigheter|g4-polis]] för att identifiera angriparen bakom julintrånget."
+    },
+    {
+      "nar": "Öppen fråga",
+      "text": "Eventuellt förtydligande från Google om huruvida [[modellvikterna|g4-toner-klarhet]] var isolerade från den drabbade testmiljön."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2026-12-30",
+      "text": "Profilen skapad i samband med Googles besked och Alphabets Form 8-K om kodstöld från Gemini 4 Hydrogen och Carbon.",
+      "artikel": "google-gemini-4-kodstold-8k"
+    }
+  ]
+}
