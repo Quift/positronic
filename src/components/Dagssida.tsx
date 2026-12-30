@@ -16,8 +16,8 @@ export function Dagssida({ dag }: { dag: Dag }) {
       <div className="lead"><p className="when"><Link href={`/led/${h.led}`}>{ledet(h.led).namn}</Link></p>
         <div className="stand"><p>{hart(h.ingress)}</p><p className="las"><Link href={`/artikel/${h.slug}`}>Läs hela genomgången</Link></p></div></div>
       {ovriga.length > 0 && <section className="kort"><h2>Mer i dag</h2><ul>{ovriga.map(a => <li key={a.slug}><Link href={`/artikel/${a.slug}`}><b>{hart(a.rubrik)}</b></Link><p>{hart(a.kort)}</p></li>)}</ul></section>}
-      <section className="kedja" aria-labelledby="kedjan"><h2 id="kedjan">Senast i kedjan</h2>
-        <p className="kedja__in">Varje led påverkar nästa. Här står vad vi har skrivit, och nyheter vi har sett men inte prövat. Nyheterna länkar till andras texter.</p>
+      <section className="kedja" aria-labelledby="kedjan"><h2 id="kedjan">Senast i avdelningarna</h2>
+        <p className="kedja__in">Fem spår genom AI och teknik: det vi har granskat och skrivit, samt nyheter vi har sett men inte prövat. Nyheterna länkar till andras texter.</p>
         <ol>{kedjan.map(l => {
           const p = profiler.filter(x => x.led === l.id), a = artiklar.filter(x => x.led === l.id), s = dag.signaler.filter(x => x.led === l.id);
           return <li key={l.id} className={a.length + p.length ? "har" : undefined}>

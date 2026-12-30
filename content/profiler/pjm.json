@@ -1,6 +1,6 @@
 {
   "id": "pjm",
-  "led": "energi",
+  "led": "infrastruktur",
   "namn": "PJM Interconnection",
   "kort": "PJM",
   "roll": "Driver elnätet och elmarknaden i 13 delstater och Washington, D.C.",

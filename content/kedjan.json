@@ -1,44 +1,32 @@
 [
   {
-    "id": "energi",
-    "namn": "Energi och vatten",
-    "fraga": "Finns kraften, och vem betalar för den?",
-    "text": "El till datacenter, kraftverk, nät, kylvatten och priset på allt det."
+    "id": "praktik",
+    "namn": "I praktiken",
+    "fraga": "Hur använder man AI för att få mer gjort, och vad bygger folk faktiskt?",
+    "text": "Verktyg, agenter, arbetsflöden, lokala modeller och projekt där AI gör riktig nytta i vardag, företag och samhälle."
   },
   {
-    "id": "datacenter",
-    "namn": "Datacenter",
-    "fraga": "Vad byggs, var och för vem?",
-    "text": "Hallarna där modellerna tränas och körs: storlek, läge, ägare och tillstånd."
+    "id": "marknad",
+    "namn": "Marknad & bolag",
+    "fraga": "Hur ritar AI om marknader, affärsmodeller och arbete?",
+    "text": "Företag och entreprenörer som skapar konkret förändring, marknadsföring och media i omställning, och verkliga siffror mot PR."
   },
   {
-    "id": "chip",
-    "namn": "Chip",
-    "fraga": "Vem får tag på beräkningskraften?",
-    "text": "Processorer, minne, fabriker och maskinerna som tillverkar dem."
+    "id": "vetenskap",
+    "namn": "Modeller & vetenskap",
+    "fraga": "Vad händer under huven i modeller, arkitektur och kod?",
+    "text": "Nya modeller, komprimering för lokal körning, kodspråk, forskning och mätbara genombrott."
   },
   {
-    "id": "lab",
-    "namn": "Lab",
-    "fraga": "Vilka bygger modellerna, och på vems villkor?",
-    "text": "Bolagen och forskargrupperna, deras pengar, avtal och forskning."
+    "id": "makt",
+    "namn": "Makt & integritet",
+    "fraga": "Vem tar datan, vem bryter mot lagen och vem styr spelplanen?",
+    "text": "Integritet, EU-lagstiftning, säkerhet, upphovsrätt, granskning av makt och spänningen mellan öppet och stängt."
   },
   {
-    "id": "modeller",
-    "namn": "Modeller",
-    "fraga": "Vad kan de, och vad kostar ett svar?",
-    "text": "Språk, bild, ljud och video: förmåga, pris och öppenhet."
-  },
-  {
-    "id": "verktyg",
-    "namn": "Verktyg",
-    "fraga": "Vad gör man med dem?",
-    "text": "Agenter, arbetsflöden och kod som gör en modell användbar."
-  },
-  {
-    "id": "geopolitik",
-    "namn": "Geopolitik",
-    "fraga": "Vem får sälja till vem?",
-    "text": "Exportregler, tullar och lagar som skär genom hela kedjan."
+    "id": "infrastruktur",
+    "namn": "Hårdvara & infrastruktur",
+    "fraga": "Vilka chip, datorer och hallar bär utvecklingen?",
+    "text": "NVIDIA, ARM, minne, lokal AI-hårdvara samt datacenter och energi, särskilt i Sverige, Norden och Europa."
   }
 ]
