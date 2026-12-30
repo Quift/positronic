@@ -25,6 +25,30 @@ a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover
 .read-out{font-size:18px;line-height:1.45;min-height:2.9em;margin-top:14px;max-width:46em}.scope__not{font-size:15px;line-height:1.45;color:var(--parchd);max-width:52em;margin-top:6px}
 .screen--serie{padding-bottom:44px}.serie{position:absolute;inset:0 0 0 12%;display:grid;grid-template-columns:repeat(3,1fr);gap:0 clamp(10px,3vw,48px)}.serie a{display:block;height:100%;text-decoration:none}.serie__yta{display:block;position:relative;height:100%;margin-bottom:12px}
 .serie i{position:absolute;inset-inline:0;bottom:0;background:#4B74A6}.serie a:hover i{filter:brightness(1.2)}.serie .nu i{background:var(--sig)}.serie b{position:absolute;left:0;padding-bottom:10px;font:500 clamp(20px,3vw,44px)/1 var(--m);letter-spacing:-.05em}.serie .nu b{color:var(--lamp)}
+/* Matris & Flöde på mätskärm, samt källbilder och profilkatalog */
+.matris-wrap{overflow-x:auto;margin-top:18px;border-top:1px solid var(--hair)}
+.matris{width:100%;border-collapse:collapse;font-size:16px;line-height:1.4;min-width:520px}
+.matris th,.matris td{text-align:left;padding:13px 16px 13px 0;border-bottom:1px solid var(--hair);vertical-align:top}
+.matris thead th{font:500 13px/1.3 var(--m);text-transform:uppercase;letter-spacing:.08em;color:var(--parchd)}
+.matris tbody th{font:700 18px/1.25 var(--d);letter-spacing:-.02em;white-space:nowrap;padding-right:24px}
+.matris tbody th a{color:var(--blueon);text-decoration-color:#9cc3fa66}
+.matris td{font:500 16px/1.35 var(--m);color:var(--parch)}
+.matris td.fokus{color:var(--lamp)}.matris td a.ev{text-decoration-color:var(--blueon)}
+.flode{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px;margin-top:18px}
+.flode li{border-top:2px solid var(--sig);background:#ffffff08;padding:16px 18px 18px}
+.flode__nr{display:block;font:500 13px/1 var(--m);color:var(--lamp);letter-spacing:.1em;margin-bottom:8px}
+.flode h3{font:800 20px/1.15 var(--d);letter-spacing:-.025em;color:var(--parch)}
+.flode__val{font:500 22px/1.2 var(--m);color:var(--lamp);margin-top:8px}.flode__val a.ev{text-decoration-color:var(--blueon)}
+.flode__txt{font-size:16px;line-height:1.45;color:var(--parchd);margin-top:8px}
+.bild{grid-column:4/12;margin:12px 0;background:var(--band);padding:16px}.bild img{display:block;width:100%;height:auto;max-height:620px;object-fit:contain;background:var(--night)}
+.bild figcaption{font-size:15px;line-height:1.45;color:var(--dim);margin-top:10px}.bild figcaption span{display:block;margin-top:4px;font-size:14px}
+.katalog{padding:48px var(--g) 0}.jamfor-link{font-weight:600}.jamfor-skop{margin-top:40px}
+.katalog__lista{margin-top:28px}.katalog__lista>li{display:grid;grid-template-columns:5fr 7fr;gap:18px 32px;padding:26px 0;border-top:1px solid var(--line)}
+.katalog__meta{font:500 13px/1.3 var(--m);text-transform:uppercase;letter-spacing:.08em;color:var(--dim)}.katalog__meta a{color:var(--act)}
+.katalog__head h2{font-size:28px;margin-top:6px}.katalog__head h2 a{text-decoration:none}.katalog__roll{color:var(--dim);margin-top:6px;font-size:17px}
+.katalog__lage{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px 20px;align-content:start}
+.katalog__lage dt{font-size:14px;color:var(--dim)}.katalog__lage dd{font:500 19px/1.2 var(--m);letter-spacing:-.04em;margin-top:4px}
+@media (max-width:900px){.bild{grid-column:1/13}.katalog__lista>li{display:block}.katalog__lage{margin-top:16px}}
 /* Löptext */
 .lead,.row{display:grid;grid-template-columns:repeat(12,1fr);gap:0 24px}.lead{padding:56px var(--g) 0}.lead--led{padding-top:12px}.when{grid-column:1/4;font-size:16px;line-height:1.5;color:var(--dim);padding-top:6px}.stand{grid-column:4/12;font-size:clamp(22px,2.35vw,34px);line-height:1.3;letter-spacing:-.018em;font-weight:500}.las{font-size:19px;line-height:1.5;letter-spacing:0;font-weight:400;margin-top:20px;max-width:36em}
 .body{padding:64px var(--g) 0}.row{margin-top:28px}.row:first-child{margin-top:0}.txt{grid-column:4/9;min-width:0}.notes{grid-column:9/13;padding:4px 0 0 20px;font-size:15px;line-height:1.45;color:var(--dim);display:grid;gap:12px;align-content:start}.notes b{color:var(--ink)}

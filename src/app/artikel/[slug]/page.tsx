@@ -3,8 +3,8 @@ import Link from "next/link";
 import { Forlopp } from "@/components/Forlopp";
 import { Ram } from "@/components/Ram";
 import { Rik } from "@/components/Rik";
-import { TrappSkop } from "@/components/Skop";
-import { artikel, artiklar, belagg, belaggI, ledet, profil, sajt } from "@/lib/innehall";
+import { InstrumentSkop } from "@/components/Skop";
+import { artikel, artiklar, belagg, belaggI, kallor as allaKallor, ledet, profil, sajt } from "@/lib/innehall";
 import { datum, hart, punkt } from "@/lib/text";
 import type { Block, Post } from "@/lib/typer";
 
@@ -13,7 +13,12 @@ export const generateStaticParams = () => artiklar.map(a => ({ slug: a.slug }));
 type P = { params: Promise<{ slug: string }> };
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const a = artikel((await params).slug);
-  return { title: a.rubrik, description: a.ingress, alternates: { canonical: `/artikel/${a.slug}` }, openGraph: { type: "article", title: a.rubrik, description: a.ingress, publishedTime: a.publicerad, modifiedTime: a.uppdaterad } };
+  const og = `/og/artikel-${a.slug}.png`;
+  return {
+    title: a.rubrik, description: a.ingress, alternates: { canonical: `/artikel/${a.slug}` },
+    openGraph: { type: "article", title: a.rubrik, description: a.ingress, publishedTime: a.publicerad, modifiedTime: a.uppdaterad, images: [{ url: og, width: 1200, height: 630, alt: a.rubrik }] },
+    twitter: { card: "summary_large_image", title: a.rubrik, description: a.ingress, images: [og] },
+  };
 }
 
 /** Källorna till ett stycke, i marginalen på breda skärmar. */
@@ -24,6 +29,10 @@ function Marginal({ text }: { text: string }) {
 function Stycke({ b }: { b: Block }) {
   if (b.typ === "rubrik") return <div className="row"><div className="txt"><h2>{hart(b.text)}</h2></div></div>;
   if (b.typ === "varning") return <div className="row"><div className="txt caution"><h3>{b.rubrik}</h3><p><Rik text={b.text} /></p></div></div>;
+  if (b.typ === "bild") {
+    const k = allaKallor[b.kalla];
+    return <div className="row"><figure className="bild"><img src={b.src} alt={b.alt} loading="lazy" /><figcaption>{hart(b.text)} <span>Källa: <a href={k.url} rel="noopener">{k.utgivare}</a>{b.belagg && <> · <a className="ev" href={`/belagg#${b.belagg}`} data-belagg={b.belagg}>Visa belägget</a></>}</span></figcaption></figure></div>;
+  }
   return <div className="row"><div className="txt">{b.typ === "del" && <h3>{hart(b.namn)}</h3>}<p><Rik text={b.text} /></p></div><Marginal text={b.text} /></div>;
 }
 function Postrad({ p }: { p: Post }) {
@@ -44,7 +53,7 @@ export default async function Page({ params }: P) {
     <Ram led={a.led} belagg={alla}>
       <article>
         <div className="headl"><h1>{hart(a.rubrik)}</h1></div>
-        {a.instrument && <TrappSkop i={a.instrument} />}
+        {a.instrument && <InstrumentSkop i={a.instrument} />}
         <div className="lead"><p className="when"><Link href={`/led/${a.led}`}>{ledet(a.led).namn}</Link><br />{datum(a.publicerad)}</p>
           <div className="stand"><p>{hart(a.ingress)}</p></div></div>
         <div className="body">{a.block.map((b, i) => <Stycke key={i} b={b} />)}</div>

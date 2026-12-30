@@ -1,6 +1,13 @@
-// Stoppar bygget om innehållet inte hänger ihop: varje belägg, källa, led, profil och artikel som nämns ska finnas,
-// och varje belägg ska ha ett ordagrant utdrag. Körs före varje bygge.
+// Stoppar bygget om innehållet inte hänger ihop: varje belägg, källa, led, lins, profil, bild och
+// artikel som nämns ska finnas, varje belägg ska ha ett ordagrant utdrag och varje diagram ska stämma.
 import fs from "node:fs";
+import path from "node:path";
+
+const LINSER = new Set([
+  "llm_model", "image_model", "video_model", "voice_model", "music_model",
+  "agent_harness", "ai_app", "ai_lab", "ai_hardware", "datacenter_project",
+  "ai_technique", "ai_regulation", "person_dossier",
+]);
 
 const las = f => JSON.parse(fs.readFileSync(`content/${f}`, "utf8"));
 const mapp = d => fs.readdirSync(`content/${d}`).filter(f => f.endsWith(".json")).map(f => [f.slice(0, -5), las(`${d}/${f}`)]);
@@ -24,6 +31,7 @@ function ga(var_, nod, nyckel = "") {
   } else if (Array.isArray(nod)) nod.forEach(n => ga(var_, n, nyckel));
   else if (nod && typeof nod === "object") for (const [k, v] of Object.entries(nod)) ga(var_, v, k);
 }
+
 for (const [id, a] of artiklar) {
   krav(a.slug === id, `artikel ${id}: slug är ${a.slug}`);
   krav(led.has(a.led), `artikel ${id}: ledet ${a.led} finns inte`);
@@ -32,11 +40,32 @@ for (const [id, a] of artiklar) {
   if (i?.typ === "trappa") {
     const summa = i.delar.reduce((s, d) => s + d.varde, i.fran.varde);
     krav(summa === i.till.varde, `artikel ${id}: delarna ger ${summa}, inte ${i.till.varde}`);
+  } else if (i?.typ === "serie") {
+    krav(i.tak > 0 && Array.isArray(i.serier) && i.serier.length > 0, `artikel ${id}: serien saknar tak eller poster`);
+  } else if (i?.typ === "matris") {
+    krav(Array.isArray(i.kolumner) && i.kolumner.length > 0 && Array.isArray(i.rader) && i.rader.length > 0, `artikel ${id}: matrisen saknar kolumner eller rader`);
+    i.rader?.forEach(r => {
+      krav(r.varden?.length === i.kolumner?.length, `artikel ${id}: matrisrad "${r.namn}" har ${r.varden?.length} värden, väntat ${i.kolumner?.length}`);
+      if (r.profil) krav(profiler.has(r.profil), `artikel ${id}: matrisradens profil ${r.profil} finns inte`);
+    });
+  } else if (i?.typ === "flode") {
+    krav(Array.isArray(i.steg) && i.steg.length >= 2, `artikel ${id}: flödet behöver minst 2 steg`);
+  }
+  for (const b of a.block ?? []) {
+    if (b.typ === "bild") {
+      krav(kallor[b.kalla], `artikel ${id}: bildens källa ${b.kalla} finns inte`);
+      krav(b.alt?.trim() && b.text?.trim(), `artikel ${id}: bilden saknar alt-text eller bildtext`);
+      const lokal = typeof b.src === "string" && b.src.startsWith("/bilder/");
+      const extern = typeof b.src === "string" && /^https:\/\//.test(b.src);
+      krav(lokal || extern, `artikel ${id}: bildens src ska börja med /bilder/ eller https://`);
+      if (lokal) krav(fs.existsSync(path.join("public", b.src)), `artikel ${id}: bildfilen public${b.src} saknas`);
+    }
   }
   ga(`artikel ${id}`, a);
 }
 for (const [id, p] of profiler) {
   krav(p.id === id && led.has(p.led), `profil ${id}: fel id eller led`);
+  if (p.lins) krav(LINSER.has(p.lins), `profil ${id}: okänd lins ${p.lins}`);
   p.andringar.forEach(x => krav(!x.artikel || artiklar.has(x.artikel), `profil ${id}: artikeln ${x.artikel} finns inte`));
   ga(`profil ${id}`, p);
 }
