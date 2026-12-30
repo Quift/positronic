@@ -1,0 +1,94 @@
+{
+  "id": "pjm",
+  "led": "energi",
+  "namn": "PJM Interconnection",
+  "kort": "PJM",
+  "roll": "Driver elnätet och elmarknaden i 13 delstater och Washington, D.C.",
+  "ingress": "PJM avgör inte hur mycket el datacentren drar, men dess räkning avgör vad det kostar att lova dem kraft.",
+  "instrument": {
+    "typ": "serie",
+    "titel": "Så mycket fattas till PJM:s krav, MW",
+    "tak": 18000,
+    "serier": [
+      {
+        "etikett": "2027/28",
+        "varde": 6623,
+        "belagg": "brist-2027"
+      },
+      {
+        "etikett": "2028/29",
+        "varde": 6831,
+        "belagg": "brist-2028"
+      },
+      {
+        "etikett": "2029/30",
+        "varde": 16313,
+        "belagg": "brist-2029"
+      }
+    ],
+    "not": "Leveransår. Skalan börjar på noll. För 2027/28 anger PJM också 6 517 MW, med ett annat avdrag."
+  },
+  "lage": [
+    {
+      "namn": "Människor i området",
+      "varde": "67 miljoner",
+      "belagg": "omfattning"
+    },
+    {
+      "namn": "Krav 2029/30",
+      "varde": "158 712 MW",
+      "belagg": "krav"
+    },
+    {
+      "namn": "Reservmarginal",
+      "varde": "8,0 %",
+      "not": "mål 20,4 %",
+      "belagg": "marginal"
+    },
+    {
+      "namn": "Pris i auktionen",
+      "varde": "337,83 $",
+      "not": "per MW och dag, pristaket",
+      "belagg": "pris"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Vad PJM gör",
+      "text": "PJM köper [[löften om kraft|tre-ar]] i auktioner, så att elen ska räcka de dagar nätet är som mest ansträngt. Kraftverken räknas efter [[vad de väntas ge när risken är som störst|ucap]]."
+    },
+    {
+      "rubrik": "Läget nu",
+      "text": "De senaste auktionerna är [[de första där hela området hamnat under kravet|hela-omradet]]. PJM räknar ändå med att [[klara normala förhållanden|normalt]]."
+    },
+    {
+      "rubrik": "Varför det spelar roll för AI",
+      "text": "Förbrukningen väntas öka, [[främst men inte bara på grund av datacenter|orsaker]]. PJM vill att stora nya kunder utan egen ny kraft [[kopplas bort före hushållen|koppla-bort]]."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "Mars 2027",
+      "text": "[[Extra inköp av kraft|mars]], om FERC godkänner det."
+    },
+    {
+      "nar": "Maj 2027",
+      "text": "[[Nästa auktion|nasta-auktion]]. Den kan flyttas till 2030."
+    },
+    {
+      "nar": "Sommaren 2027",
+      "text": "Risk för [[styrda avbrott|sommar-2027]] i områden med svagt nät."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2026-12-30",
+      "text": "Ny auktion, för 2029/30: 16 313 MW fattas. Förra gången, för 2028/29, fattades 6 831 MW.",
+      "artikel": "pjm-saknar-16313-mw"
+    },
+    {
+      "datum": "2026-12-30",
+      "text": "Profilen skapad."
+    }
+  ]
+}

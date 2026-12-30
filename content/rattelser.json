@@ -1,0 +1,41 @@
+[
+  {
+    "datum": "2026-12-30",
+    "artikel": "pjm-saknar-16313-mw",
+    "skede": "före publicering",
+    "poster": [
+      {
+        "fel": "Utkastet sade att det inte går att dela upp ökningen mellan högre krav och mindre kraft.",
+        "ratt": "Det går. PJM:s siffror ger tre delar som tillsammans är hela ökningen."
+      },
+      {
+        "fel": "Ett citat tillskrevs Neil Osnato.",
+        "ratt": "Orden var reporterns. Hans analys återges nu utan citattecken."
+      },
+      {
+        "fel": "Ett citat av Joseph Bowring fanns inte ordagrant i källan vi länkade till.",
+        "ratt": "Citatet är borttaget. Vi återger vad källan skriver."
+      },
+      {
+        "fel": "EVA:s siffra 5,2 GW saknade bolagets eget förbehåll.",
+        "ratt": "Förbehållet står nu bredvid siffran."
+      },
+      {
+        "fel": "En analys av avbrottsrisken tillskrevs PJM.",
+        "ratt": "Den kommer från Pennsylvanias tillsynsmyndighet. Uppgiften är struken."
+      },
+      {
+        "fel": "Flera uppgifter om PJM hänvisade till New Jerseys myndighet, trots att PJM:s egna dokument fanns.",
+        "ratt": "De hänvisar nu till PJM."
+      },
+      {
+        "fel": "Marknadsövervakarens rapport daterades till den 2 oktober.",
+        "ratt": "Den är från den 31 augusti."
+      },
+      {
+        "fel": "En tidigare version gav intrycket att ökad förbrukning var en liten del av förklaringen.",
+        "ratt": "EVA:s analys visar att den är störst. Det står nu i ingressen."
+      }
+    ]
+  }
+]

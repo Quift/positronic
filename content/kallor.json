@@ -1,0 +1,65 @@
+{
+  "pjm-rapport": {
+    "utgivare": "PJM Interconnection",
+    "titel": "2029/2030 Base Residual Auction Report",
+    "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2029-2030/2029-2030-bra-results-report.pdf",
+    "datum": "2026-12-22",
+    "slag": "primar"
+  },
+  "pjm-press": {
+    "utgivare": "PJM Interconnection",
+    "titel": "PJM Capacity Auction Underscores Urgent Need for New Electricity Supply",
+    "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/2026-releases/20261222-pjm-capacity-auction-underscores-urgent-need-for-new-electricity-supply",
+    "datum": "2026-12-22",
+    "slag": "primar"
+  },
+  "power": {
+    "utgivare": "POWER",
+    "titel": "PJM Capacity Shortfall Surges to 16.3 GW in Third Consecutive Auction to Miss Reliability Target",
+    "url": "https://www.powermag.com/pjm-capacity-shortfall-surges-to-16-3-gw-in-third-consecutive-auction-to-miss-reliability-target/",
+    "datum": "2026-12-23",
+    "slag": "press"
+  },
+  "dck": {
+    "utgivare": "Data Center Knowledge",
+    "titel": "PJM auction falls 16.3 GW short of needed power as data center demand grows",
+    "url": "https://www.datacenterknowledge.com/ai-data-centers/pjm-auction-falls-16-3-gw-short-of-needed-power-as-data-center-demand-grows",
+    "datum": "2026-12-24",
+    "slag": "press"
+  },
+  "eva": {
+    "utgivare": "EVA Inc.",
+    "titel": "PJM 2029/2030 Base Residual Auction",
+    "url": "https://www.evainc.com/analytics/pjm-2029-2030-base-residual-auction/",
+    "datum": null,
+    "slag": "analys"
+  },
+  "njbpu": {
+    "utgivare": "New Jersey Board of Public Utilities",
+    "titel": "Regional Power Shortfall More Than Doubles as Auction Price Hits Collar",
+    "url": "https://www.nj.gov/bpu/newsroom/2026/approved/20261229.html",
+    "datum": "2026-12-29",
+    "slag": "myndighet"
+  },
+  "varr": {
+    "utgivare": "The Varr Watch",
+    "titel": "PJM falls 16 GW short, and its watchdog wants data-centre hookups halted",
+    "url": "https://varrwatch.com/news/pjm-auction-16-gw-short-watchdog-says-stop-connecting-data-centres/",
+    "datum": "2026-12-25",
+    "slag": "press"
+  },
+  "imm": {
+    "utgivare": "Monitoring Analytics",
+    "titel": "Powering Reliability Through Market Design",
+    "url": "https://www.pjm.com/-/media/DotCom/committees-groups/workshops/prtmdw/2026/20261002/20261002-item-01g---powering-reliability-through-market-design---independent-market-monitor-paper.pdf",
+    "datum": "2026-08-31",
+    "slag": "primar"
+  },
+  "opc": {
+    "utgivare": "Maryland Office of People’s Counsel m.fl.",
+    "titel": "Klagomål till FERC om PJM:s lastprognoser",
+    "url": "https://opc.maryland.gov/Portals/0/20261127-el27-xxx-000.pdf",
+    "datum": "2026-11-27",
+    "slag": "primar"
+  }
+}

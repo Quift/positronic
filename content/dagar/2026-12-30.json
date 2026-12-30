@@ -1,0 +1,89 @@
+{
+  "datum": "2026-12-30",
+  "huvud": "pjm-saknar-16313-mw",
+  "nytt": [
+    "pjm-saknar-16313-mw"
+  ],
+  "uppdaterat": [
+    "pjm"
+  ],
+  "signaler": [
+    {
+      "led": "energi",
+      "utgivare": "Data Center Dynamics",
+      "datum": "2026-12-30",
+      "titel": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/"
+    },
+    {
+      "led": "energi",
+      "utgivare": "Data Center Dynamics",
+      "datum": "2026-12-28",
+      "titel": "Google DeepMind launches two ML models to relieve power congestion for grid operators",
+      "url": "https://www.datacenterdynamics.com/en/news/google-deepmind-launches-two-ml-models-to-relieve-power-congestion-for-grid-operators/"
+    },
+    {
+      "led": "datacenter",
+      "utgivare": "Data Center Dynamics",
+      "datum": "2026-12-23",
+      "titel": "CoreWeave plans 140MW data center in Ellisville, Mississippi",
+      "url": "https://www.datacenterdynamics.com/en/news/coreweave-plans-140mw-data-center-in-ellisville-mississippi/"
+    },
+    {
+      "led": "datacenter",
+      "utgivare": "Data Center Dynamics",
+      "datum": "2026-12-23",
+      "titel": "Humain signs deals for AI data center power infrastructure",
+      "url": "https://www.datacenterdynamics.com/en/news/humain-signs-deals-for-ai-data-center-power-infrastructure/"
+    },
+    {
+      "led": "chip",
+      "utgivare": "Ars Technica",
+      "datum": "2026-12-23",
+      "titel": "Chip crunch expected to worsen in 2027 as Trump warns of “large-scale trade war”",
+      "url": "https://arstechnica.com/tech-policy/2026/12/chip-crunch-expected-to-worsen-in-2027-as-trump-warns-of-large-scale-trade-war/"
+    },
+    {
+      "led": "lab",
+      "utgivare": "OpenAI",
+      "datum": "2026-12-23",
+      "titel": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    },
+    {
+      "led": "modeller",
+      "utgivare": "Google DeepMind",
+      "datum": "2026-12-27",
+      "titel": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+    },
+    {
+      "led": "modeller",
+      "utgivare": "OpenAI",
+      "datum": "2026-12-22",
+      "titel": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates"
+    },
+    {
+      "led": "verktyg",
+      "utgivare": "Google DeepMind",
+      "datum": "2026-12-22",
+      "titel": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+    },
+    {
+      "led": "geopolitik",
+      "utgivare": "Data Center Dynamics",
+      "datum": "2026-12-24",
+      "titel": "Megaspeed to face criminal charges in Singapore - report",
+      "url": "https://www.datacenterdynamics.com/en/news/megaspeed-to-face-criminal-charges-in-singapore-report/"
+    },
+    {
+      "led": "geopolitik",
+      "utgivare": "Ars Technica",
+      "datum": "2026-12-22",
+      "titel": "Congress just made it a lot harder for Trump to keep his trade truce with China",
+      "url": "https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/"
+    }
+  ]
+}

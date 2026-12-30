@@ -1,0 +1,296 @@
+{
+  "brist-2029": {
+    "kalla": "pjm-rapport",
+    "vem": "PJM",
+    "text": "Den kraft PJM räknar med för 2029/30 ligger 16 313 MW under kravet.",
+    "original": "142,399.1 MW UCAP or 16,313.3 MW UCAP below the RTO Reliability Requirement",
+    "kontrollerad": "2026-12-30"
+  },
+  "brist-2028": {
+    "kalla": "pjm-rapport",
+    "vem": "PJM",
+    "text": "I auktionen för 2028/29 var underskottet 6 831 MW.",
+    "original": "from the prior BRA (6,831.3 MW UCAP) to this BRA (16,313.3 MW UCAP)",
+    "kontrollerad": "2026-12-30"
+  },
+  "brist-2027": {
+    "kalla": "power",
+    "vem": "POWER, ur PJM:s rapporter",
+    "text": "För 2027/28 var underskottet 6 623 MW. PJM anger också 6 517 MW, med ett avdrag för kunder som kan dra ned sin förbrukning.",
+    "original": "PJM also reports this shortfall as 6,517 MW after subtracting 106.5 MW of price-responsive demand from the reliability requirement",
+    "kontrollerad": "2026-12-30"
+  },
+  "krav": {
+    "kalla": "power",
+    "vem": "POWER, ur PJM:s rapport",
+    "text": "Kravet för 2029/30 är 158 712 MW. PJM har säkrat 89,7 procent av det.",
+    "original": "PJM has secured just 89.7% of the 158,712.4 MW UCAP",
+    "kontrollerad": "2026-12-30"
+  },
+  "hela-omradet": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "De senaste auktionerna är de första där hela PJM:s område hamnat under kravet.",
+    "original": "the first in PJM history in which the entire RTO fell short",
+    "kontrollerad": "2026-12-30"
+  },
+  "del-krav": {
+    "kalla": "pjm-rapport",
+    "vem": "PJM",
+    "text": "Prognosen för den högsta förbrukningen steg med 5 963 MW, främst genom nya stora kunder. Det bidrog till att höja kravet med 2 699 MW.",
+    "original": "increased 5,963 (or a 3.6% increase) mainly from additional Large Loads which helped increase the RTO Reliability Requirement by 2,699 MW (UCAP)",
+    "kontrollerad": "2026-12-30"
+  },
+  "del-utanfor": {
+    "kalla": "power",
+    "vem": "POWER, uträknat ur PJM:s siffror",
+    "text": "Kraft som bokats utöver bolagens skyldighet växte från cirka 661 till 4 665 MW.",
+    "original": "at approximately 608 MW and 661 MW in the preceding two auctions, surged to 4,665 MW for 2029/2030",
+    "kontrollerad": "2026-12-30"
+  },
+  "utanfor-raknas-inte": {
+    "kalla": "power",
+    "vem": "POWER",
+    "text": "PJM räknar inte den extra bokade kraften mot kravet.",
+    "original": "PJM excludes those additional commitments from the capacity counted toward its regional reliability requirement",
+    "kontrollerad": "2026-12-30"
+  },
+  "del-totalt": {
+    "kalla": "power",
+    "vem": "POWER, ur PJM:s rapport",
+    "text": "Med all bokad kraft inräknad minskade mängden med 2 779 MW sedan juli.",
+    "original": "total capacity cleared and committed declined by a considerably smaller 2,779 MW UCAP",
+    "kontrollerad": "2026-12-30"
+  },
+  "osnato": {
+    "kalla": "dck",
+    "vem": "Neil Osnato, Persistence Analytics Group, återgiven av Data Center Knowledge",
+    "text": "Cirka 72 procent av ökningen kommer av att mindre kraft räknas in, och 28 procent av det högre kravet.",
+    "original": "about 72% of the increase in the reported shortfall came from lower counted capacity procurement. The remaining 28% came from the higher reliability requirement",
+    "kontrollerad": "2026-12-30"
+  },
+  "osnato-forbehall": {
+    "kalla": "dck",
+    "vem": "Neil Osnato, återgiven av Data Center Knowledge",
+    "text": "Uppdelningen är aritmetik. Den säger inte varför mindre kraft räknas in, och inte hur stor del som beror på datacenter.",
+    "original": "this is an arithmetic breakdown, not a finding that identifies the causes of declining procurement or assigns a share of the shortfall to data centers",
+    "kontrollerad": "2026-12-30"
+  },
+  "vardering": {
+    "kalla": "pjm-rapport",
+    "vem": "PJM",
+    "text": "I snitt räknas 76,7 procent av kraftverkens effekt, mot 78,3 procent i förra auktionen.",
+    "original": "The Pool Wide Accredited UCAP Factor declined from 78.30% to 76.70%",
+    "kontrollerad": "2026-12-30"
+  },
+  "vardering-vinter": {
+    "kalla": "power",
+    "vem": "POWER, ur PJM:s rapport",
+    "text": "PJM kopplar den lägre värderingen till ökad risk vid hårt vinterväder.",
+    "original": "attributes the decline in accreditation to increased risk associated with severe winter weather",
+    "kontrollerad": "2026-12-30"
+  },
+  "vardering-3gw": {
+    "kalla": "power",
+    "vem": "Stu Bresler, driftchef på PJM, återgiven av POWER",
+    "text": "Den ändrade värderingen stod ensam för omkring 3 GW av den kraft som försvann ur auktionen.",
+    "original": "alone accounted for about 3 GW of the reduction in cleared supply",
+    "kontrollerad": "2026-12-30"
+  },
+  "vardering-eva": {
+    "kalla": "eva",
+    "vem": "EVA Inc.",
+    "text": "Den nya värderingen tog bort upp till 5,2 GW, enligt EVA:s uppskattning.",
+    "original": "removed up to 5.2 GW from the capacity cleared or committed in this auction",
+    "kontrollerad": "2026-12-30"
+  },
+  "vardering-eva-forbehall": {
+    "kalla": "eva",
+    "vem": "EVA Inc.",
+    "text": "Underskottet växte inte lika mycket, eftersom lägre värdering också sänker kravet.",
+    "original": "because lower accreditation also reduces what PJM requires",
+    "kontrollerad": "2026-12-30"
+  },
+  "orsaker": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "Förbrukningen väntas öka, främst men inte bara på grund av datacenter.",
+    "original": "increase in load, driven primarily but not entirely by data center development",
+    "kontrollerad": "2026-12-30"
+  },
+  "ingen-siffra": {
+    "kalla": "power",
+    "vem": "Stu Bresler, driftchef på PJM, återgiven av POWER",
+    "text": "PJM har ingen siffra på hur mycket befintlig kraft som datacenter har bokat direkt.",
+    "original": "did not have a figure for how much existing generating capacity has been contracted directly to data centers",
+    "kontrollerad": "2026-12-30"
+  },
+  "pris": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "Priset blev 337,83 dollar per MW och dag, vilket är pristaket.",
+    "original": "cleared at the federally approved price cap of $337.83/MW-day",
+    "kontrollerad": "2026-12-30"
+  },
+  "utan-tak": {
+    "kalla": "power",
+    "vem": "PJM:s simulering, återgiven av POWER",
+    "text": "Utan pristak hade auktionen gett 499 MW till.",
+    "original": "the simulated auction secured only 499.4 MW of additional UCAP",
+    "kontrollerad": "2026-12-30"
+  },
+  "utan-tak-kostnad": {
+    "kalla": "power",
+    "vem": "PJM:s simulering, återgiven av POWER",
+    "text": "Utan pristak hade kostnaden fördubblats till 32,4 miljarder dollar.",
+    "original": "the aggregate value of cleared capacity doubled to $32.4 billion",
+    "kontrollerad": "2026-12-30"
+  },
+  "marginal": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "Reservmarginalen är 8,0 procent. Målet är 20,4 procent.",
+    "original": "The target Installed Reserve Margin was 20.4%, compared with the actual margin of 7.1% for RPM or 8.0% for the total RTO",
+    "kontrollerad": "2026-12-30"
+  },
+  "marginal-forra": {
+    "kalla": "njbpu",
+    "vem": "New Jersey Board of Public Utilities",
+    "text": "Reservmarginalen var 14,7 procent efter förra auktionen.",
+    "original": "fell from 14.7 percent to 8 percent",
+    "kontrollerad": "2026-12-30"
+  },
+  "normalt": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "PJM räknar med att klara förbrukningen under normala förhållanden.",
+    "original": "PJM expects to be able to meet electricity demand under normal conditions in the 2029/2030 Delivery Year",
+    "kontrollerad": "2026-12-30"
+  },
+  "sommar-2027": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "Områden med svagt nät kan få styrda avbrott redan sommaren 2027, de dagar förbrukningen är som högst.",
+    "original": "could face controlled customer outages on peak load days as early as summer 2027",
+    "kontrollerad": "2026-12-30"
+  },
+  "koppla-bort": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "PJM vill att stora nya kunder utan egen ny kraft ska kopplas bort före hushållen.",
+    "original": "would require these Large Loads to disconnect from the grid before PJM would need to shed load for residential customers",
+    "kontrollerad": "2026-12-30"
+  },
+  "mars": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "PJM vill köpa in mer kraft i en extra omgång i mars, om den federala tillsynen FERC säger ja.",
+    "original": "would commence in March upon approval by FERC",
+    "kontrollerad": "2026-12-30"
+  },
+  "nasta-auktion": {
+    "kalla": "eva",
+    "vem": "EVA Inc.",
+    "text": "Nästa auktion är planerad till maj 2027, men PJM:s tjänstemän har föreslagit att flytta den till 2030.",
+    "original": "The next BRA is scheduled for May 2027, but PJM staff have proposed moving it to 2030",
+    "kontrollerad": "2026-12-30"
+  },
+  "omfattning": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "PJM:s område har 67 miljoner människor i 13 delstater och Washington, D.C.",
+    "original": "67 million people served by PJM and its Members across 13 states and the District of Columbia",
+    "kontrollerad": "2026-12-30"
+  },
+  "datum": {
+    "kalla": "njbpu",
+    "vem": "New Jersey Board of Public Utilities",
+    "text": "Auktionen hölls 9–15 december och gäller juni 2029 till maj 2030.",
+    "original": "was held December 9–15 and covers June 2029 through May 2030",
+    "kontrollerad": "2026-12-30"
+  },
+  "tre-ar": {
+    "kalla": "varr",
+    "vem": "The Varr Watch",
+    "text": "PJM köper löften om kraft ungefär tre år i förväg.",
+    "original": "buys its power plants’ promises about three years ahead",
+    "kontrollerad": "2026-12-30"
+  },
+  "ny-kraft": {
+    "kalla": "power",
+    "vem": "POWER, ur PJM:s rapport",
+    "text": "Ny och uppgraderad produktion gav 1 344 MW, mot 525 MW i juli.",
+    "original": "The combined 1,343.7 MW, up from 524.7 MW in July",
+    "kontrollerad": "2026-12-30"
+  },
+  "ucap": {
+    "kalla": "pjm-press",
+    "vem": "PJM",
+    "text": "Kraftverken räknas efter hur mycket de väntas ge när risken är som störst.",
+    "original": "maximum output adjusted for its estimated ability to reliably perform at times of highest system risk",
+    "kontrollerad": "2026-12-30"
+  },
+  "mills": {
+    "kalla": "pjm-press",
+    "vem": "David Mills, vd för PJM",
+    "text": "”Den nya efterfrågan på el till datacenter och elektrifiering växer dubbelt så snabbt som vi kan bygga infrastrukturen för den.”",
+    "original": "New demand for electricity for data centers and electrification is happening twice as fast as the infrastructure can be built to serve it",
+    "kontrollerad": "2026-12-30"
+  },
+  "bresler": {
+    "kalla": "power",
+    "vem": "Stu Bresler, driftchef på PJM",
+    "text": "”När nya stora kunder skriver avtal med befintliga kraftverk får vi ny förbrukning i systemet utan ny kraft.”",
+    "original": "When new large loads contract with existing generation, we get new load in the system without new supply",
+    "kontrollerad": "2026-12-30"
+  },
+  "imm-orsak": {
+    "kalla": "imm",
+    "vem": "Monitoring Analytics, PJM:s oberoende marknadsövervakare",
+    "text": "”Tillväxten i datacenter är huvudorsaken till läget på kapacitetsmarknaden, både det vi har sett och det vi väntar oss.”",
+    "original": "Data center load growth is the primary reason for recent and expected capacity market conditions",
+    "kontrollerad": "2026-12-30"
+  },
+  "opc-klagan": {
+    "kalla": "opc",
+    "vem": "Maryland Office of People’s Counsel m.fl.",
+    "text": "PJM:s regler är oskäliga, eftersom de kräver att opålitliga prognoser för stora datacenter räknas in.",
+    "original": "The PJM Tariff is unjust and unreasonable because it requires inclusion of unreliable load forecasts for large data center loads in the 2029/2030 Delivery Year capacity auction",
+    "kontrollerad": "2026-12-30"
+  },
+  "bowring": {
+    "kalla": "varr",
+    "vem": "Joseph Bowring, Monitoring Analytics, återgiven av The Varr Watch",
+    "text": "Bowring kallar bristen självförvållad och säger att PJM genast bör sluta ansluta stora datacenter som det inte finns kraft till.",
+    "original": "PJM should stop that practice immediately",
+    "kontrollerad": "2026-12-30"
+  },
+  "eva-storst": {
+    "kalla": "eva",
+    "vem": "EVA Inc.",
+    "text": "Växande förbrukning är den största drivkraften, men utbudet har också minskat.",
+    "original": "Load growth was the largest driver, but supply also shrank",
+    "kontrollerad": "2026-12-30"
+  },
+  "eva-forbrukning": {
+    "kalla": "eva",
+    "vem": "EVA Inc.",
+    "text": "Den högre förbrukningen lägger till omkring 5,6 GW, räknat med förra auktionens krav per megawatt.",
+    "original": "which adds about 5.6 GW to the shortfall at last auction’s requirement per megawatt of load",
+    "kontrollerad": "2026-12-30"
+  },
+  "eva-krymper": {
+    "kalla": "eva",
+    "vem": "EVA Inc.",
+    "text": "Den lägre värderingen krymper samtidigt kravet, med omkring 2,9 GW.",
+    "original": "which trimmed about 2.9 GW from the gap",
+    "kontrollerad": "2026-12-30"
+  },
+  "eva-annan-vag": {
+    "kalla": "eva",
+    "vem": "EVA Inc.",
+    "text": "Kraften som bokas utanför räkningen är också växande förbrukning, på en annan väg.",
+    "original": "This is load growth arriving by another route",
+    "kontrollerad": "2026-12-30"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "slug": "pjm-saknar-16313-mw",
+  "led": "energi",
+  "profiler": [
+    "pjm"
+  ],
+  "etikett": "Elnät i USA",
+  "rubrik": "PJM saknar 16 313 MW, mer än dubbelt så mycket som i somras",
+  "ingress": "Elnätet för 67 miljoner människor i östra USA har inte säkrat den kraft som säkerhetskravet för 2029/30 kräver. Växande förbrukning, mest från datacenter, är den största drivkraften. Men PJM:s siffror visar att den bara delvis syns i kravet.",
+  "publicerad": "2026-12-30",
+  "uppdaterad": "2026-12-30",
+  "kort": "Växande förbrukning driver bristen mest, men den syns på två ställen i räkningen.",
+  "instrument": {
+    "typ": "trappa",
+    "titel": "Så mycket fattas elnätsbolaget PJM mot dess eget krav, MW",
+    "enhet": "MW",
+    "tak": 18000,
+    "fran": {
+      "varde": 6831,
+      "etikett": "i juli",
+      "belagg": "brist-2028"
+    },
+    "till": {
+      "varde": 16313,
+      "etikett": "i december",
+      "belagg": "brist-2029"
+    },
+    "ingress": "Tre delar ger hela ökningen på 9 482 MW. Tryck på en del för att se vad den är.",
+    "delar": [
+      {
+        "varde": 2699,
+        "namn": "Högre krav",
+        "belagg": "del-krav",
+        "text": "Kravet höjdes med 2 699 MW, främst för att nya stora kunder väntas. Ökningen hade varit större om inte kraftverken samtidigt värderats lägre."
+      },
+      {
+        "varde": 4004,
+        "namn": "Bokad för andra",
+        "belagg": "del-utanfor",
+        "text": "Kraft som elbolag bokat för väntade kunder, utöver det PJM räknar mot kravet. Den ökade med omkring 4 004 MW."
+      },
+      {
+        "varde": 2779,
+        "namn": "Mindre kraft",
+        "belagg": "del-totalt",
+        "text": "Med all bokad kraft inräknad är mängden 2 779 MW mindre än i juli."
+      }
+    ],
+    "not": "Skalan börjar på noll. Summan är vår: 2 699 + 4 004 + 2 779 = 9 482. Mittendelen har tidningen POWER räknat fram ur PJM:s rapporter."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "PJM köper löften om kraft [[ungefär tre år i förväg|tre-ar]]. Den som säljer lovar att kunna leverera när nätet är som mest ansträngt. Auktionen i december [[gällde juni 2029 till maj 2030|datum]]."
+    },
+    {
+      "typ": "text",
+      "text": "Kravet för det året är [[158 712 MW|krav]]. Det som räknas mot kravet är 142 399 MW. [[Skillnaden är 16 313 MW|brist-2029]]. Talen är justerade: ett kraftverk räknas efter [[vad det väntas ge när risken är som störst|ucap]], inte efter sin fulla effekt."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Tre delar som går jämnt ut"
+    },
+    {
+      "typ": "del",
+      "namn": "Högre krav: 2 699 MW",
+      "text": "Prognosen för den högsta förbrukningen [[steg med 5 963 MW|del-krav]], främst genom nya stora kunder. Det borde höja kravet med [[omkring 5,6 GW|eva-forbrukning]], enligt analysbolaget EVA. Men PJM värderar också kraftverken lägre, och det [[krymper kravet med 2,9 GW|eva-krymper]]. Kvar blir 2,7."
+    },
+    {
+      "typ": "del",
+      "namn": "Bokad för andra: 4 004 MW",
+      "text": "Vissa elbolag har bokat mer kraft än de är skyldiga att ha, för förbrukning de väntar sig utöver PJM:s prognos. Den extra kraften växte [[från cirka 661 till 4 665 MW|del-utanfor]]. Den [[räknas inte mot kravet|utanfor-raknas-inte]], så den syns som brist. EVA kallar det [[växande förbrukning på en annan väg|eva-annan-vag]]."
+    },
+    {
+      "typ": "del",
+      "namn": "Mindre kraft: 2 779 MW",
+      "text": "Också med all bokad kraft inräknad [[minskade mängden|del-totalt]]. Ett skäl är att kraftverken värderas lägre: i snitt räknas [[76,7 procent av effekten, mot 78,3|vardering]]. PJM kopplar det till [[risken vid hårt vinterväder|vardering-vinter]]."
+    },
+    {
+      "typ": "varning",
+      "rubrik": "Räkningen visar var, inte varför",
+      "text": "Bara 28 procent av ökningen ligger i det högre kravet, visar en [[jämförelse av Neil Osnato|osnato]]. Det betyder inte att förbrukningen är en bisak. Osnato betonar att siffran är [[ren aritmetik|osnato-forbehall]], och EVA kommer fram till att förbrukningen är [[den största drivkraften|eva-storst]]."
+    },
+    {
+      "typ": "text",
+      "text": "PJM skriver att den väntade ökningen beror [[främst men inte bara på datacenter|orsaker]]. Den lägre värderingen spelar också in: PJM:s driftchef säger att den ensam tog bort [[omkring 3 GW|vardering-3gw]] ur auktionen, och EVA uppskattar [[upp till 5,2 GW|vardering-eva]]. De talen ska inte läggas till de tre delarna, eftersom [[kravet sjunker samtidigt|vardering-eva-forbehall]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Mer pengar hade inte löst det"
+    },
+    {
+      "typ": "text",
+      "text": "Priset stannade vid [[taket, 337,83 dollar per MW och dag|pris]]. PJM har simulerat auktionen utan tak. Kostnaden [[fördubblas då till 32,4 miljarder dollar|utan-tak-kostnad]], men det ger bara [[499 MW till|utan-tak]]. Ny och uppgraderad produktion gav [[1 344 MW|ny-kraft]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Vad det betyder för datacentren"
+    },
+    {
+      "typ": "text",
+      "text": "PJM vill att stora nya kunder som inte tar med sig egen ny kraft [[ska kopplas bort före hushållen|koppla-bort]] när elen inte räcker. Får PJM igenom det blir tillgången på egen kraft viktig för var nästa datacenter byggs. Hur mycket befintlig kraft datacentren redan har bokat [[vet PJM inte|ingen-siffra]]."
+    },
+    {
+      "typ": "text",
+      "text": "Underskottet betyder inte att strömmen går 2029. PJM räknar med att [[klara förbrukningen under normala förhållanden|normalt]]. Men i områden med svagt nät kan det bli [[styrda avbrott redan sommaren 2027|sommar-2027]]."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Från klagomål till resultat",
+    "poster": [
+      {
+        "slag": "rost",
+        "datum": "31 augusti 2026",
+        "belagg": "imm-orsak"
+      },
+      {
+        "slag": "rost",
+        "datum": "27 november 2026",
+        "belagg": "opc-klagan"
+      },
+      {
+        "slag": "handelse",
+        "datum": "9–15 december 2026",
+        "rubrik": "Auktionen hålls",
+        "text": "Den gäller [[juni 2029 till maj 2030|datum]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "22 december 2026",
+        "rubrik": "PJM redovisar resultatet",
+        "text": "Reservmarginalen blir [[8,0 procent mot målet 20,4|marginal]]. Efter förra auktionen var den [[14,7 procent|marginal-forra]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "22 december 2026",
+        "belagg": "mills"
+      },
+      {
+        "slag": "rost",
+        "datum": "22 december 2026",
+        "belagg": "bresler"
+      },
+      {
+        "slag": "rost",
+        "datum": "25 december 2026",
+        "belagg": "bowring"
+      },
+      {
+        "slag": "handelse",
+        "datum": "Mars 2027",
+        "rubrik": "Extra inköp, om det godkänns",
+        "text": "PJM vill [[köpa in mer kraft i en extra omgång|mars]]."
+      }
+    ]
+  },
+  "fragor": [
+    "Varför bokas mer kraft utanför auktionen just nu, och hur mycket av den går till datacenter?",
+    "Hur mycket av den väntade förbrukningen från datacenter blir verklig? Prognosen är omtvistad och prövas i ett klagomål.",
+    "Räcker det extra inköpet i mars, som planerades efter det förra, mindre underskottet?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2026-12-30",
+      "text": "Omskriven efter källkontroll, före publicering. Åtta fel rättades."
+    }
+  ]
+}
