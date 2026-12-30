@@ -35,10 +35,21 @@ export type Block =
   | { typ: "del"; namn: string; text: string }
   | { typ: "varning"; rubrik: string; text: string }
   | { typ: "bild"; src: string; alt: string; text: string; kalla: string; belagg?: string };
+export interface Provning {
+  pastaende: string; slag: "matning" | "bedomning"; utfall: "stammer" | "stammer-inte" | "delvis" | "oavgjort"; skiljer: boolean;
+  domar: { skola: number; dom: "for" | "emot" | "delvis" | "obestamd" }[];
+  punkter?: { etikett: string; varde: number; enhet: string; belagg: string }[]; berakning?: string; bedomning?: string; forbehall?: string;
+}
+/** Skrivs av morgonrutinen ur kunskapsgrafen. Utfall, domar och tal är uträknade och ändras aldrig för hand. */
+export interface Forklaringar {
+  fraga: string; skolor: { namn: string; mekanism: string; roster: { vem: string; hallning: "haller" | "bestrider"; text: string; belagg?: string }[] }[];
+  provningar: Provning[]; slutsats: string;
+}
+export interface Teknik { titel: string; steg: { namn: string; text: string }[]; avvagning: string; begransning: string }
 export type Post = { slag: "rost"; datum: string; belagg: string } | { slag: "handelse"; datum: string; rubrik: string; text: string };
 export interface Artikel {
   slug: string; led: string; profiler: string[]; etikett: string; rubrik: string; ingress: string; kort: string; publicerad: string; uppdaterad: string;
-  instrument?: Instrument; block: Block[]; forlopp?: { rubrik: string; poster: Post[] }; fragor: string[]; tillkomst: string; historik: { datum: string; text: string }[];
+  instrument?: Instrument; block: Block[]; teknik?: Teknik; forklaringar?: Forklaringar; forlopp?: { rubrik: string; poster: Post[] }; fragor: string[]; tillkomst: string; historik: { datum: string; text: string }[];
 }
 export interface Profil {
   id: string; led: string; lins?: LinsId; namn: string; kort: string; roll: string; ingress: string; instrument?: Serie; lage: { namn: string; varde: string; not?: string; belagg: string }[];

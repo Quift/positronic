@@ -71,6 +71,17 @@ for (const [id, a] of artiklar) {
       if (lokal) krav(fs.existsSync(path.join("public", b.src)), `artikel ${id}: bildfilen public${b.src} saknas`);
     }
   }
+  const f = a.forklaringar;
+  if (f) {
+    krav(f.fraga?.trim() && f.slutsats?.trim() && f.skolor?.length >= 2 && f.provningar?.length, `artikel ${id}: förklaringarna behöver fråga, slutsats, minst två förklaringar och en prövning`);
+    for (const p of f.provningar ?? []) {
+      krav(["stammer", "stammer-inte", "delvis", "oavgjort"].includes(p.utfall), `artikel ${id}: okänt utfall "${p.utfall}"`);
+      krav(p.domar?.length && p.domar.every(d => f.skolor[d.skola] && ["for", "emot", "delvis", "obestamd"].includes(d.dom)), `artikel ${id}: prövningen "${p.pastaende}" dömer en förklaring som inte finns`);
+      krav(p.slag !== "matning" || p.utfall === "oavgjort" || p.punkter?.length, `artikel ${id}: mätningen "${p.pastaende}" har ett utfall men inga tal`);
+      krav((p.utfall === "oavgjort") === p.domar?.every(d => d.dom === "obestamd"), `artikel ${id}: domarna i "${p.pastaende}" följer inte av utfallet`);
+    }
+  }
+  if (a.teknik) krav(a.teknik.titel && a.teknik.steg?.length >= 2 && a.teknik.avvagning && a.teknik.begransning, `artikel ${id}: teknikförklaringen är inte hel`);
   ga(`artikel ${id}`, a);
 }
 for (const [id, p] of profiler) {

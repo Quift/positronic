@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Forklaringar, Teknik } from "@/components/Forklaringar";
 import { Forlopp } from "@/components/Forlopp";
 import { Kommentarer } from "@/components/Kommentarer";
 import { Ram } from "@/components/Ram";
@@ -49,6 +50,8 @@ export default async function Page({ params }: P) {
         <div className="huvud"><div><p className="kicker"><Link href={`/led/${a.led}`}>{ledet(a.led).namn}</Link> · {datum(a.publicerad)}</p><h1>{hart(a.rubrik)}</h1></div><p className="under">{hart(a.kort)}</p></div>
         {a.instrument && <InstrumentSkop i={a.instrument} />}
         <div className="text">{a.block.map((b, i) => <Stycke key={i} b={b} nr={a.block.slice(0, i + 1).filter(x => x.typ === "rubrik").length} />)}</div>
+        {a.teknik && <Teknik t={a.teknik} />}
+        {a.forklaringar && <Forklaringar f={a.forklaringar} />}
         {a.forlopp && <Forlopp rubrik={a.forlopp.rubrik}
           handelser={a.forlopp.poster.flatMap(p => p.slag === "handelse" ? [{ datum: p.datum.replace(/ \d{4}$/, ""), nod: <><h3>{p.rubrik}</h3><p><Rik text={p.text} /></p></> }] : [])}
           roster={a.forlopp.poster.flatMap(p => p.slag === "rost" ? [<Rost key={p.belagg} id={p.belagg} />] : [])} />}
