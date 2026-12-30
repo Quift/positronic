@@ -7,8 +7,10 @@
   "ingress": "PJM avgör inte hur mycket el datacentren drar, men dess räkning avgör vad det kostar att lova dem kraft.",
   "instrument": {
     "typ": "serie",
-    "titel": "Så mycket fattas till PJM:s krav, MW",
+    "titel": "Så mycket fattas till PJM:s krav",
+    "enhet": "MW",
     "tak": 18000,
+    "streck": [0, 5000, 10000, 15000],
     "serier": [
       {
         "etikett": "2027/28",

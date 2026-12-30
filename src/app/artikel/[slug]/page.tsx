@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { Bild } from "@/components/Bild";
+import { Figur } from "@/components/Figur";
 import { Forlopp } from "@/components/Forlopp";
 import { Ram } from "@/components/Ram";
 import { Rik } from "@/components/Rik";
-import { TrappSkop } from "@/components/Skop";
+import { Skop } from "@/components/Skop";
 import { artikel, artiklar, belagg, belaggI, ledet, profil, sajt } from "@/lib/innehall";
 import { datum, hart, punkt } from "@/lib/text";
 import type { Block, Post } from "@/lib/typer";
@@ -22,6 +24,8 @@ function Marginal({ text }: { text: string }) {
   return b.length > 0 && <aside className="notes" aria-hidden="true">{b.map(x => <p key={x.id}><b>{punkt(x.k.utgivare)}</b> {hart(x.text)}</p>)}</aside>;
 }
 function Stycke({ b }: { b: Block }) {
+  if (b.typ === "figur") return <div className="row"><div className="txt"><Figur i={b} /></div></div>;
+  if (b.typ === "bild") return <div className="row"><Bild i={b} /></div>;
   if (b.typ === "rubrik") return <div className="row"><div className="txt"><h2>{hart(b.text)}</h2></div></div>;
   if (b.typ === "varning") return <div className="row"><div className="txt caution"><h3>{b.rubrik}</h3><p><Rik text={b.text} /></p></div></div>;
   return <div className="row"><div className="txt">{b.typ === "del" && <h3>{hart(b.namn)}</h3>}<p><Rik text={b.text} /></p></div><Marginal text={b.text} /></div>;
@@ -44,7 +48,7 @@ export default async function Page({ params }: P) {
     <Ram led={a.led} belagg={alla}>
       <article>
         <div className="headl"><h1>{hart(a.rubrik)}</h1></div>
-        {a.instrument && <TrappSkop i={a.instrument} />}
+        {a.instrument && <Skop i={a.instrument} />}
         <div className="lead"><p className="when"><Link href={`/led/${a.led}`}>{ledet(a.led).namn}</Link><br />{datum(a.publicerad)}</p>
           <div className="stand"><p>{hart(a.ingress)}</p></div></div>
         <div className="body">{a.block.map((b, i) => <Stycke key={i} b={b} />)}</div>

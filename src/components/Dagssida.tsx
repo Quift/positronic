@@ -3,7 +3,7 @@ import { artiklar, artikel, belaggI, dagar, kedjan, ledet, profil, profiler } fr
 import { datum, hart, stor } from "@/lib/text";
 import type { Dag } from "@/lib/typer";
 import { Ram } from "./Ram";
-import { TrappSkop } from "./Skop";
+import { Skop } from "./Skop";
 
 /** Förstasidan för en dag. Filen i content/dagar bestämmer vad som är huvudnyhet, nytt, uppdaterat och signaler. */
 export function Dagssida({ dag }: { dag: Dag }) {
@@ -12,7 +12,7 @@ export function Dagssida({ dag }: { dag: Dag }) {
   return (
     <Ram belagg={belaggI(h.instrument)}>
       <div className="headl"><p className="dagen">{stor(datum(dag.datum, true))}</p><h1><Link href={`/artikel/${h.slug}`}>{hart(h.rubrik)}</Link></h1></div>
-      {h.instrument && <TrappSkop i={h.instrument} />}
+      {h.instrument && <Skop i={h.instrument} />}
       <div className="lead"><p className="when"><Link href={`/led/${h.led}`}>{ledet(h.led).namn}</Link></p>
         <div className="stand"><p>{hart(h.ingress)}</p><p className="las"><Link href={`/artikel/${h.slug}`}>Läs hela genomgången</Link></p></div></div>
       {ovriga.length > 0 && <section className="kort"><h2>Mer i dag</h2><ul>{ovriga.map(a => <li key={a.slug}><Link href={`/artikel/${a.slug}`}><b>{hart(a.rubrik)}</b></Link><p>{hart(a.kort)}</p></li>)}</ul></section>}

@@ -10,7 +10,8 @@
     "check": "node scripts/kontroll.mjs",
     "dev": "next dev",
     "build": "npm run check && next build",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/sajt.test.mjs"
   },
   "dependencies": {
     "next": "16.5.3",
