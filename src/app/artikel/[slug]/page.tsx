@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { Forlopp } from "@/components/Forlopp";
+import { Kommentarer } from "@/components/Kommentarer";
 import { Ram } from "@/components/Ram";
 import { Rik } from "@/components/Rik";
 import { InstrumentSkop } from "@/components/Skop";
@@ -65,6 +66,7 @@ export default async function Page({ params }: P) {
             <ul className="hist">{a.historik.map(h => <li key={h.text}><b>{datum(h.datum)}</b> {h.text} <Link href="/rattelser">Se rättelserna</Link></li>)}</ul>
             <h3>{kallor.length} källor</h3><ol className="srcs">{kallor.map(k => <li key={k.url}><b>{k.utgivare}</b><a href={k.url} rel="noopener" lang="en">{k.titel}</a></li>)}</ol></div>
         </section>
+        <Kommentarer slug={a.slug} />
       </article>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(ld).replace(/</g, "\\u003c") }} />
     </Ram>
