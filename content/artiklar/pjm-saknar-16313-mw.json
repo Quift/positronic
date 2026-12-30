@@ -12,9 +12,10 @@
   "kort": "Växande förbrukning driver bristen mest, men den syns på två ställen i räkningen.",
   "instrument": {
     "typ": "trappa",
-    "titel": "Så mycket fattas elnätsbolaget PJM mot dess eget krav, MW",
+    "titel": "Så mycket fattas elnätsbolaget PJM mot dess eget krav",
     "enhet": "MW",
     "tak": 18000,
+    "streck": [0, 5000, 10000, 15000],
     "fran": {
       "varde": 6831,
       "etikett": "i juli",

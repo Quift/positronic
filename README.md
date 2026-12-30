@@ -14,9 +14,13 @@ Allt som läsaren ser ligger i `content/`:
 | `belagg.json` | Varje påstående: vem som säger det, ordagrant utdrag och källa |
 | `kallor.json`, `kedjan.json`, `rattelser.json`, `sajt.json` | Källor, leden, rättelser och sajtens läge |
 
+Varje diagram anger `enhet`, `tak` och `streck` (skalstrecken, från noll). Titeln skrivs utan enhet. En artikels första skärm är en `trappa` (mätvärden) eller ett `forlopp` (två parter, tre till fem steg). I löptexten finns också blocken `figur` (diagram) och `bild` (foto). Fälten står i `src/lib/typer.ts`.
+
 I löptext skrivs ett belagt påstående `[[det som står i texten|beläggets id]]`.
 
 ## Kommandon
+
+- `npm test` bygger en tillfällig kopia med testdata (`test/`) och prövar delarna. Testdatan publiceras aldrig. `node test/prov.mjs` bygger samma kopia för att titta på i en webbläsare.
 
 - `npm run check` prövar att allt hänger ihop. Den stoppar bygget om ett belägg saknar källa eller utdrag, eller om delarna i ett diagram inte ger summan.
 - `npm run build` kör kontrollen och bygger färdiga filer i `out/`.

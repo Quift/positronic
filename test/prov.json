@@ -1,0 +1,36 @@
+{
+  "slug": "prov-forlopp", "led": "energi", "profiler": ["pjm"], "etikett": "Testfall",
+  "rubrik": "Testfall: ett ärende mellan två parter", "ingress": "Testdata för sajtens delar. Publiceras aldrig.", "kort": "Testdata.",
+  "publicerad": "2099-01-01", "uppdaterad": "2099-01-01",
+  "instrument": {
+    "typ": "forlopp", "titel": "Testfall: så långt har ärendet kommit", "lage": "Testfall: svaret saknas", "parter": ["Part A", "Part B"], "nu": 2,
+    "ingress": "Testfall: linjen är heldragen så långt ärendet har kommit.",
+    "steg": [
+      { "part": 0, "namn": "Första steget", "datum": "1 januari", "text": "Testfall: text för första steget.", "belagg": "datum" },
+      { "part": 0, "namn": "Andra steget", "datum": "2 januari", "text": "Testfall: text för andra steget.", "belagg": "mars" },
+      { "part": 1, "namn": "Tredje steget", "datum": "3 januari", "text": "Testfall: text för tredje steget.", "belagg": "marginal" },
+      { "part": 0, "namn": "Fjärde steget", "datum": "inget datum", "text": "Testfall: text för fjärde steget." },
+      { "part": 1, "namn": "Femte steget", "datum": "inget datum", "text": "Testfall: text för femte steget." }
+    ]
+  },
+  "block": [
+    { "typ": "text", "text": "Testfall: löptext med [[ett belagt påstående|marginal]]." },
+    {
+      "typ": "figur", "titel": "Testfall: reservmarginal", "enhet": "procent", "tak": 25, "streck": [0, 5, 10, 15, 20, 25],
+      "mal": { "varde": 20.4, "etikett": "mål 20,4" },
+      "rader": [
+        { "namn": "Förra", "varde": 14.7, "visat": "14,7" },
+        { "namn": "Senaste", "varde": 8, "visat": "8,0", "framhavd": true }
+      ],
+      "kallor": [{ "belagg": "marginal" }, { "belagg": "marginal-forra" }],
+      "egen": "Testfall: skillnaden är 6,7."
+    },
+    { "typ": "bild", "src": "/prov.svg", "alt": "Testbild: en grå yta", "bredd": 1600, "hojd": 900, "text": "Testfall: bildtext", "fotograf": "Testfotograf" },
+    { "typ": "varning", "rubrik": "Testfall: omstritt", "text": "Testfall: rutan har streckad ram." }
+  ],
+  "forlopp": { "rubrik": "Testfall: bara händelser", "poster": [
+    { "slag": "handelse", "datum": "1 januari", "rubrik": "Händelse ett", "text": "Testfall." },
+    { "slag": "handelse", "datum": "2 januari", "rubrik": "Händelse två", "text": "Testfall." }
+  ] },
+  "fragor": ["Testfall?"], "tillkomst": "Testdata.", "historik": []
+}
