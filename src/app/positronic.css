@@ -9,7 +9,6 @@ h1,h2,h3,p,ol,ul,dl,dd,figure,blockquote{margin:0;padding:0}ol,ul{list-style:non
 a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}a:hover{text-decoration-thickness:2px}:focus-visible{outline:3px solid var(--act);outline-offset:3px}
 .scope :focus-visible,.voice :focus-visible,.kalla :focus-visible,footer :focus-visible{outline-color:var(--blueon)}
 .hopp{position:absolute;left:-999px}.hopp:focus{left:12px;top:12px;z-index:9;background:var(--ink);color:var(--paper);padding:10px 16px}
-.utkast{background:var(--warn);color:var(--warnh);padding:9px var(--g);font-size:16px;line-height:1.4}
 .ev{cursor:pointer;text-decoration:underline;text-decoration-color:var(--mark);text-underline-offset:.22em}
 .top{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:12px var(--g);min-height:64px}.name{font:800 31px/1 var(--d);letter-spacing:-.05em;text-decoration:none}
 .top ul{display:flex;gap:0 22px;font-size:16px;font-weight:500;white-space:nowrap}.top nav a{display:flex;align-items:center;min-height:44px;text-decoration:none;border-block:3px solid transparent}.top nav a:hover{border-bottom-color:var(--line)}.top nav [aria-current]{border-bottom-color:var(--sig);font-weight:700}

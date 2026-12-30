@@ -9,7 +9,6 @@ import { Nyhetsbrev } from "./Nyhetsbrev";
 export function Ram({ led, belagg = [], children }: { led?: string; belagg?: BelaggMedKalla[]; children: ReactNode }) {
   return <>
     <a className="hopp" href="#innehall">Till innehållet</a>
-    {sajt.status === "utkast" && <p className="utkast">Förhandsvisning. Innehållet är ett utkast och ännu inte granskat av en människa.</p>}
     <header className="top"><Link className="name" href="/">{sajt.namn}</Link>
       <nav aria-label="Avdelningar"><ul>{kedjan.map(l => <li key={l.id}><Link href={`/led/${l.id}`} aria-current={l.id === led ? "true" : undefined}>{l.namn}</Link></li>)}<li><Link href="/profiler">Profiler</Link></li></ul></nav>
     </header>
