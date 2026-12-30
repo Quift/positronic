@@ -16,6 +16,18 @@ Allt som läsaren ser ligger i `content/`:
 
 I löptext skrivs ett belagt påstående `[[det som står i texten|beläggets id]]`.
 
+### Instrument
+
+En artikel kan ha ett `instrument`. `panel` är förstasidans apparat: 2–4 rutor, var och en med `namn`, `varde`, `belagg`, valfritt `under` och en `matare`:
+
+| `slag` | Fält | Används när |
+|---|---|---|
+| `kalender` | `dagar` (4–8), `markerade` | frågan är när |
+| `lampa` | `pa` | något är bekräftat eller inte |
+| `visare` | `lage` (0–1 eller `null` för okänt), `min`, `max` | något ligger mellan två ytterlägen |
+
+`trappa`, `serie`, `matris` och `flode` finns för tal och förlopp.
+
 ## Kommandon
 
 - `npm run check` prövar att allt hänger ihop. Den stoppar bygget om ett belägg saknar källa eller utdrag, eller om delarna i ett diagram inte ger summan.

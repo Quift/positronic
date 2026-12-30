@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useState } from "react";
 import type { Flode, Instrument, Matris, Serie, Trappa } from "@/lib/typer";
 import { hart, tal } from "@/lib/text";
+import { PanelInstrument } from "./Panel";
 
 const pc = (v: number, tak: number) => `${(v / tak * 100).toFixed(2)}%`;
 
@@ -117,5 +118,6 @@ export function InstrumentSkop({ i }: { i: Instrument }) {
   if (i.typ === "trappa") return <TrappSkop i={i} />;
   if (i.typ === "serie") return <SerieSkop i={i} />;
   if (i.typ === "matris") return <MatrisSkop i={i} />;
+  if (i.typ === "panel") return <PanelInstrument i={i} />;
   return <FlodeSkop i={i} />;
 }

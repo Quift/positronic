@@ -11,40 +11,64 @@
   "uppdaterad": "2026-12-30",
   "kort": "Alphabet kallar julintrånget väsentligt men undviker ordet modellvikter.",
   "instrument": {
-    "typ": "flode",
+    "typ": "panel",
     "titel": "Vad Google bekräftar – och vad som saknas i beskedet",
-    "ingress": "Genomgång av Googles bloggpost och Alphabets Form 8-K från 29 december 2026.",
-    "steg": [
+    "rutor": [
       {
-        "nr": "01",
         "namn": "Intrång",
+        "matare": {
+          "slag": "kalender",
+          "dagar": [
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29
+          ],
+          "markerade": [
+            24,
+            25
+          ]
+        },
         "varde": "24–25 dec",
-        "text": "En angripare utnyttjade en sårbarhet kopplad till en anställds inloggningsuppgifter för att ta sig in i en fristående molnbaserad testmiljö.",
         "belagg": "g4-datum-miljo"
       },
       {
-        "nr": "02",
-        "namn": "Bekräftad stöld",
-        "varde": "Kodkopior",
-        "text": "Kopior av kod från versioner av de publika modellerna Gemini 4 Hydrogen och Gemini 4 Carbon exfiltrerades.",
+        "namn": "Kopierad kod",
+        "matare": {
+          "slag": "lampa",
+          "pa": true
+        },
+        "varde": "Bekräftat",
+        "under": "Gemini 4 Hydrogen och Carbon",
         "belagg": "g4-kodkopior"
       },
       {
-        "nr": "03",
-        "namn": "Utelämnad uppgift",
-        "varde": "Oklart",
-        "text": "Google har inte uppgett om modellvikter – de tränade parametrarna – påverkades; ordet saknas även i Alphabets Form 8-K.",
+        "namn": "Modellvikter",
+        "matare": {
+          "slag": "visare",
+          "lage": null,
+          "min": "Nej",
+          "max": "Ja"
+        },
+        "varde": "Okänt",
+        "under": "Google säger inget",
         "belagg": "g4-cs-vikter"
       },
       {
-        "nr": "04",
-        "namn": "Avgränsning",
-        "varde": "Enligt Google",
-        "text": "Åtkomsten blockerades. Inga tecken finns på manipulation, insiderinblandning eller åtkomst till kund-, användar- eller träningsdata.",
+        "namn": "Kunddata",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Inga tecken",
+        "under": "enligt Google",
         "belagg": "g4-ingen-kunddata"
       }
-    ],
-    "not": "Sammanställt från Googles bloggpost och Alphabets SEC-rapport (Form 8-K, Item 1.05). Uppgifterna om avgränsning är bolagets egna."
+    ]
   },
   "block": [
     {

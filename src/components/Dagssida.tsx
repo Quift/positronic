@@ -1,33 +1,45 @@
 import Link from "next/link";
-import { artiklar, artikel, belaggI, dagar, kedjan, ledet, profil, profiler } from "@/lib/innehall";
-import { datum, hart, stor } from "@/lib/text";
-import type { Dag } from "@/lib/typer";
+import { artiklar, artikel, belaggI, dagar, kedjan, ledet, profiler } from "@/lib/innehall";
+import { datum, hart, stor, tal } from "@/lib/text";
+import type { Artikel, Dag } from "@/lib/typer";
+import { Radio } from "./Radio";
 import { Ram } from "./Ram";
 import { InstrumentSkop } from "./Skop";
+
+/** Nästa nyhet, med en nivåmätare när den har två jämförbara tal. */
+function Kort({ a }: { a: Artikel }) {
+  const i = a.instrument?.typ === "trappa" ? a.instrument : undefined;
+  return <section className={i ? "tva" : "tva tva--ensam"}>
+    <div><p className="kicker">{ledet(a.led).namn}</p><h2><Link href={`/artikel/${a.slug}`}>{hart(a.rubrik)}</Link></h2></div>
+    {i && <figure className="vu">
+      <figcaption><span>{i.till.etikett}</span><a className="ev" href={`/belagg#${i.till.belagg}`} data-belagg={i.till.belagg}>{tal(i.till.varde)}&nbsp;{i.enhet}</a></figcaption>
+      <div className="bana"><div className="fyll" style={{ width: `${i.till.varde / i.tak * 100}%` }} /><div className="markor" style={{ left: `${i.fran.varde / i.tak * 100}%` }}><em>{i.fran.etikett}</em></div></div>
+      <div className="grad" aria-hidden="true"><span style={{ left: 0 }}>0</span><span style={{ left: "100%" }}>{tal(i.tak)}</span></div>
+    </figure>}
+  </section>;
+}
 
 /** Förstasidan för en dag. Filen i content/dagar bestämmer vad som är huvudnyhet, nytt, uppdaterat och signaler. */
 export function Dagssida({ dag }: { dag: Dag }) {
   const h = artikel(dag.huvud), aldre = dagar[dagar.findIndex(d => d.datum === dag.datum) + 1];
   const ovriga = dag.nytt.filter(s => s !== dag.huvud).map(artikel);
+  const stationer = kedjan.map(l => {
+    const a = artiklar.filter(x => x.led === l.id && x.slug !== dag.huvud), s = dag.signaler.filter(x => x.led === l.id);
+    const p = profiler.filter(x => x.led === l.id && dag.uppdaterat.includes(x.id));
+    return { id: l.id, namn: l.namn, lista: <ul className="listor">
+      {a.map(x => <li key={x.slug} className="egen"><Link href={`/artikel/${x.slug}`}>{hart(x.rubrik)}</Link><span>Positronic</span></li>)}
+      {p.map(x => <li key={x.id} className="egen"><Link href={`/profil/${x.id}`}>{x.namn}</Link><span>Profil, uppdaterad</span></li>)}
+      {s.map(x => <li key={x.url}><a href={x.url} rel="noopener" lang="en">{x.titel}</a><span>{x.utgivare}</span></li>)}
+      <li className="alla"><Link href={`/led/${l.id}`}>Hela avdelningen</Link></li>
+    </ul> };
+  });
   return (
-    <Ram belagg={belaggI(h.instrument)}>
-      <div className="headl"><p className="dagen">{stor(datum(dag.datum, true))}</p><h1><Link href={`/artikel/${h.slug}`}>{hart(h.rubrik)}</Link></h1></div>
+    <Ram belagg={belaggI([h.instrument, ...ovriga.map(a => a.instrument)])} datumrad={stor(datum(dag.datum, true))}>
+      <div className="huvud"><div><p className="kicker"><Link href={`/led/${h.led}`}>{ledet(h.led).namn}</Link></p><h1><Link href={`/artikel/${h.slug}`}>{hart(h.rubrik)}</Link></h1></div><p className="under">{hart(h.kort)}</p></div>
       {h.instrument && <InstrumentSkop i={h.instrument} />}
-      <div className="lead"><p className="when"><Link href={`/led/${h.led}`}>{ledet(h.led).namn}</Link></p>
-        <div className="stand"><p>{hart(h.ingress)}</p><p className="las"><Link href={`/artikel/${h.slug}`}>Läs hela genomgången</Link></p></div></div>
-      {ovriga.length > 0 && <section className="kort"><h2>Mer i dag</h2><ul>{ovriga.map(a => <li key={a.slug}><Link href={`/artikel/${a.slug}`}><b>{hart(a.rubrik)}</b></Link><p>{hart(a.kort)}</p></li>)}</ul></section>}
-      <section className="kedja" aria-labelledby="kedjan"><h2 id="kedjan">Senast i avdelningarna</h2>
-        <p className="kedja__in">Fem spår genom AI och teknik: det vi har granskat och skrivit, samt nyheter vi har sett men inte prövat. Nyheterna länkar till andras texter.</p>
-        <ol>{kedjan.map(l => {
-          const p = profiler.filter(x => x.led === l.id), a = artiklar.filter(x => x.led === l.id), s = dag.signaler.filter(x => x.led === l.id);
-          return <li key={l.id} className={a.length + p.length ? "har" : undefined}>
-            <div className="kedja__led"><h3><Link href={`/led/${l.id}`}>{l.namn}</Link></h3><p>{l.fraga}</p></div>
-            {a.length + p.length > 0 && <div className="kedja__egna">{a.map(x => <p key={x.slug}><Link href={`/artikel/${x.slug}`}>{hart(x.slug === dag.huvud ? x.kort : x.rubrik)}</Link></p>)}
-              {p.map(x => <p key={x.id} className="prof"><Link href={`/profil/${x.id}`}>{x.namn}</Link>{dag.uppdaterat.includes(x.id) && <span>, profilen uppdaterad i dag</span>}</p>)}</div>}
-            <ul className="kedja__sig">{s.map(x => <li key={x.url}><a href={x.url} rel="noopener" lang="en">{x.titel}</a><span>{x.utgivare}, {datum(x.datum).replace(/ \d{4}$/, "")}, på engelska</span></li>)}</ul>
-          </li>;
-        })}</ol>
-      </section>
+      <p className="las"><Link className="tangent" href={`/artikel/${h.slug}`}>Läs artikeln</Link></p>
+      <Radio stationer={stationer} start={Math.max(0, kedjan.findIndex(l => l.id === h.led))} />
+      {ovriga.map(a => <Kort key={a.slug} a={a} />)}
       {aldre && <p className="aldre"><Link href={`/dag/${aldre.datum}`}>Förstasidan {datum(aldre.datum)}</Link></p>}
     </Ram>
   );

@@ -22,7 +22,13 @@ export interface Serie { typ: "serie"; titel: string; enhet?: string; tak: numbe
 export interface MatrisCell { text: string; belagg?: string; fokus?: boolean }
 export interface Matris { typ: "matris"; titel: string; ingress?: string; kolumner: string[]; rader: { namn: string; profil?: string; varden: MatrisCell[] }[]; not: string }
 export interface Flode { typ: "flode"; titel: string; ingress?: string; steg: { nr?: string; namn: string; text: string; varde?: string; belagg?: string }[]; not: string }
-export type Instrument = Trappa | Serie | Matris | Flode;
+/** Apparatens mätare. Kalendern visar när, lampan om något är bekräftat, visaren var något ligger (null = okänt). */
+export type Matare =
+  | { slag: "kalender"; dagar: number[]; markerade: number[] }
+  | { slag: "lampa"; pa: boolean }
+  | { slag: "visare"; lage: number | null; min: string; max: string };
+export interface Panel { typ: "panel"; titel: string; rutor: { namn: string; matare: Matare; varde: string; under?: string; belagg: string }[]; not?: string }
+export type Instrument = Trappa | Serie | Matris | Flode | Panel;
 export type Block =
   | { typ: "text"; text: string }
   | { typ: "rubrik"; text: string }

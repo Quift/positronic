@@ -48,6 +48,16 @@ for (const [id, a] of artiklar) {
       krav(r.varden?.length === i.kolumner?.length, `artikel ${id}: matrisrad "${r.namn}" har ${r.varden?.length} värden, väntat ${i.kolumner?.length}`);
       if (r.profil) krav(profiler.has(r.profil), `artikel ${id}: matrisradens profil ${r.profil} finns inte`);
     });
+  } else if (i?.typ === "panel") {
+    krav(Array.isArray(i.rutor) && i.rutor.length >= 2 && i.rutor.length <= 4, `artikel ${id}: panelen ska ha 2–4 rutor`);
+    for (const r of i.rutor ?? []) {
+      const m = r.matare;
+      krav(r.namn && r.varde && r.belagg, `artikel ${id}: rutan "${r.namn}" saknar namn, värde eller belägg`);
+      if (m?.slag === "kalender") krav(m.dagar?.length >= 4 && m.dagar.length <= 8 && m.markerade?.length && m.markerade.every(d => m.dagar.includes(d)), `artikel ${id}: kalendern behöver 4–8 dagar och markerade dagar bland dem`);
+      else if (m?.slag === "lampa") krav(typeof m.pa === "boolean", `artikel ${id}: lampan saknar på/av`);
+      else if (m?.slag === "visare") krav((m.lage === null || (m.lage >= 0 && m.lage <= 1)) && m.min && m.max, `artikel ${id}: visaren behöver läge 0–1 eller null, samt min och max`);
+      else krav(false, `artikel ${id}: okänd mätare i rutan "${r.namn}"`);
+    }
   } else if (i?.typ === "flode") {
     krav(Array.isArray(i.steg) && i.steg.length >= 2, `artikel ${id}: flödet behöver minst 2 steg`);
   }

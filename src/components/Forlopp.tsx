@@ -1,17 +1,14 @@
 "use client";
 import { useState, type ReactNode } from "react";
 
-const VAL = [["alla", "Allt"], ["handelse", "Händelser"], ["rost", "Röster"]] as const;
-
-/** Tidslinjen. Allt visas utan skript; filtret döljer bara. */
-export function Forlopp({ rubrik, poster }: { rubrik: string; poster: { slag: "handelse" | "rost"; nod: ReactNode }[] }) {
-  const [f, valj] = useState<(typeof VAL)[number][0]>("alla");
-  return (
-    <section className="flowsec">
-      <div className="flowhead"><h2>{rubrik}</h2>
-        <div className="filter" role="group" aria-label="Visa">{VAL.map(([v, namn]) => <button key={v} type="button" aria-pressed={f === v} onClick={() => valj(v)}>{namn}</button>)}</div>
-      </div>
-      <ol className="flow">{poster.map((p, i) => <li key={i} className={p.slag === "rost" ? "voice" : "event"} hidden={f !== "alla" && f !== p.slag}>{p.nod}</li>)}</ol>
-    </section>
-  );
+/** Förloppet som ett band med datum, och rösterna som kort. */
+export function Forlopp({ rubrik, handelser, roster }: { rubrik: string; handelser: { datum: string; nod: ReactNode }[]; roster: ReactNode[] }) {
+  const [vald, valj] = useState(Math.max(0, handelser.length - 2));
+  return <>
+    {handelser.length > 0 && <section className="bred"><h2 className="del">{rubrik}</h2>
+      <div className="tejp" role="group" aria-label="Datum" style={{ gridTemplateColumns: `repeat(${handelser.length}, 1fr)` }}>{handelser.map((h, i) => <button key={i} type="button" aria-pressed={vald === i} onClick={() => valj(i)}><b />{h.datum}</button>)}</div>
+      {handelser.map((h, i) => <div key={i} className={vald === i ? "ruta vald" : "ruta"}>{h.nod}</div>)}
+    </section>}
+    {roster.length > 0 && <section className="bred"><h2 className="del">Röster</h2><div className="roster">{roster}</div></section>}
+  </>;
 }

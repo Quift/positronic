@@ -13,8 +13,10 @@ export const metadata: Metadata = {
   openGraph: { siteName: sajt.namn, locale: "sv_SE", type: "website", images: [{ url: "/og/default.png", width: 1200, height: 630, alt: sajt.namn }] },
   twitter: { card: "summary_large_image", images: ["/og/default.png"] },
 };
-export const viewport: Viewport = { themeColor: [{ media: "(prefers-color-scheme: light)", color: "#EFF2F2" }, { media: "(prefers-color-scheme: dark)", color: "#11181C" }] };
+export const viewport: Viewport = { themeColor: "#E7E5E0" };
 
 export default function Layout({ children }: { children: ReactNode }) {
-  return <html lang="sv"><body>{children}</body></html>;
+  return <html lang="sv" suppressHydrationWarning>
+    <head><script dangerouslySetInnerHTML={{ __html: "try{document.documentElement.dataset.ton=localStorage.getItem('ton')||'ljus'}catch(e){}" }} /></head>
+    <body>{children}</body></html>;
 }
