@@ -1,0 +1,97 @@
+{
+  "id": "unit4",
+  "led": "marknad",
+  "lins": "ai_app",
+  "namn": "Unit4",
+  "kort": "Unit4",
+  "roll": "Nederländskt, PE-ägt affärssystembolag (ERP) med AI-forskning i Norden och över 6 000 kunder globalt.",
+  "ingress": "Unit4 levererar molnbaserade affärssystem till tjänste-, utbildnings- och offentliga organisationer. Under 2026 fick bolaget stor uppmärksamhet för ett internt pilotexperiment med AI-stödd arbetsledning i sex ingenjörsteam, men utan publicerad metodik eller oberoende uppföljning.",
+  "instrument": {
+    "typ": "serie",
+    "titel": "Unit4:s uppgivna kontrollspann per chef, antal medarbetare",
+    "enhet": "pers.",
+    "tak": 40,
+    "serier": [
+      {
+        "etikett": "Före piloten",
+        "varde": 18,
+        "belagg": "u4-chef-spann-fore"
+      },
+      {
+        "etikett": "Uppgivet mål",
+        "varde": 36,
+        "belagg": "u4-chef-spann"
+      }
+    ],
+    "not": "Bolagets egna uppgifter till tidningen Chef den 23 juni 2026. Ingen oberoende uppföljning av om målet nåtts i skala har publicerats. Skalan börjar på noll."
+  },
+  "lage": [
+    {
+      "namn": "Prissättningsmodell",
+      "varde": "Ej angivet i USD/mån",
+      "not": "FTE- eller användarbaserat; agentisk AI paketerad",
+      "belagg": "u4-et-fte"
+    },
+    {
+      "namn": "Verifierat AI-utfall",
+      "varde": "Ej verifierat oberoende",
+      "not": "Enbart interna intervjuuppgifter från 6 team",
+      "belagg": "u4-km-5-15x"
+    },
+    {
+      "namn": "Kundbas",
+      "varde": ">6 000 kunder",
+      "not": "90 % använder Microsoft Teams",
+      "belagg": "u4-ta-kunder"
+    },
+    {
+      "namn": "Ägare & affär",
+      "varde": "TA Associates (2021)",
+      "not": "Utköp över 2 miljarder USD",
+      "belagg": "u4-ta-buyout"
+    },
+    {
+      "namn": "AI-forskning & utveckling",
+      "varde": "Norden + 4 dev-center",
+      "not": "Polen, Spanien, Portugal, Indonesien",
+      "belagg": "u4-et-nordics"
+    },
+    {
+      "namn": "Datacenter",
+      "varde": "8 datacenter",
+      "not": "Inkl. två i Oslo och Azure i Sverige",
+      "belagg": "u4-et-dc"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Ägande, produkt och prissättning",
+      "text": "Unit4 köptes ut av private equity-bolaget [[TA Associates för över 2 miljarder USD 2021|u4-ta-buyout]] och meddelade ett [[vd-byte den 10 januari 2025|u4-ta-ceo]]. Bolaget betjänar [[över 6 000 kunder|u4-ta-kunder]], varav [[90 procent använder Microsoft Teams|u4-et-teams]]. Prissättningen sker per [[heltidsekvivalent eller användare|u4-et-fte]] utan angivet listpris i USD per månad i källan; enligt CTO Claus Jepsen [[vet ingen ännu hur agentisk AI ska prissättas|u4-et-pricing]], så den ingår i nuläget paketerad."
+    },
+    {
+      "rubrik": "Nordisk närvaro och infrastruktur",
+      "text": "Ingenjörsverksamheten är fördelad på [[fyra huvudsakliga utvecklingscenter|u4-et-devcenters]] i Polen, Spanien, Portugal och Indonesien, medan [[en stor del av AI-forskningen sker i Norge, Sverige och Danmark|u4-et-nordics]]. Driften sker i [[åtta datacenter|u4-et-dc]] inklusive två Azure-hallar i Oslo och en i Sverige."
+    },
+    {
+      "rubrik": "AI-piloten 2026 och kunskapsluckorna",
+      "text": "Under [[februari till maj 2026|u4-chef-pilot]] genomfördes en intern pilot i sex team där Unit4 senare beskrev en utrullning till [[20 procent av ingenjörsorganisationen|u4-km-utrullning]]. De uppgivna vinsterna – [[fem dagar mot sex månader|u4-chef-fem-dagar]] i Chef och [[5–15 gånger snabbare|u4-km-5-15x]] i Kvalitetsmagasinet – saknar publicerad metodik, baslinje och oberoende verifiering."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "Uppföljning",
+      "text": "Redovisat resultat av [[utrullningen till 20 procent av ingenjörsorganisationen|u4-km-utrullning]] och om kontrollspannet 18 → 36 genomförts."
+    },
+    {
+      "nar": "Prissättning",
+      "text": "Eventuellt skifte från FTE- och användarlicenser till förbrukningsbaserad prissättning för agentisk AI."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2026-12-31",
+      "text": "Profilen skapad i samband med granskningen av Unit4:s AI-pilot från juni 2026.",
+      "artikel": "unit4-ai-mellanchefer-minskning"
+    }
+  ]
+}

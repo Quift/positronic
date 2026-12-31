@@ -145,5 +145,82 @@
     "url": "https://live.euronext.com/en/financial-news/google-says-hacker-stole-code-two-gemini-ai-models-data-breach",
     "datum": "2026-12-29",
     "slag": "press"
+  },
+  "u4-chef": {
+    "utgivare": "Chef",
+    "titel": "Två tredjedelar av chefens jobb försvann – med AI-arbetsledning",
+    "url": "https://chef.se/artiklar/tva-tredjedelar-av-chefens-jobb-forsvann-med-ai-arbetsledning/",
+    "datum": "2026-06-23",
+    "slag": "press"
+  },
+  "u4-km": {
+    "utgivare": "Kvalitetsmagasinet",
+    "titel": "Upp till 15 gånger högre effektivitet: ”Chefen finns där för att stödja snarare än att leda”",
+    "url": "https://kvalitetsmagasinet.se/upp-till-15-ganger-hogre-effektivitet-chefen-finns-dar-for-att-stodja-snarare-an-att-leda/",
+    "datum": "2026-06-25",
+    "slag": "press"
+  },
+  "u4-breakit": {
+    "utgivare": "Breakit",
+    "titel": "AI tog över – då försvann två tredjedelar av mellanchefsjobben på Unit4",
+    "url": "https://www.breakit.se/artikel/48398/ai-tog-over-da-forsvann-tva-tredjedelar-av-mellanchefsjobben-pa-unit4",
+    "datum": "2026-12-30",
+    "slag": "press"
+  },
+  "u4-ta": {
+    "utgivare": "TA Associates",
+    "titel": "Unit4 Portfolio Profile",
+    "url": "https://www.ta.com/portfolio/investments/unit4/",
+    "datum": null,
+    "slag": "primar"
+  },
+  "u4-et": {
+    "utgivare": "Enterprise Times",
+    "titel": "Transforming ERP: Insights from Claus Jepsen",
+    "url": "https://www.enterprisetimes.co.uk/2025/12/08/transforming-erp-insights-from-claus-jepsen/",
+    "datum": "2025-12-08",
+    "slag": "press"
+  },
+  "u4-nber-35275": {
+    "utgivare": "NBER",
+    "titel": "Writing Code vs. Shipping Code: Productivity Effects Across Generations of AI Coding Tools",
+    "url": "https://www.nber.org/papers/w35275",
+    "datum": null,
+    "slag": "primar"
+  },
+  "u4-nber-34836": {
+    "utgivare": "NBER",
+    "titel": "Firm Data on AI",
+    "url": "https://www.nber.org/papers/w34836",
+    "datum": null,
+    "slag": "primar"
+  },
+  "u4-metr-rct": {
+    "utgivare": "arXiv / METR",
+    "titel": "Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity",
+    "url": "https://arxiv.org/abs/2507.09089",
+    "datum": "2025-07-25",
+    "slag": "primar"
+  },
+  "u4-metr-feb": {
+    "utgivare": "METR",
+    "titel": "We are Changing our Developer Productivity Experiment Design",
+    "url": "https://metr.org/blog/2026-02-24-uplift-update/",
+    "datum": "2026-02-24",
+    "slag": "primar"
+  },
+  "u4-metr-may": {
+    "utgivare": "METR",
+    "titel": "Measuring the Self-Reported Impact of Early-2026 AI on Technical Worker Productivity",
+    "url": "https://metr.org/blog/2026-05-11-ai-usage-survey/",
+    "datum": "2026-05-11",
+    "slag": "primar"
+  },
+  "u4-ingenjoren": {
+    "utgivare": "Ingenjören",
+    "titel": "Färre unga får chansen – nu varnar Sveriges Ingenjörer",
+    "url": "https://ingenjoren.se/2026/11/20/farre-unga-far-chansen-nu-varnar-sveriges-ingenjorer/",
+    "datum": "2026-11-20",
+    "slag": "press"
   }
 }

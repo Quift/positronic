@@ -1,0 +1,236 @@
+{
+  "slug": "unit4-ai-mellanchefer-minskning",
+  "led": "marknad",
+  "profiler": [
+    "unit4"
+  ],
+  "etikett": "Företags-AI",
+  "rubrik": "Unit4:s AI-siffror från juni saknar underlag – forskningen dämpar bilden",
+  "ingress": "Uppgifterna om att AI tog över två tredjedelar av mellanchefsarbetet på affärssystembolaget Unit4 fick ny spridning den 30 december när Breakit citerade Göteborgs-Posten. De bärande pilotsiffrorna om sex ingenjörsteam var dock kända redan från två intervjuer i juni 2026. Bolagets egna siffror spretar och saknar publicerad metodik, baslinje och oberoende uppföljning. Oberoende forskning från NBER och METR visar att stora lokala AI-lyft krymper kraftigt genom produktionskedjan och ofta överskattas i självskattningar.",
+  "publicerad": "2026-12-31",
+  "uppdaterad": "2026-12-31",
+  "kort": "Breakit spred den 30 december via GP samma pilotsiffror från våren som redan rapporterades i juni, utan ny metodik.",
+  "instrument": {
+    "typ": "panel",
+    "titel": "Unit4:s uppgifter ställda mot oberoende forskning",
+    "rutor": [
+      {
+        "namn": "Källan",
+        "matare": {
+          "slag": "kalender",
+          "dagar": [
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26
+          ],
+          "markerade": [
+            23
+          ]
+        },
+        "varde": "23 juni",
+        "under": "Första Chef-intervjun",
+        "belagg": "u4-chef-datum"
+      },
+      {
+        "namn": "Ren AI-chef",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Nej",
+        "under": "Unit4:s CTO i Kvalitetsmagasinet",
+        "belagg": "u4-km-ingen-aichef"
+      },
+      {
+        "namn": "NBER-releaser",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.125,
+          "min": "0",
+          "max": "+240 %"
+        },
+        "varde": "+30 %",
+        "under": "av +240 % commits",
+        "belagg": "u4-nber-attenuation"
+      },
+      {
+        "namn": "NBER-jobb",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.5,
+          "min": "Färre",
+          "max": "Fler"
+        },
+        "varde": "Nära noll",
+        "under": "netto, senaste tre åren",
+        "belagg": "u4-nber-jobs"
+      }
+    ],
+    "not": "Visaren för NBER-releaser visar 30 / 240 = 12,5 procent av effekten på commits. Två dagar efter Chef-intervjun, den 25 juni 2026, återgav Kvalitetsmagasinet Claus Jepsens uppgift om 5–15x snabbare produktutveckling i stället för fem dagar mot sex månader."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "I slutet av december cirkulerar rubriker om att AI tagit över som mellanchef på affärssystembolaget Unit4 och kapat bort två tredjedelar av chefernas arbete. Den svenska spridningen tog ny fart den 30 december när [[Breakit citerade Göteborgs-Posten|u4-breakit-dec]] och skrev att [[tre mellanchefer kunde ersättas av en|u4-breakit-tre-till-en]]. Men källan är ingen ny decemberrapport."
+    },
+    {
+      "typ": "text",
+      "text": "Även om Breakit återger citat från Claus Jepsen till GP som inte står i junitexterna var de bärande pilotsiffrorna kända redan från två intervjuer i somras: först i [[Chef den 23 juni 2026|u4-chef-datum]] och två dagar senare i Kvalitetsmagasinet den 25 juni. Båda handlar om en intern pilot som kördes [[februari till maj 2026|u4-chef-pilot]] i [[sex team i ingenjörsorganisationen|u4-km-utrullning]]. Ingen oberoende granskning, baslinje eller publicerad metodik följer med siffrorna – och något utfall från den bredare utrullningen har ännu inte redovisats."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Siffrorna ändras på två dagar"
+    },
+    {
+      "typ": "text",
+      "text": "När man lägger de två juniintervjuerna bredvid varandra uppstår flera glapp. I Chef uppges de AI-ledda teamen ha gjort [[samma produkt på fem dagar som tidigare tog sex månader|u4-chef-fem-dagar]] – en tidskrympning på cirka 26 till 36 gånger beroende på om man räknar arbetsdagar eller kalenderdagar. Två dagar senare, i Kvalitetsmagasinet, anger Claus Jepsen i stället att det går [[5–15 gånger snabbare att bygga produkter|u4-km-5-15x]]."
+    },
+    {
+      "typ": "text",
+      "text": "Samma spänning finns i matematiken kring cheferna. Enligt Chef hade varje chef [[18 medarbetare före piloten|u4-chef-spann-fore]]. Claus Jepsen uppger att varje chef framöver ska ha [[36 personer eftersom två tredjedelar av arbetsuppgifterna tas bort|u4-chef-spann]]. Men om två tredjedelar av uppgifterna verkligen försvann skulle en chef teoretiskt kunna ta tre gånger så många medarbetare (54), inte dubbelt så många (36). Dessutom beskrivs [[75 procent av de sex projekten som lyckade|u4-chef-75]] – vilket motsvarar 4,5 projekt utan förklaring till hur ett halvt lyckat projekt mäts. Även omfattningen på utrullningen beskrivs olika: Chef skriver 20 procent av arbetsstyrkan, medan Kvalitetsmagasinet anger [[20 procent av hela ingenjörsorganisationen|u4-km-utrullning]]."
+    },
+    {
+      "typ": "varning",
+      "rubrik": "Vad som spretar – och varför ägandet spelar roll",
+      "text": "Även rollen för mänskliga chefer glider mellan texterna. I Chef säger Jepsen att [[budget, konfliktlösning och karriärutveckling ska göras av människor|u4-chef-manniska]], medan han i Kvalitetsmagasinet öppnar för att [[AI potentiellt kan medla mellan två konflikterande åsikter|u4-km-konflikt]] samtidigt som han slår fast att [[renodlade AI-chefer inte finns eller ska införas|u4-km-ingen-aichef]]. Till detta kommer incitament: Unit4 är ett private equity-ägt bolag som [[TA Associates köpte ut för över 2 miljarder USD 2021|u4-ta-buyout]] och som [[självt säljer ERP-mjukvara till över 6 000 kunder|u4-ta-kunder]] – där AI-funktionalitet ingår som del av erbjudandet. Att framhäva djärva interna piloter tjänar både kund- och ägarberättelsen."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Flaskhalsen: därför rinner +240 % ned till +30 %"
+    },
+    {
+      "typ": "text",
+      "text": "Varför är det så sällan som snabba piloter ger motsvarande utväxling i hela bolaget? Den starkaste förklaringsmodellen är produktionskedjans avmattning. I NBER Working Paper 35275 (reviderad september 2026) studerar Demirer, Musolff och Yang telemetri från [[över 500 000 GitHub-utvecklare|u4-nber-commits]]. Kodaktiviteten mätt i commits ökar kraftigt kumulativt: 30 procent med autocomplete, 180 procent med interaktiva agenter och 240 procent med autonoma agenter."
+    },
+    {
+      "typ": "text",
+      "text": "Men effekten faller skarpt längre ned i kedjan. [[De +240 procenten sjunker till +80 procent för antalet projekt och bara +30 procent för faktiska releaser|u4-nber-attenuation]]. Forskarna uppskattar substitutionselasticiteten mellan AI och människa till [[0,23, vilket tyder på stark komplementaritet|u4-nber-elasticity]]. På fyra stora mjukvarumarknadsplatser ser de [[fler nya appar men ingen ökning av total användning|u4-nber-marketplaces]]. När kodskrivning och statusrapportering blir billig flyttar flaskhalsen helt enkelt till granskning, integration, specifikation och beslut."
+    },
+    {
+      "typ": "text",
+      "text": "Makrobilden drar åt samma håll. I NBER Working Paper 34836 (reviderad oktober 2026) tillfrågas [[nära 9 000 vd:ar, CFO:er och högre chefer i sju länder|u4-nber-firm-sample]]. [[78 procent använder AI|u4-nber-adoption]], och amerikanska företag väntas lägga 2 000 USD per anställd under 2026 – men bara 2 procent av bolagen står för över hälften av utgifterna. Trots den breda användningen rapporterar cheferna [[i princip noll nettoeffekt på sysselsättningen|u4-nber-jobs]] de senaste tre åren (en nettosiffra där forskarna betonar att över 40 procent av bolagen väntar sig positiva eller negativa jobbeffekter som tar ut varandra totalt sett) och bara [[+0,2 procent i årlig arbetsproduktivitetstillväxt|u4-nber-prod]] de senaste tre åren – med förväntan om +0,6 procent per år kommande tre år."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Perceptionsgapet i korta piloter"
+    },
+    {
+      "typ": "text",
+      "text": "Det finns också en andra förklaring till varför interna pilotberättelser ofta slår fel: skillnaden mellan upplevd och uppmätt hastighet. I en randomiserad studie från juli 2025 följde METR [[16 erfarna open-source-utvecklare över 246 uppgifter|u4-metr-rct-sample]]. På förhand väntade sig utvecklarna att AI skulle korta tiden med 24 procent, och efteråt trodde de att de sparat 20 procent. [[I verkligheten förlängdes uppgiftstiden med 19 procent|u4-metr-rct-result]]."
+    },
+    {
+      "typ": "text",
+      "text": "METR:s uppföljning i februari 2026 visade visserligen en riktning mot tidsvinst – [[-18 procent för återkommande utvecklare och -4 procent för nya|u4-metr-feb-ci]] – men med konfidensintervall som inkluderar fördröjning (-38 till +9 respektive -15 till +9 procent). Eftersom [[30–50 procent av utvecklarna valde bort vissa uppgifter|u4-metr-feb-select]] de inte ville göra utan AI bedömer forskarna själva att [[datan bara är mycket svagt bevis för storleken på lyftet|u4-metr-feb-weak]] – och att selektionen (tillsammans med lägre ersättning och svårtolkad tidmätning vid flera parallella agenter) snarare pekar mot att den verkliga tidsvinsten kan vara större än punktestimaten."
+    },
+    {
+      "typ": "text",
+      "text": "En enkät i februari–april 2026 (publicerad i maj) bland [[349 tekniska yrkespersoner|u4-metr-survey-sample]] illustrerar samma klyfta: [[medianen för upplevt arbetsvärde är 1,4–2x, medan upplevd hastighet är 3x|u4-metr-survey-vals]]. Och METR påminner om att deltagarna i början av 2025 [[överskattade AI:s tidsbesparing med i snitt 40 procentenheter|u4-metr-survey-overest]]. Utan kontrollgrupp och tydlig baslinje är det alltså lätt att förväxla tempo i ett delmoment med faktisk produktivitet."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Svensk vinkel: chefen och juniorernas trappa"
+    },
+    {
+      "typ": "text",
+      "text": "För svenska bolag är Unit4 inget avlägset amerikanskt exempel. Bolaget bedriver enligt Claus Jepsen [[en stor del av sin AI-forskning i Norge, Sverige och Danmark|u4-et-nordics]] och har en bred svensk kundbas. Det som beskrivs i juniintervjuerna – chefer som [[stödjer teamet snarare än leder|u4-km-stodja]] och utvecklare som [[skriver specifikationer i stället för kod|u4-chef-specs]] – ligger i linje med en bredare rollförskjutning. Men det reser en känslig följdfråga om kompetenstrappan."
+    },
+    {
+      "typ": "text",
+      "text": "Den 20 november 2026 pekade Ingenjören på SCB-data där [[etableringsgraden för nyexaminerade ingenjörer sjunkit från klart över 90 procent till drygt 85 procent|u4-ing-scb]] inom vissa utbildningar. Sveriges Ingenjörers samhällspolitiska chef Johan Kreicbergs varnar för kortsiktighet: [[”Om arbetsgivarna hittar sätt att klara sig utan juniorer i dag, vem ska då vara deras seniora specialister om tio år?”|u4-ing-varning]]. Han betonar samtidigt att [[det är för tidigt att avgöra om AI eller konjunkturen driver nedgången|u4-ing-konjunktur]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Fyra kontroller före nästa AI-pilot"
+    },
+    {
+      "typ": "del",
+      "namn": "1. Definiera baslinje före start",
+      "text": "Dokumentera ledtid, kvalitet och felmarginal innan piloten börjar. Annars går det inte att skilja en verklig förbättring från en gynnsam jämförelsepunkt eller selektionsbias."
+    },
+    {
+      "typ": "del",
+      "namn": "2. Mät faktiska releaser, inte kod eller utkast",
+      "text": "NBER w35275 visar att tidig aktivitet lätt kan blåsas upp utan motsvarande leverans. Räkna färdiga releaser, kundnytta och driftsstabilitet – inte commits eller genererade specifikationer."
+    },
+    {
+      "typ": "del",
+      "namn": "3. Räkna in granskningstid och felrättningar",
+      "text": "METR:s studier pekar på att den dolda tiden för promptning, granskning och rättning kan äta upp den upplevda vinsten. Ta med tiden hos både utvecklare och chefer."
+    },
+    {
+      "typ": "del",
+      "namn": "4. Bevaka juniorernas upplärning",
+      "text": "Om AI tar över statusrapportering och enklare koduppgifter försvinner också traditionella instegsmoment. Bestäm medvetet hur nya ingenjörer och analytiker ska tränas i omdöme och specifikation."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Tidslinje och röster",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "8 december 2025",
+        "rubrik": "AI-forskning i Norden bekräftas",
+        "text": "Unit4 uppger i Enterprise Times att [[AI-forskning bedrivs i Norge, Sverige och Danmark|u4-et-nordics]] och att agentisk AI ännu saknar fast prismodell."
+      },
+      {
+        "slag": "handelse",
+        "datum": "Februari–maj 2026",
+        "rubrik": "Intern pilot i sex team",
+        "text": "Unit4 testar AI-stöd i arbetsledning [[februari till maj 2026|u4-chef-pilot]] inom [[sex team|u4-km-utrullning]], en period som Kvalitetsmagasinet beskriver som [[tre månader|u4-km-5-15x]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "11 maj 2026",
+        "belagg": "u4-metr-survey-vals"
+      },
+      {
+        "slag": "handelse",
+        "datum": "23 juni 2026",
+        "rubrik": "Första intervjun i Chef",
+        "text": "Claus Jepsen anger [[fem dagar i stället för sex månader|u4-chef-fem-dagar]] och ett nytt kontrollspann på 36 personer per chef."
+      },
+      {
+        "slag": "rost",
+        "datum": "23 juni 2026",
+        "belagg": "u4-chef-spann"
+      },
+      {
+        "slag": "handelse",
+        "datum": "25 juni 2026",
+        "rubrik": "Ny siffra i Kvalitetsmagasinet",
+        "text": "Två dagar senare anges [[5–15 gånger snabbare produktutveckling|u4-km-5-15x]] och att renodlade AI-chefer inte ska införas."
+      },
+      {
+        "slag": "rost",
+        "datum": "20 november 2026",
+        "belagg": "u4-ing-varning"
+      },
+      {
+        "slag": "handelse",
+        "datum": "30 december 2026",
+        "rubrik": "Uppgifterna sprids igen i Sverige",
+        "text": "[[Breakit rapporterar om piloten via Göteborgs-Posten|u4-breakit-dec]], utan ny data om hur utrullningen gått."
+      }
+    ]
+  },
+  "fragor": [
+    "Hur föll utrullningen till 20 procent av Unit4:s ingenjörsorganisation ut i praktiken under andra halvåret 2026?",
+    "Har antalet mellanchefer på Unit4 faktiskt minskat i bokslut eller organisationsschema, och vad blev den uppmätta ledtiden före och efter?",
+    "Hur skiljer svenska techbolag i praktiken mellan tidsvinst i kod- eller specifikationsfasen och faktisk ökning av felfria releaser?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2026-12-31",
+      "text": "Granskning före publicering: förtydligade Breakits/GP:s koppling till juniintervjuerna, rättade enkätperioden för METR (februari–april 2026), tog bort obelagt ”95-procentigt” på METR:s konfidensintervall, lade till NBER w34836:s förbehåll om jobbomflyttning, förtydligade selektionsbias i METR:s uppföljning samt skärpte avsändarangivelser i belägg och profil."
+    },
+    {
+      "datum": "2026-12-31",
+      "text": "Första versionen publicerad som källkritisk granskning av Unit4:s pilotuppgifter mot NBER, METR och Sveriges Ingenjörer."
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "datum": "2026-12-31",
+  "huvud": "unit4-ai-mellanchefer-minskning",
+  "nytt": [
+    "unit4-ai-mellanchefer-minskning"
+  ],
+  "uppdaterat": [
+    "unit4"
+  ],
+  "signaler": [
+    {
+      "led": "praktik",
+      "utgivare": "John Leitch (Show HN)",
+      "datum": "2026-12-29",
+      "titel": "Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM",
+      "url": "https://john-leitch.github.io/win31.html"
+    },
+    {
+      "led": "praktik",
+      "utgivare": "Jonathan Huang",
+      "datum": "2026-12-30",
+      "titel": "How LLMs work, an intuitive and visual guide",
+      "url": "https://www.jonathanlhuang.com/llms/"
+    },
+    {
+      "led": "marknad",
+      "utgivare": "Tom's Hardware",
+      "datum": "2026-12-30",
+      "titel": "AI is destroying the UK job market — recruitment firm reports a near 80% drop in jobs for graduates, and programming roles are among the most impacted",
+      "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-is-destroying-the-job-market-in-the-uk-a-recruitment-firm-reports-a-near-80-drop-in-jobs-for-graduates-and-programming-roles-are-among-the-most-impacted"
+    },
+    {
+      "led": "marknad",
+      "utgivare": "Breakit",
+      "datum": "2026-12-29",
+      "titel": "200 fick lämna Fortnox – EQT gjorde utdelning på 6,3 miljarder tre veckor tidigare",
+      "url": "https://www.breakit.se/artikel/48390/200-fick-lamna-fortnox-eqt-gjorde-utdelning-pa-6-3-miljarder-tre-veckor-tidigare"
+    },
+    {
+      "led": "vetenskap",
+      "utgivare": "arXiv",
+      "datum": "2026-12-30",
+      "titel": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643"
+    },
+    {
+      "led": "vetenskap",
+      "utgivare": "GitHub",
+      "datum": "2026-12-29",
+      "titel": "Claimed Lean Proofs of Langlands Reciprocity, Grand Riemann, etc.",
+      "url": "https://github.com/constantterm/gln/tree/main"
+    },
+    {
+      "led": "makt",
+      "utgivare": "The New York Times",
+      "datum": "2026-12-29",
+      "titel": "At Private Retreat, Meta A.I. Head Calls Humans 'Retards' Who A.I. Will Supplant",
+      "url": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html"
+    },
+    {
+      "led": "makt",
+      "utgivare": "Breakit",
+      "datum": "2026-12-29",
+      "titel": "Tech-vd:n Sam Liang vill att AI ska spela in allt du säger på jobbet: “Tar tid att anpassa sig”",
+      "url": "https://www.breakit.se/artikel/48391/tech-vd-n-sam-liang-vill-att-ai-ska-spela-in-allt-du-sager-pa-jobbet-tar-tid-att-anpassa-sig"
+    },
+    {
+      "led": "infrastruktur",
+      "utgivare": "Tom's Hardware",
+      "datum": "2026-12-30",
+      "titel": "Broadcom's upcoming AI chip packages to consume 3,000W",
+      "url": "https://www.tomshardware.com/pc-components/liquid-cooling/broadcoms-upcoming-ai-chip-packages-to-consume-3-000w-ai-xpus-pack-6-000-mm2-of-stacked-silicon-and-12-hbm-stacks-frores-multistage-liquidjet-coldplates-step-in-to-cool-extreme-hotspots"
+    },
+    {
+      "led": "infrastruktur",
+      "utgivare": "Tom's Hardware",
+      "datum": "2026-12-30",
+      "titel": "Chinese chip smuggler builds legitimate data center business while selling $400 million worth of banned Nvidia chips",
+      "url": "https://www.tomshardware.com/tech-industry/policy/chinese-chip-smuggler-builds-legitimate-data-center-business-while-selling-usd400-million-worth-of-banned-b200-chips-increasingly-common-scheme-gives-front-companies-financing-and-political-backing-to-buy-substantial-quantity-of-ai-chips"
+    }
+  ]
+}

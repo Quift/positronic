@@ -1,5 +1,40 @@
 [
   {
+    "datum": "2026-12-31",
+    "artikel": "unit4-ai-mellanchefer-minskning",
+    "skede": "före publicering",
+    "poster": [
+      {
+        "fel": "Ingressen, kortraden och brödtexten skrev att Breakits decemberartikel härrörde från två juniintervjuer.",
+        "ratt": "Breakit citerar Göteborgs-Posten (med egna Jepsen-citat som inte finns i junitexterna), men upprepar samma pilotsiffror från våren som redan rapporterades i Chef och Kvalitetsmagasinet i juni utan nytt utfall."
+      },
+      {
+        "fel": "METR:s enkät bland 349 tekniska yrkespersoner daterades till maj 2026.",
+        "ratt": "Enkäten genomfördes februari–april 2026 och publicerades den 11 maj 2026."
+      },
+      {
+        "fel": "Belägget u4-metr-feb-ci kallade konfidensintervallen ”95-procentigt”, och artikeln skrev otydligt ”30–50 procent valde bort uppgifter” utan METR:s förbehåll om riktningen på selektionsbiasen.",
+        "ratt": "”95-procentigt” är borttaget (det anges inte i källan). Texten anger nu 30–50 procent av utvecklarna samt att METR bedömer att selektionen snarare trycker ned den uppmätta tidsvinsten."
+      },
+      {
+        "fel": "Artikeln utelämnade NBER w34836:s förbehåll om jobbomflyttning bredvid ”i princip noll nettoeffekt” samt perioden och ”arbets-” på produktivitetssiffrorna.",
+        "ratt": "Förbehållet att över 40 procent av bolagen väntar sig positiva eller negativa jobbeffekter som tar ut varandra totalt sett står nu bredvid siffran, liksom treårsperioderna och ”arbetsproduktivitetstillväxt”."
+      },
+      {
+        "fel": "Det översatta citatet i u4-metr-survey-vals utelämnade en parentes utan markering.",
+        "ratt": "Parentesen ”(vilket vi väntar oss ska vara högre än värdeförändringen)” är återinförd."
+      },
+      {
+        "fel": "Brödtexten skrev ”4,5 team” för 75 procent av sex projekt, förloppets pilotrad kopplade fel belägg till ”sex ingenjörsteam” och ”tre månader”, och skillnaden mellan 20 procent av arbetsstyrkan (Chef) och ingenjörsorganisationen (KM) saknades.",
+        "ratt": "Ändrat till ”4,5 projekt”, beläggslänkarna i tidslinjen är rättade och skillnaden mellan Chef och Kvalitetsmagasinet redovisas."
+      },
+      {
+        "fel": "Flera beläggs avsändare blandade reporter och intervjuperson, panelens not tillskrev Kvalitetsmagasinet siffran 5–15x, och profilen/u4-et-fte påstod generellt att publik prislista saknas.",
+        "ratt": "Avsändare och panelnot förtydligar nu när källan återger Claus Jepsen respektive Johan Kreicbergs, och prisformuleringen begränsas till vad källan faktiskt anger."
+      }
+    ]
+  },
+  {
     "datum": "2026-12-30",
     "artikel": "google-gemini-4-kodstold-8k",
     "skede": "före publicering",

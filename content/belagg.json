@@ -481,5 +481,306 @@
     "text": "Om ”modellkod” avser inferensstacken eller omkringliggande system är det enligt Guerrero-Saade inte särskilt oroande, men om det är en omskrivning för modellvikter rör det sig om en helt annan allvarsnivå.",
     "original": "\"Assuming 'model code' refers to their inferencing stack or surrounding systems, this isn't all that worrying,\" said Juan Andres Guerrero-Saade, distinguished fellow for security and AI research at cybersecurity firm SentinelOne, referring to the software setup that runs a trained AI model to produce answers. \"If it's opaque shorthand for 'model weights,' then that's a different level of concern altogether.",
     "kontrollerad": "2026-12-30"
+  },
+  "u4-breakit-dec": {
+    "kalla": "u4-breakit",
+    "vem": "Breakit",
+    "text": "Breakit publicerade sin artikel om Unit4 den 30 december 2026 med hänvisning till Göteborgs-Posten.",
+    "original": "Mjukvarubolaget Unit4 testade i våras att låta AI kliva in som mellanchef för sex ingenjörsteam under några månader, rapporterar Göteborgs-Posten",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-breakit-tre-till-en": {
+    "kalla": "u4-breakit",
+    "vem": "Breakit",
+    "text": "I Breakits sammanfattning heter det att tre mellanchefer kunde ersättas av en och att samma produkt togs fram på fem dagar i stället för sex månader.",
+    "original": "Resultatet blev att tre mellanchefer kunde ersättas av en, och att de AI-ledda teamen tog fram samma produkt på fem dagar som det tidigare tog sex månader att göra.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-chef-datum": {
+    "kalla": "u4-chef",
+    "vem": "Chef",
+    "text": "Chefs intervju med Claus Jepsen om AI-experimentet på Unit4 publicerades den 23 juni 2026.",
+    "original": "Ulrika Fjällborg\nPublicerad\n2026-06-23",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-chef-pilot": {
+    "kalla": "u4-chef",
+    "vem": "Chef",
+    "text": "Unit4 testade arbetssättet i praktiken under februari till maj 2026.",
+    "original": "Precis det har systemleverantörsbolaget Unit4:s teknikchef testat i praktiken under februari till maj i år.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-chef-fem-dagar": {
+    "kalla": "u4-chef",
+    "vem": "Chef",
+    "text": "Enligt Chef byggde de AI-ledda pilotteamen samma produkt på fem dagar som tidigare tog sex månader när de fick tydliga specifikationer och bolagets regler.",
+    "original": "Men när de skrev mycket tydliga specifikationer och gav AI tillgång till bolagets konstitutionella regler kunde de AI-ledda teamen göra samma produkt på fem dagar som det tidigare tog dem sex månader att framställa.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-chef-spann-fore": {
+    "kalla": "u4-chef",
+    "vem": "Chef",
+    "text": "Före omorganisationen hade varje chef på Unit4 18 medarbetare.",
+    "original": "Hittills har varje chef haft 18 medarbetare:",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-chef-spann": {
+    "kalla": "u4-chef",
+    "vem": "Claus Jepsen, teknikchef på Unit4, i Chef",
+    "text": "”I den nya organisationen ska en chef i stället ha 36 personer eftersom vi tar bort två tredjedelar av deras arbetsuppgifter.”",
+    "original": "I den nya organisationen ska en chef i stället ha 36 personer eftersom vi tar bort två tredjedelar av deras arbetsuppgifter",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-chef-75": {
+    "kalla": "u4-chef",
+    "vem": "Chef (återger Claus Jepsen)",
+    "text": "Av de sex pilotprojekten beskriver Claus Jepsen 75 procent som lyckade, och första utrullningen omfattar 20 procent av arbetsstyrkan med Mistral och kanadensiska Cohere (felstavat Cohera i Chef).",
+    "original": "Av de sex projekten beskriver han 75 procent som lyckade. Nu när de ska börja införa arbetssättet på 20 procent av arbetsstyrkan i ett första steg fokuserar de på europeiskt byggd AI, som Mistral och kanadensiska Cohera.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-chef-manniska": {
+    "kalla": "u4-chef",
+    "vem": "Claus Jepsen, teknikchef på Unit4, i Chef",
+    "text": "I Chef säger Claus Jepsen att budgetfrågor, konfliktlösning och karriärutveckling ska skötas av människor eftersom bolaget inte litar på att AI klarar det.",
+    "original": "Budgetfrågor, konfliktlösning och karriärutveckling för medarbetarna. Det ska människor göra, det litar vi inte på att AI klarar",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-chef-specs": {
+    "kalla": "u4-chef",
+    "vem": "Claus Jepsen, teknikchef på Unit4, i Chef",
+    "text": "Claus Jepsen beskriver att mjukvaruutvecklarens roll skiftar från att skriva kod till att skriva specifikationer till AI.",
+    "original": "Att vara mjukvaruutvecklare handlar inte längre om att skriva datakod utan om att skriva specifikationer till AI",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-km-ingen-aichef": {
+    "kalla": "u4-km",
+    "vem": "Kvalitetsmagasinet",
+    "text": "Två dagar efter Chef-intervjun betonar Kvalitetsmagasinet att renodlade AI-chefer inte finns eller ska införas på Unit4.",
+    "original": "Samtidigt som han poängterar att vissa uppgifter som en mellanchef har också skulle kunna uppfyllas av AI så är renodlade AI-chefer inget som finns eller kommer att finnas på Unit4.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-km-utrullning": {
+    "kalla": "u4-km",
+    "vem": "Kvalitetsmagasinet",
+    "text": "Kvalitetsmagasinet uppger att strukturen testades i sex ingenjörsteam och rullas ut till 20 procent av ingenjörsorganisationen.",
+    "original": "Under våren testades den nya strukturen inom sex team i ingenjörsorganisationen. Nu rullas modellen ut till 20 procent av hela ingenjörsorganisationen, med målet att skapa mer självförsörjande team med färre ledningslager.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-km-5-15x": {
+    "kalla": "u4-km",
+    "vem": "Kvalitetsmagasinet (återger Claus Jepsen)",
+    "text": "Den 25 juni uppger Claus Jepsen i Kvalitetsmagasinet att effektiviteten ökat så att det går 5–15 gånger snabbare att bygga produkter.",
+    "original": "Experimentet pågick i tre månader och tillsammans med AI-lösningar menar Claus Jepsen att effektiviteten ökat där det nu går 5-15 gånger snabbare att bygga produkter.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-km-konflikt": {
+    "kalla": "u4-km",
+    "vem": "Claus Jepsen, CTO på Unit4, i Kvalitetsmagasinet",
+    "text": "I Kvalitetsmagasinet säger Jepsen att AI potentiellt skulle kunna medla mellan två konflikterande åsikter.",
+    "original": "AI skulle också kunna medla mellan två konflikterande åsikter.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-km-stodja": {
+    "kalla": "u4-km",
+    "vem": "Claus Jepsen, CTO på Unit4, i Kvalitetsmagasinet",
+    "text": "Jepsen beskriver den omdefinierade chefsrollen som att stödja teamet snarare än att leda det.",
+    "original": "Chefen finns där för att stödja teamet snarare än att leda i vårt nya arbetssätt.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-ta-kunder": {
+    "kalla": "u4-ta",
+    "vem": "TA Associates",
+    "text": "Unit4 har enligt ägaren TA Associates fler än 6 000 kunder inom bland annat tjänstesektor, offentlig sektor, ideell verksamhet och utbildning.",
+    "original": "The Company serves more than 6,000 customers across a number of sectors, including professional services, public sector, nonprofit and education.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-ta-buyout": {
+    "kalla": "u4-ta",
+    "vem": "TA Associates",
+    "text": "TA Associates köpte ut Unit4 i mars 2021 i en affär värd över 2 miljarder USD.",
+    "original": "Unit4 Announces Strategic Growth Buyout by TA Associates for a Transaction Value in Excess of US$2 Billion",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-ta-ceo": {
+    "kalla": "u4-ta",
+    "vem": "TA Associates",
+    "text": "Unit4 meddelade ett vd-byte den 10 januari 2025.",
+    "original": "Jan. 10, 2025\nUnit4 Announces CEO Transition",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-et-devcenters": {
+    "kalla": "u4-et",
+    "vem": "Enterprise Times",
+    "text": "Unit4 har fyra huvudsakliga utvecklingscenter i Polen, Spanien, Portugal och Indonesien.",
+    "original": "Unit4 has four major development teams: Poland (since 2009), Spain (since 2013), Portugal (since 2019), and the most recent, Indonesia (2021).",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-et-nordics": {
+    "kalla": "u4-et",
+    "vem": "Claus Jepsen, CTO på Unit4, i Enterprise Times",
+    "text": "En stor del av Unit4:s AI-forskning bedrivs i Norden – i Norge, Sverige och Danmark.",
+    "original": "A lot of our AI research is done in the Nordics, out of Norway, Sweden and Denmark.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-et-dc": {
+    "kalla": "u4-et",
+    "vem": "Enterprise Times",
+    "text": "Unit4 driver åtta datacenter, varav två i Oslo på Azure, ett Azure-datacenter i Sverige samt egen colocation, Amsterdam och Irland.",
+    "original": "Jepsen revealed that Unit4 has eight data centres. One in APAC, one in North America, and two in Oslo on Azure. There is also an Azure data centre in Sweden, alongside its own private Colo, as well as Amsterdam and Ireland.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-et-pricing": {
+    "kalla": "u4-et",
+    "vem": "Claus Jepsen, CTO på Unit4, i Enterprise Times",
+    "text": "I december 2025 uppger Claus Jepsen att ingen vet hur agentisk AI ska prissättas och att den i nuläget ingår paketerat i abonnemang baserade på heltidsekvivalenter eller användare.",
+    "original": "We don’t know how to price it. I don’t think anyone knows. Currently, it is bundled in.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-et-fte": {
+    "kalla": "u4-et",
+    "vem": "Claus Jepsen, CTO på Unit4, i Enterprise Times",
+    "text": "Unit4:s befintliga affärssystem prissätts efter heltidsekvivalenter (FTE) eller antal användare, utan angivet listpris i USD per månad i källan.",
+    "original": "Today, we have different pricing models that are based on FTEs or users.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-et-teams": {
+    "kalla": "u4-et",
+    "vem": "Enterprise Times",
+    "text": "90 procent av Unit4:s kundbas använder Microsoft Teams.",
+    "original": "Jepsen shared that 90% of its customer base uses Microsoft Teams.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-nber-commits": {
+    "kalla": "u4-nber-35275",
+    "vem": "Demirer, Musolff och Yang, NBER Working Paper 35275",
+    "text": "Bland över 500 000 GitHub-utvecklare ökar commits kumulativt med 30 procent för autocomplete, 180 procent för interaktiva agenter och 240 procent för autonoma agenter.",
+    "original": "using data on more than 500,000 GitHub developers combined with their AI usage telemetry. In a matched event study design, we find that autocomplete, interactive coding agents, and autonomous coding agents each significantly increase coding activity (“commits”), with respective cumulative effects of 30%, 180%, and 240%.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-nber-attenuation": {
+    "kalla": "u4-nber-35275",
+    "vem": "Demirer, Musolff och Yang, NBER Working Paper 35275",
+    "text": "Effekten på +240 procent fler commits faller skarpt genom produktionskedjan till +80 procent fler projekt och endast +30 procent fler faktiska releaser.",
+    "original": "These gains, however, attenuate sharply across the production hierarchy: the 240% cumulative effect falls to 80% for the number of projects, and to 30% for actual releases.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-nber-elasticity": {
+    "kalla": "u4-nber-35275",
+    "vem": "Demirer, Musolff och Yang, NBER Working Paper 35275",
+    "text": "Substitutionselasticiteten mellan AI och mänskligt arbete uppskattas till 0,23, vilket tyder på stark komplementaritet snarare än enkel ersättning.",
+    "original": "with an estimated elasticity of substitution of 0.23 between AI and human effort, which indicates strong complementarities.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-nber-marketplaces": {
+    "kalla": "u4-nber-35275",
+    "vem": "Demirer, Musolff och Yang, NBER Working Paper 35275",
+    "text": "På fyra stora mjukvarumarknadsplatser ökar antalet nya appar kraftigt men utan någon ökning av den totala användningen.",
+    "original": "We further confirm these results across four major software marketplaces, finding a sharp increase in the number of new apps but no increase in total usage.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-nber-firm-sample": {
+    "kalla": "u4-nber-34836",
+    "vem": "Yotzov, Barrero, Bloom m.fl., NBER Working Paper 34836",
+    "text": "Enkäten sommaren 2026 omfattar nära 9 000 vd:ar, CFO:er och högre chefer i sju länder (USA, Storbritannien, Tyskland, Australien, Kanada, Mexiko och Sydafrika).",
+    "original": "We survey nearly 9,000 CFOs, CEOs and senior executives at firms in the US, UK, Germany, Australia, Canada, Mexico and South Africa in Summer 2026 on AI adoption and its effects on jobs and productivity.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-nber-adoption": {
+    "kalla": "u4-nber-34836",
+    "vem": "Yotzov, Barrero, Bloom m.fl., NBER Working Paper 34836",
+    "text": "78 procent av bolagen använder AI och amerikanska företag väntas lägga 2 000 USD per anställd under 2026, där 2 procent av bolagen står för över 50 procent av utgifterna.",
+    "original": "First, 78% of firms use AI, with US firms expecting to spend $2,000 per employee on AI-related expenditures in 2026, implying around $300 billion in aggregate annual firm spending. This AI spending is highly concentrated, with just 2% of firms accounting for over 50% of total spending.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-nber-jobs": {
+    "kalla": "u4-nber-34836",
+    "vem": "Yotzov, Barrero, Bloom m.fl., NBER Working Paper 34836",
+    "text": "Cheferna rapporterar i princip noll nettoeffekt av AI på sysselsättningen de senaste tre åren och väntar sig liten nettoeffekt även kommande tre år.",
+    "original": "Third, executives report that AI has had essentially no net effect on firm employment over the last 3 years, and predict little net impact over the next 3 years.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-nber-prod": {
+    "kalla": "u4-nber-34836",
+    "vem": "Yotzov, Barrero, Bloom m.fl., NBER Working Paper 34836",
+    "text": "AI bedöms ha höjt den årliga produktivitetstillväxten med 0,2 procent de senaste tre åren, med förväntan om 0,6 procent per år framöver.",
+    "original": "Fourth, executives report AI adoption has raised annual labor productivity growth by 0.2% over the last 3 years, a modest impact, but expect a substantially larger 0.6% per annum boost over the next 3 years.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-metr-rct-sample": {
+    "kalla": "u4-metr-rct",
+    "vem": "Becker, Rush, Barnes och Rein, METR / arXiv",
+    "text": "METR:s randomiserade studie omfattar 16 erfarna open-source-utvecklare som slutförde 246 uppgifter i mogna kodarkiv där de haft i snitt fem års erfarenhet.",
+    "original": "16 developers with moderate AI experience complete 246 tasks in mature projects on which they have an average of 5 years of prior experience.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-metr-rct-result": {
+    "kalla": "u4-metr-rct",
+    "vem": "Becker, Rush, Barnes och Rein, METR / arXiv",
+    "text": "Utvecklarna väntade sig 24 procent kortare tid före studien och gissade 20 procent kortare tid efteråt, men AI-verktyg förlängde i stället uppgiftstiden med 19 procent.",
+    "original": "Before starting tasks, developers forecast that allowing AI will reduce completion time by 24%. After completing the study, developers estimate that allowing AI reduced completion time by 20%. Surprisingly, we find that allowing AI actually increases completion time by 19%--AI tooling slowed developers down.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-metr-feb-weak": {
+    "kalla": "u4-metr-feb",
+    "vem": "Becker, Rush, Cunningham, Rein och Mahamud, METR",
+    "text": "METR bedömer att nyare AI-verktyg tidigt 2026 troligen snabbar upp utvecklare mer än 2025, men att selektionseffekter gör datan till mycket svagt bevis för storleken.",
+    "original": "Based on conversations with study participants, we believe it is likely that developers are more sped up from AI tools now — in early 2026 — compared to our estimates from early 2025. However, because of the selection effects in our experiment, our data is only very weak evidence for the size of this increase.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-metr-feb-ci": {
+    "kalla": "u4-metr-feb",
+    "vem": "METR",
+    "text": "I uppföljningen uppmäts -18 procent uppgiftstid för återkommande utvecklare (konfidensintervall: -38 till +9 procent) och -4 procent för nyrekryterade (-15 till +9 procent).",
+    "original": "For the subset of the original developers who participated in the later study, we now estimate a speedup of -18% with a confidence interval between -38% and +9%. Among newly-recruited developers the estimated speedup is -4%, with a confidence interval between -15% and +9%.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-metr-feb-select": {
+    "kalla": "u4-metr-feb",
+    "vem": "METR",
+    "text": "30 till 50 procent av utvecklarna valde bort uppgifter de inte ville göra utan AI.",
+    "original": "When surveyed, 30% to 50% of developers told us that they were choosing not to submit some tasks because they did not want to do them without AI.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-metr-survey-sample": {
+    "kalla": "u4-metr-may",
+    "vem": "Joel Becker, METR",
+    "text": "Enkäten i februari–april 2026 omfattar 349 tekniska yrkespersoner, varav 87 mjukvaruingenjörer.",
+    "original": "In February–April 2026, we ran a survey of 349 technical workers (including 87 software engineers, 71 researchers, 129 academics and PhD students, and 48 founders and managers) about their usage of AI tools.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-metr-survey-vals": {
+    "kalla": "u4-metr-may",
+    "vem": "Joel Becker, forskare på METR",
+    "text": "”Deltagarna självrapporterade en medianförändring på 1,4–2x i arbetsvärde tack vare AI-verktyg. Medianen för självrapporterad hastighetsförändring (vilket vi väntar oss ska vara högre än värdeförändringen) är 3x.”",
+    "original": "Participants self-reported a median 1.4–2x change in the value in their work due to AI tools. The median self-reported speed change (which we expect to be higher than value change) is 3x.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-metr-survey-overest": {
+    "kalla": "u4-metr-may",
+    "vem": "Joel Becker, METR",
+    "text": "METR lyfter fram att deltagarna i början av 2025 överskattade AI:s tidsbesparing med i snitt 40 procentenheter.",
+    "original": "our study in early 2025 found that people overestimated AI’s effect on their time spent on tasks by 40 percentage points on average.",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-ing-scb": {
+    "kalla": "u4-ingenjoren",
+    "vem": "Ingenjören (med hänvisning till SCB)",
+    "text": "SCB-data visar att etableringsgraden för nyexaminerade ingenjörer inom vissa utbildningsriktningar har sjunkit från klart över 90 procent till drygt 85 procent.",
+    "original": "Enligt SCB har etableringsgraden för nyexaminerade sjunkit från klart över 90 procent till drygt 85 procent inom vissa utbildningsriktningar",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-ing-varning": {
+    "kalla": "u4-ingenjoren",
+    "vem": "Johan Kreicbergs, samhällspolitisk chef, Sveriges Ingenjörer",
+    "text": "”Om arbetsgivarna hittar sätt att klara sig utan juniorer i dag, vem ska då vara deras seniora specialister om tio år?”",
+    "original": "Om arbetsgivarna hittar sätt att klara sig utan juniorer i dag, vem ska då vara deras seniora specialister om tio år?",
+    "kontrollerad": "2026-12-31"
+  },
+  "u4-ing-konjunktur": {
+    "kalla": "u4-ingenjoren",
+    "vem": "Ingenjören (återger Johan Kreicbergs)",
+    "text": "Kreicbergs betonar att det är för tidigt att slå fast om nedgången för nyexaminerade beror på AI-skiftet eller konjunkturen.",
+    "original": "Men Johan Kreicbergs menar att det är för tidigt att slå fast att AI är den avgörande orsaken och att den stora utmaningen är att veta om det beror på teknikskiftet eller konjunkturen",
+    "kontrollerad": "2026-12-31"
   }
 }
