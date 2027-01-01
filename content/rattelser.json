@@ -1,5 +1,36 @@
 [
   {
+    "datum": "2027-01-01",
+    "artikel": "p256-ai-kryptografi-nist-webblasare",
+    "skede": "före publicering",
+    "poster": [
+      {
+        "fel": "Artikeln, panelnoten, profilen och belägget p256-chrome-stats översatte engelskans ”unexpired” till ”outgångna” TLS-certifikat, vilket betyder motsatsen.",
+        "ratt": "Ändrat överallt till ”ej utgångna (giltiga)” TLS-certifikat, och tidsaspekten ”skulle per 2 dec 2026 löpa ut före 15 mars 2027” samt ungefärligheten i ”omkring 25 %” / ”över 99 %” har tydliggjorts i kortraden, panelen och profilen."
+      },
+      {
+        "fel": "Panelrutan Leaf-nycklar angav ”Chrome, Firefox och Edge” under ett Chrome-specifikt belägg (p256-chrome-leaf); Edge-bloggen avser explicit CA-nycklar och rekommenderar samtidigt byte av servernyckel.",
+        "ratt": "Underrubriken i panelrutan begränsas nu till ”Gäller bara CA-nycklar i Chrome” så att panelen har fullt stöd i sitt belägg."
+      },
+      {
+        "fel": "Belägget p256-cf-windows listade Cloudflare Blog som avsändare för Windows Trusted Root Certificate Programs besked.",
+        "ratt": "Avsändaren anger nu Windows Trusted Root Certificate Program, återgiven av Cloudflare Blog."
+      },
+      {
+        "fel": "Shafi Goldwassers debattartikel i Fortune beskrevs som ”konstaterar i Fortune” utan att nämna hennes kommersiella roll i Duality Technologies.",
+        "ratt": "Texten och beläggen anger nu att det är en debattartikel i Fortune och att Goldwasser är medgrundare till Duality Technologies, som säljer homomorfisk kryptering."
+      },
+      {
+        "fel": "Flera förbehåll saknades: 14× BoringSSL gäller P-384-signering i riktmärken (inlämnat för granskning uppströms), Cloudflares 15 januari är en plan, NIST:s 2032-gräns är planerad och 2027-förbudet har legacy-undantag, Gutmanns 2 500 avser organisationer utan belägg för angrepp, och NCSC:s 2030/2035 är en målsättning i linje med NIS2.",
+        "ratt": "Förbehåll, enheter och planstatus är tillagda i artikeln, profilen och berörda belägg."
+      },
+      {
+        "fel": "Dagsidans Science-signal ”Honest errors or fraud? AI audits of scientific papers raise host of questions” var daterad 2026-12-31.",
+        "ratt": "Rättat till publiceringsdatumet 2026-12-30."
+      }
+    ]
+  },
+  {
     "datum": "2026-12-31",
     "artikel": "unit4-ai-mellanchefer-minskning",
     "skede": "före publicering",

@@ -782,5 +782,306 @@
     "text": "Kreicbergs betonar att det är för tidigt att slå fast om nedgången för nyexaminerade beror på AI-skiftet eller konjunkturen.",
     "original": "Men Johan Kreicbergs menar att det är för tidigt att slå fast att AI är den avgörande orsaken och att den stora utmaningen är att veta om det beror på teknikskiftet eller konjunkturen",
     "kontrollerad": "2026-12-31"
+  },
+  "p256-nsa-datum": {
+    "kalla": "p256-nsa",
+    "vem": "NSA",
+    "text": "Det uppföljande gemensamma uttalandet från ODNI, ONCD, NSA, CISA och NIST publicerades den 30 december 2026.",
+    "original": "Press Release | Dec. 30, 2026",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cisa-tre": {
+    "kalla": "p256-cisa",
+    "vem": "ODNI, ONCD, NSA, CISA & NIST",
+    "text": "Av de fyra utpekade kategorierna bedöms DSA, föråldrade Diffie-Hellman-grupper och pairing-baserad kryptografi som mest sårbara och bör åtgärdas omedelbart.",
+    "original": "Of the above, DSA, the deprecated Diffie-Hellman groups, and pairing-based cryptography are the most vulnerable and should be mitigated immediately by configuring or updating to approved cryptography, implementing other compensating controls which eliminate exposure to adversary attack, and/or adding layers of protection until full configuration or updates can be implemented.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cisa-ike": {
+    "kalla": "p256-cisa",
+    "vem": "ODNI, ONCD, NSA, CISA & NIST",
+    "text": "De föråldrade Diffie-Hellman-grupper som pekas ut omfattar bland annat IKE-grupperna 22, 23 och 24.",
+    "original": "Deprecated Diffie-Hellman groups (such as IKE groups 22, 23 and 24)",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cisa-kurvor": {
+    "kalla": "p256-cisa",
+    "vem": "ODNI, ONCD, NSA, CISA & NIST",
+    "text": "Den fjärde kategorin gäller primtalsfältskurvor utöver P-384 och P-521, bland annat EC DH P-256, EC DSA P-256 och Ed25519.",
+    "original": "Cryptography based on Prime Field Elliptic Curves other than P-384 or P-521 (such as EC DH P-256, EC DSA P-256, or Ed25519)",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cisa-eo": {
+    "kalla": "p256-cisa",
+    "vem": "ODNI, ONCD, NSA, CISA & NIST",
+    "text": "Uttalandet knyter an till USA:s presidentorder Executive Order 14412, undertecknad i juni 2026.",
+    "original": "Executive Order 14412 (“Securing the Nation Against Advanced Cryptographic Attacks”), which President Trump signed in June 2026.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-nist-updated": {
+    "kalla": "p256-nist",
+    "vem": "NIST CSRC",
+    "text": "NIST:s uppdaterade övergångsriktlinjer för kryptografiska algoritmer dateras den 30 december 2026.",
+    "original": "Last Updated: December 30, 2026",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-nist-nu": {
+    "kalla": "p256-nist",
+    "vem": "NIST CSRC",
+    "text": "Elliptiska kurvor under 384 bitar, inklusive P-256 och Ed25519, klassas nu som deprecated, medan finit-fälts Diffie-Hellman och MQV med FIPS 186-liknande parametrar redan är otillåtna.",
+    "original": "Now: elliptic-curve cryptography on curves smaller than 384 bits, including P-256 and Ed25519, is deprecated. NIST recommends migrating off these curves now. Finite-field Diffie-Hellman and MQV with FIPS 186-type parameters are disallowed.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-nist-2027": {
+    "kalla": "p256-nist",
+    "vem": "NIST CSRC",
+    "text": "Efter den 31 december 2027 blir elliptiska kurvor under 384 bitar otillåtna för ny användning, med undantag endast för att verifiera gamla signaturer och räkna om nycklar för redan skyddad information.",
+    "original": "After December 31, 2027: those elliptic curves are disallowed. The only exception is legacy use: verifying signatures and recomputing keys for information that is already protected.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-nist-2028": {
+    "kalla": "p256-nist",
+    "vem": "NIST CSRC",
+    "text": "Efter den 31 december 2028 klassas övriga kvantsårbara publika nyckelalgoritmer som RSA samt P-384 och större kurvor som deprecated.",
+    "original": "After December 31, 2028: other quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography on P-384 and larger curves, are deprecated.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-nist-2032": {
+    "kalla": "p256-nist",
+    "vem": "NIST CSRC",
+    "text": "Kvantsårbara publika nyckelalgoritmer planeras förbjudas generellt efter den 31 december 2032.",
+    "original": "After December 31, 2032: quantum-vulnerable public-key algorithms are planned to be generally disallowed.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-nist-pqc": {
+    "kalla": "p256-nist",
+    "vem": "NIST CSRC",
+    "text": "NIST uppger att myndigheten har granskat den nya forskningen och står fast vid säkerheten i sina PQC-standarder ML-KEM (FIPS 203), ML-DSA (FIPS 204) och SLH-DSA (FIPS 205).",
+    "original": "NIST has assessed the recent research and remains confident in the security of its PQC standards. NIST is therefore accelerating the transition from quantum-vulnerable public-key algorithms, such as RSA and elliptic-curve cryptography, to ML-KEM (FIPS 203), ML-DSA (FIPS 204) and SLH-DSA (FIPS 205):",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-chrome-datum": {
+    "kalla": "p256-chrome-ccadb",
+    "vem": "Chrome Root Program",
+    "text": "Från den 15 mars 2027 kl. 00.00 UTC planerar Chrome 164 och senare att blockera TLS-certifikat som kedjar till en rot i Chrome Root Store om någon CA-nyckel i kedjan använder ECDSA P-256.",
+    "original": "starting at 00:00:00 UTC on March 15, 2027, Chrome plans to block TLS server authentication certificates that chain to a root in the Chrome Root Store if any CA certificate in the chain has an ECDSA P-256 (secp256r1) key. Chrome expects to enforce this change in version 164 and higher.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-chrome-leaf": {
+    "kalla": "p256-chrome-ccadb",
+    "vem": "Chrome Root Program",
+    "text": "Kundernas egna servernycklar (leaf-certifikat) berörs inte i detta steg och fortsätter att fungera så länge ingen CA-nyckel i kedjan använder P-256.",
+    "original": "Subscriber keys are not affected at this time. A leaf certificate with a P-256 key will continue to work as long as no CA certificate in its chain uses P-256.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-chrome-stats": {
+    "kalla": "p256-chrome-ccadb",
+    "vem": "Chrome Root Program",
+    "text": "Per den 2 december 2026 använde cirka 330 underordnade CA-certifikat och 3 rötter i Chrome Root Store (drivna av 8 CA-ägare) en P-256-nyckel, vilket stod för omkring 25 procent av ej utgångna (giltiga) TLS-certifikat som Chrome litar på – varav över 99 procent per det datumet skulle löpa ut före 15 mars 2027.",
+    "original": "As of December 2, 2026, approximately 330 of the subordinate CA certificates trusted by Chrome for TLS have a P-256 key, as do 3 roots in the Chrome Root Store. These are operated by 8 CA Owners and account for about 25% of unexpired TLS certificates trusted by Chrome. As of that date, more than 99% of those certificates were due to expire before March 15, 2027.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-chrome-earlier": {
+    "kalla": "p256-chrome-ccadb",
+    "vem": "Chrome Root Program",
+    "text": "Chrome varnar för att nya uppgifter kan leda till att stoppdatumet tidigareläggs eller att fler algoritmer och även servercertifikat begränsas med kortare varsel.",
+    "original": "As new information emerges, we may need to take further action. That could mean moving this date earlier, or restricting additional algorithms or key sizes, including for subscriber certificates.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-gblog-privat": {
+    "kalla": "p256-chrome-blog",
+    "vem": "Google Security Blog",
+    "text": "Ändringen i Chrome omfattar inte P-256-rötter eller underordnade CA:er i lokalt betrodda privata PKI-miljöer.",
+    "original": "Chrome will not block P-256 root or intermediate CAs in locally trusted private PKIs as a part of this change.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-mozilla-leaf": {
+    "kalla": "p256-mozilla",
+    "vem": "Ben Wilson, Mozilla Root CA Program",
+    "text": "Från den 15 mars 2027 slutar Firefox lita på intermediära och rotcertifikat med P-256-nycklar, men ändringen påverkar inte leaf-certifikat med P-256-nycklar.",
+    "original": "From that date, Firefox will no longer trust intermediate or root certificates that use a P-256 key. The change does not affect leaf certificates that contain P-256 keys.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-mozilla-bugzilla": {
+    "kalla": "p256-mozilla",
+    "vem": "Ben Wilson, Mozilla Root CA Program",
+    "text": "Berörda certifikatutfärdare måste publicera offentliga statusrapporter varannan vecka i Bugzilla över hur många certifikat på P-256-kedjor som fortfarande gäller den 15 mars och ännu inte har ersatts.",
+    "original": "affected CAs must publish a fortnightly progress report in Bugzilla. The public report must give the number of certificates on P-256 chains that will still be valid on March 15 and how many of them have not been replaced.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-mozilla-mtc": {
+    "kalla": "p256-mozilla",
+    "vem": "Ben Wilson, Mozilla Root CA Program",
+    "text": "Mozilla siktar på stöd för Merkle Tree Certificates (MTC) i Firefox under första kvartalet 2027.",
+    "original": "We aim to support Merkle Tree Certificates (MTCs) in Firefox in Q1 2027.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-edge-datum": {
+    "kalla": "p256-edge",
+    "vem": "Kyle Pflug, Microsoft Edge",
+    "text": "Den 15 mars 2027 slutar Microsoft Edge lita på webbplatscertifikat som kedjar till en CA med ECDSA P-256-nyckel, vilket ger besökare en helsidesvarning.",
+    "original": "By March 15, 2027, Edge will stop trusting any site certificate that chains to a CA with an ECDSA P-256 key. Visitors to the site will see a full-page warning.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-edge-webview": {
+    "kalla": "p256-edge",
+    "vem": "Kyle Pflug, Microsoft Edge",
+    "text": "Samma förändringar gäller även appar som använder Microsoft WebView2.",
+    "original": "These changes also apply to apps using Microsoft WebView2",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-le-384": {
+    "kalla": "p256-letsencrypt",
+    "vem": "Josh Aas, ISRG / Let's Encrypt",
+    "text": "Let's Encrypts ECDSA-rötter och intermediärer använder redan 384-bitars nycklar.",
+    "original": "Let’s Encrypt’s ECDSA roots and intermediates use 384 bit keys.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-le-rsa": {
+    "kalla": "p256-letsencrypt",
+    "vem": "Josh Aas, ISRG / Let's Encrypt",
+    "text": "Let's Encrypts RSA-rötter använder 4 096 bitar och RSA-intermediärerna använder 2 048 bitar.",
+    "original": "Let’s Encrypt’s RSA roots use 4096 bit keys and our RSA intermediates use 2048 bit keys.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-le-mtc": {
+    "kalla": "p256-letsencrypt",
+    "vem": "Josh Aas, ISRG / Let's Encrypt",
+    "text": "Let's Encrypt påskyndar arbetet med post-kvantcertifikat (MTC) och siktar på generell tillgänglighet tidigt i februari 2027.",
+    "original": "Given recent information, we will be accelerating this work. We do not have a specific timeline to announce, but we are aiming to make MTCs generally available in early February 2027.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cf-utnyttjas": {
+    "kalla": "p256-cloudflare",
+    "vem": "Sharon Goldberg, Alex Krivit & Steve Goldsmith, Cloudflare",
+    "text": "”Dessa svagheter, som upptäcktes av AI och sedan rapporterades till USA:s regering, kan utnyttjas utan en kvantdator.” (Cloudflares påstående saknar publicerade tekniska bevis.)",
+    "original": "These weaknesses, which were discovered by AI and then disclosed to the U.S. government, can be exploited without a quantum computer.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cf-windows": {
+    "kalla": "p256-cloudflare",
+    "vem": "Windows Trusted Root Certificate Program, återgiven av Cloudflare Blog",
+    "text": "Windows Trusted Root Certificate Program har meddelat att Windows slutar lita på P-256 CA-certifikat den 23 februari 2027.",
+    "original": "Windows Trusted Root Certificate Program advised that Windows will distrust P-256 CA certificates on February 23, 2027, and Edge will do the same on March 15, 2027.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cf-100m": {
+    "kalla": "p256-cloudflare",
+    "vem": "Cloudflare Blog",
+    "text": "Cloudflare uppger att bolaget nyutfärdar över 100 miljoner hanterade certifikat från P-256 till P-384 som ett mellansteg.",
+    "original": "We’re renewing over a hundred million certificates. This is just an interim step until the post-quantum certificate system for the public web becomes available in early 2027.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cf-jan15": {
+    "kalla": "p256-cloudflare",
+    "vem": "Cloudflare Blog",
+    "text": "Cloudflare planerar att ha nyutfärdat samtliga hanterade P-256-certifikat senast den 15 januari 2027.",
+    "original": "Every P-256 certificate is being reissued early, and we plan to finish by January 15, 2027",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cf-boringssl": {
+    "kalla": "p256-cloudflare",
+    "vem": "Cloudflare Blog",
+    "text": "I BoringSSL:s riktmärken gjorde Cloudflares optimering P-384-signering 14 gånger snabbare än standardimplementationen (ändringen ligger inlämnad för granskning uppströms).",
+    "original": "In BoringSSL’s benchmarks, the optimized implementation made P-384 signing 14 times faster than its generic implementation.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cf-70pct": {
+    "kalla": "p256-cloudflare",
+    "vem": "Cloudflare Blog",
+    "text": "Cloudflare uppger att över 70 procent av den webbläsargenererade trafiken till bolagets nätverk redan använder post-kvantkryptering.",
+    "original": "In fact, over 70% of the browser-generated traffic that hits our network uses PQ encryption.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-cf-45b": {
+    "kalla": "p256-cloudflare",
+    "vem": "Cloudflare Blog",
+    "text": "Cloudflare uppger att automatisk nyckelutväxling skyddar över 45 miljarder dagliga anslutningar till ursprungsservrar.",
+    "original": "This already protects more than 45 billion connections to origins a day.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-oai-fynd": {
+    "kalla": "p256-openai-anthropic",
+    "vem": "OpenAI & Anthropic",
+    "text": "Forskare hos OpenAI och Anthropic fann separat matematiska svagheter i viss internetkryptografi vid tester av opublicerade modeller, men bolagen uppger att NIST:s PQC-standarder inte påverkas och att fynden inte utgör ett akut hot mot allmänheten.",
+    "original": "In recent months, while testing unreleased models, researchers at OpenAI and Anthropic separately found weaknesses in some of the cryptography that protects the internet. The weaknesses are in the underlying mathematics and have always existed. These findings do not affect NIST’s post-quantum standards and they aren’t an immediate threat to the public.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-oai-hemligt": {
+    "kalla": "p256-openai-anthropic",
+    "vem": "OpenAI & Anthropic",
+    "text": "Bolagen begränsar åtkomsten till fynden och publicerar varken metoder eller exakta upptäcktsdatum.",
+    "original": "We have restricted access to these findings, tightened security around our most capable models, and are not publishing our methods or exact discovery timelines.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-oai-migrering": {
+    "kalla": "p256-openai-anthropic",
+    "vem": "OpenAI & Anthropic",
+    "text": "OpenAI och Anthropic tidigarelägger sin interna migrering till post-kvantkryptografi från flera år bort till första halvåret 2027.",
+    "original": "OpenAI and Anthropic are aggressively bringing forward the migration of our own systems from several years out to the first half of 2027 with critical systems finishing migration earlier.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-goldwasser-nej": {
+    "kalla": "p256-goldwasser",
+    "vem": "Shafi Goldwasser, MIT / medgrundare av Duality Technologies (debattartikel i Fortune)",
+    "text": "”Utifrån tillgänglig evidens i dag är svaret nej. Faktum är att jag ser de nya AI-verktygen som en möjlighet att upptäcka grundläggande gränser för vad som krävs för att knäcka kryptosystem.”",
+    "original": "Based on the evidence available today, the answer is no. In fact, I view the new AI tools as providing an opportunity to discover fundamental limits on what is required to break cryptosystems.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-goldwasser-separat": {
+    "kalla": "p256-goldwasser",
+    "vem": "Shafi Goldwasser, MIT / medgrundare av Duality Technologies (debattartikel i Fortune)",
+    "text": "Goldwasser betonar att de privat rapporterade upptäckterna är åtskilda från Anthropics publika forskning om gitterkryptografi.",
+    "original": "The privately disclosed discoveries are distinct from Anthropic’s publicly released research on lattice cryptography.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-schneier-ej-orolig": {
+    "kalla": "p256-schneier",
+    "vem": "Bruce Schneier, kryptograf och säkerhetsforskare",
+    "text": "”Jag är inte särskilt orolig för att AI ska ’knäcka’ dagens kryptografiska system. Visst kommer AI att hitta alla möjliga teoretiska resultat, och kanske till och med några praktiska ... men konventionell mjukvarusäkerhet är så mycket värre.”",
+    "original": "I am not very worried about AIs “breaking” the cryptographic systems in current use. Yes, AIs are going to find all sorts of theoretical results, and maybe even some practical results…but conventional software security is so much worse.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-schneier-dkim": {
+    "kalla": "p256-schneier",
+    "vem": "Peter Gutmann, citerad av Bruce Schneier",
+    "text": "Av nästan 12 000 DKIM-domäner 2012 hade över 4 000 svaga nycklar, och 14 år senare använde nästan 2 500 organisationer fortfarande nycklar under 1 024 bitar – medan 18 hade publicerat sina privata nycklar i DNS.",
+    "original": "Out of a total of nearly 12,000 DKIM-using domains, over 4,000 were using keys so weak that they could be broken by a dedicated individual. A full fourteen years later there were still nearly 2,500 organisations using keys under 1024 bits, alongside 18 who had published their DKIM private keys in the DNS.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-ncsc-dec-varning": {
+    "kalla": "p256-ncsc-dec",
+    "vem": "Nationellt cybersäkerhetscenter (NCSC)",
+    "text": "NCSC uppger den 3 december 2026 att behovet av att prioritera övergången till kvantsäker kryptografi har ökat efter varningar från NSA och stora techbolag.",
+    "original": "Behovet av prioritering gällande övergången till kvantsäker kryptografi har ökat. USA:s underrättelsetjänst NSA och flera stora techbolag har varnat för risken att känslig information kan komma att exponeras om övergången fördröjs.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-ncsc-billow": {
+    "kalla": "p256-ncsc-dec",
+    "vem": "John Billow, chef NCSC",
+    "text": "NCSC-chefen John Billow uppmanar svenska verksamheter att prioritera övergången till kvantsäker kryptografi med tanke på den snabba AI-utvecklingen.",
+    "original": "Nu måste verksamheter prioritera övergången till kvantsäker kryptografi med tanke på den snabba utvecklingen inom AI-området, säger John Billow, chef Nationellt Cybersäkerhetscenter.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-ncsc-plan": {
+    "kalla": "p256-ncsc-dec",
+    "vem": "NCSC",
+    "text": "NCSC betonar att de befintliga rekommendationerna står fast, men att takten nu behöver ökas så mycket som möjligt på ett säkert sätt.",
+    "original": "Rekommendationerna i sig står fast, men det finns nu behov av att accelerera övergången så mycket det är möjligt, på ett säkert sätt.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-ncsc-tidplan": {
+    "kalla": "p256-ncsc-may",
+    "vem": "NCSC",
+    "text": "Sveriges nationella målsättning är att övergången till kvantsäker kryptografi ska vara klar senast 2035, och redan 2030 för särskilt skyddsvärda verksamheter.",
+    "original": "Målsättningen är att övergången ska vara genomförd senast 2035, och för särskilt skyddsvärda verksamheter redan till 2030.",
+    "kontrollerad": "2027-01-01"
+  },
+  "p256-ncsc-nis2": {
+    "kalla": "p256-ncsc-may",
+    "vem": "NCSC",
+    "text": "NCSC:s rekommendationer ligger i linje med NIS2-direktivets krav på cybersäkerhetsåtgärder där kryptografi uttryckligen lyfts fram.",
+    "original": "Rekommendationerna ligger i linje med NIS2-direktivets krav på cybersäkerhetsåtgärder, där användning av kryptografi uttryckligen lyfts fram.",
+    "kontrollerad": "2027-01-01"
   }
 }

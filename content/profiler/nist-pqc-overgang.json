@@ -1,0 +1,105 @@
+{
+  "id": "nist-pqc-overgang",
+  "led": "makt",
+  "lins": "ai_regulation",
+  "namn": "NIST:s PQC-övergång",
+  "kort": "PQC-övergång",
+  "roll": "Accelererad amerikansk standard- och webbläsarutfasning från klassisk publik nyckelkryptografi till post-kvantstandarder (FIPS 203/204/205).",
+  "ingress": "Efter AI-upptäckta matematiska svagheter under hösten 2026 har USA:s federala säkerhetsmyndigheter och standardorganet NIST kraftigt kortat tidsplanen för att lämna DSA, äldre Diffie-Hellman-grupper, pairing-kryptografi och elliptiska kurvor under 384 bitar som P-256 och Ed25519. Via webbläsarnas rotprogram får reglerna omedelbar global effekt redan i februari–mars 2027.",
+  "instrument": {
+    "typ": "serie",
+    "titel": "P-256 CA-exponering i Chrome Root Store (2 dec 2026), procent",
+    "enhet": "%",
+    "tak": 100,
+    "serier": [
+      {
+        "etikett": "Ej utgångna TLS-certifikat på P-256-CA",
+        "varde": 25,
+        "belagg": "p256-chrome-stats"
+      },
+      {
+        "etikett": "Andel av dessa som skulle löpa ut före 15 mars",
+        "varde": 99,
+        "belagg": "p256-chrome-stats"
+      }
+    ],
+    "not": "Källa: Chrome Root Program via CCADB Public den 4 december 2026 (mätpunkt 2 december 2026). Avser cirka 330 underordnade CA-certifikat och 3 rötter hos 8 CA-ägare. Båda värdena är ungefärliga i källan (”omkring 25 %” respektive ”över 99 %”). Skalan börjar på noll."
+  },
+  "lage": [
+    {
+      "namn": "Jurisdiktion",
+      "varde": "USA (global effekt)",
+      "not": "EO 14412, NIST/CNSA samt webbläsarnas rotprogram",
+      "belagg": "p256-cisa-eo"
+    },
+    {
+      "namn": "Ikraftträdandedatum",
+      "varde": "2027-12-31",
+      "not": "Kurvor <384 bitar otillåtna för ny användning (undantag: verifiering/omräkning av gammal data)",
+      "belagg": "p256-nist-2027"
+    },
+    {
+      "namn": "Maxpåföljd",
+      "varde": "Ej angivet (standard)",
+      "not": "Brutet CA-förtroende ger helsidesvarning i webbläsare",
+      "belagg": "p256-edge-datum"
+    },
+    {
+      "namn": "Webbläsarnas CA-stopp",
+      "varde": "2027-03-15",
+      "not": "Chrome 164+, Firefox, Edge; Windows 2027-02-23",
+      "belagg": "p256-chrome-datum"
+    },
+    {
+      "namn": "Svensk tidplan (NCSC)",
+      "varde": "2030 / 2035",
+      "not": "Skyddsvärda 2030, övriga 2035; kopplad till NIS2",
+      "belagg": "p256-ncsc-tidplan"
+    },
+    {
+      "namn": "Ersättande standarder",
+      "varde": "FIPS 203, 204, 205",
+      "not": "ML-KEM, ML-DSA och SLH-DSA fortsatt godkända",
+      "belagg": "p256-nist-pqc"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Rättslig och teknisk räckvidd",
+      "text": "Ramarna sätts i USA genom [[Executive Order 14412|p256-cisa-eo]] och NIST:s uppdaterade övergångstabell från den [[30 december 2026|p256-nist-updated]]. Formellt gäller standarderna amerikanska federala system, men i praktiken får de global räckvidd genom att Chrome, Firefox, Microsoft Edge och Windows stoppar förtroendet för publika P-256 CA-kedjor redan före NIST:s egna gränsdatum. I Sverige och EU speglas övergången i [[NCSC:s rekommendationer i linje med NIS2-direktivet|p256-ncsc-nis2]]."
+    },
+    {
+      "rubrik": "Stegvis utfasningsplan 2027–2032",
+      "text": "Elliptiska kurvor under 384 bitar, däribland P-256 och Ed25519, klassas [[redan nu som deprecated|p256-nist-nu]] och blir [[otillåtna för ny användning efter den 31 december 2027|p256-nist-2027]]. Efter den [[31 december 2028|p256-nist-2028]] följer RSA samt P-384 och större kurvor som deprecated, inför det [[planerade generella förbudet mot kvantsårbara publika nyckelalgoritmer efter den 31 december 2032|p256-nist-2032]]."
+    },
+    {
+      "rubrik": "Vad som förblir godkänt",
+      "text": "Både NIST och [[AI-labben OpenAI/Anthropic|p256-oai-fynd]] uppger att de nya post-kvantstandarderna [[ML-KEM (FIPS 203), ML-DSA (FIPS 204) och SLH-DSA (FIPS 205)|p256-nist-pqc]] inte påverkas av decemberfynden. För TLS-certifikat förbereder ekosystemet Merkle Tree Certificates (MTC), där [[Let's Encrypt siktar på lansering tidigt i februari 2027|p256-le-mtc]] och [[Mozilla på stöd under Q1 2027|p256-mozilla-mtc]]."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "15 januari 2027",
+      "text": "Cloudflares planerade sluttid för nyutfärdande av [[över 100 miljoner hanterade certifikat till P-384|p256-cf-jan15]]."
+    },
+    {
+      "nar": "Tidigt februari 2027",
+      "text": "Let's Encrypts målsättning för [[generell tillgänglighet för MTC-certifikat|p256-le-mtc]]."
+    },
+    {
+      "nar": "23 februari 2027",
+      "text": "Windows Trusted Root Program [[slutar lita på P-256 CA-certifikat|p256-cf-windows]]."
+    },
+    {
+      "nar": "15 mars 2027",
+      "text": "[[Chrome 164+|p256-chrome-datum]], [[Firefox|p256-mozilla-leaf]] och [[Edge/WebView2|p256-edge-datum]] blockerar P-256 CA-kedjor."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2027-01-01",
+      "text": "Profilen skapad i samband med femmyndighetsuttalandet (30 dec 2026) och genomgången av webbläsarnas P-256 CA-stopp.",
+      "artikel": "p256-ai-kryptografi-nist-webblasare"
+    }
+  ]
+}

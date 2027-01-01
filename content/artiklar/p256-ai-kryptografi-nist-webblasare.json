@@ -1,0 +1,233 @@
+{
+  "slug": "p256-ai-kryptografi-nist-webblasare",
+  "led": "makt",
+  "profiler": [
+    "nist-pqc-overgang"
+  ],
+  "etikett": "Kryptografi & styrning",
+  "rubrik": "Fem USA-myndigheter pekar ut P-256 – men stoppet gäller bara CA-nycklar",
+  "ingress": "Den 30 december bekräftade fem amerikanska myndigheter att AI-upptäckta svagheter snabbar på utfasningen av DSA, äldre Diffie-Hellman-grupper, pairing-kryptografi och elliptiska kurvor under 384 bitar som P-256 och Ed25519. Webbläsarstoppet den 15 mars 2027 träffar dock bara certifikatutfärdarnas CA-nycklar, inte enskilda servrars leaf-certifikat eller privata PKI:er. Samtidigt hålls själva bevisen hemliga, vilket skapar skarp friktion mellan Cloudflares varningar och oberoende kryptografers skepsis.",
+  "publicerad": "2027-01-01",
+  "uppdaterad": "2027-01-01",
+  "kort": "Över 99 procent av berörda Chrome-certifikat skulle per 2 dec 2026 löpa ut före 15 mars 2027.",
+  "instrument": {
+    "typ": "panel",
+    "titel": "Vad stoppas den 15 mars – och vad hålls fortfarande hemligt",
+    "rutor": [
+      {
+        "namn": "Uttalande",
+        "matare": {
+          "slag": "kalender",
+          "dagar": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "markerade": [
+            30
+          ]
+        },
+        "varde": "30 dec",
+        "under": "Fem USA-myndigheter",
+        "belagg": "p256-nsa-datum"
+      },
+      {
+        "namn": "Leaf-nycklar",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Ej spärrade",
+        "under": "Gäller bara CA-nycklar i Chrome",
+        "belagg": "p256-chrome-leaf"
+      },
+      {
+        "namn": "CA-andel",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.25,
+          "min": "0 %",
+          "max": "100 %"
+        },
+        "varde": "Ca 25 %",
+        "under": ">99 % skulle löpa ut (per 2 dec)",
+        "belagg": "p256-chrome-stats"
+      },
+      {
+        "namn": "Publika bevis",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Saknas",
+        "under": "Metoderna hålls hemliga",
+        "belagg": "p256-oai-hemligt"
+      }
+    ],
+    "not": "Chrome Root Program avser andel ej utgångna (giltiga) TLS-certifikat per 2 december 2026 som kedjar till en P-256 CA-nyckel. Över 99 procent av dessa skulle per det datumet löpa ut naturligt före 15 mars 2027."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "Den [[30 december 2026|p256-nsa-datum]] publicerade fem amerikanska federala myndigheter – ODNI, ONCD, NSA, CISA och NIST – ett gemensamt uppföljningsuttalande som namnger fyra kryptografiska algoritmkategorier som bör fasas ut snabbare efter AI-upptäckta matematiska svagheter. Det gäller DSA, [[föråldrade Diffie-Hellman-grupper som IKE 22, 23 och 24|p256-cisa-ike]], pairing-baserad elliptisk kurvkryptografi samt [[primtalsfältskurvor utöver P-384 och P-521, inklusive P-256 och Ed25519|p256-cisa-kurvor]]. Uttalandet knyter an till presidentordern [[Executive Order 14412 från juni 2026|p256-cisa-eo]]."
+    },
+    {
+      "typ": "text",
+      "text": "Men rubrikerna om att halva webben slutar fungera den 15 mars 2027 håller inte mot primärkällorna. Tvärtom graderar myndigheterna själva risken: [[DSA, äldre Diffie-Hellman-grupper och pairing-kryptografi pekas ut som mest sårbara|p256-cisa-tre]] och bör åtgärdas omedelbart, medan P-256 och Ed25519 hanteras genom en stegvis utfasning. Samtidigt slår NIST fast den [[30 december 2026|p256-nist-updated]] att kurvor under 384 bitar [[nu är deprecated medan finit-fälts DH och MQV med FIPS 186-parametrar redan är otillåtna|p256-nist-nu]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Tre missförstånd som primärkällorna korrigerar"
+    },
+    {
+      "typ": "text",
+      "text": "Det första missförståndet gäller vad webbläsarna faktiskt blockerar. Från [[den 15 mars 2027 kl. 00.00 UTC i Chrome 164+|p256-chrome-datum]], liksom i [[Firefox|p256-mozilla-leaf]] och [[Microsoft Edge (samt appar byggda på WebView2)|p256-edge-webview]], slutar webbläsarna lita på certifikatutfärdare vars rot- eller mellancertifikat använder ECDSA P-256. Den som drabbas får en [[helsidesvarning i Edge|p256-edge-datum]]. Däremot [[berörs inte webbplatsernas egna leaf-certifikat|p256-chrome-leaf]], och enligt Googles säkerhetsblogg [[omfattas inte lokalt betrodda privata PKI-miljöer|p256-gblog-privat]]. Windows Trusted Root Program drar sin gräns redan [[den 23 februari 2027|p256-cf-windows]]."
+    },
+    {
+      "typ": "text",
+      "text": "Det andra missförståndet gäller omfattningen. Chrome Root Programs statistik från den 2 december 2026 visar att cirka [[330 underordnade CA-certifikat och 3 rötter hos 8 CA-ägare|p256-chrome-stats]] använder P-256 – inte majoriteten av webben, utan omkring 25 procent av ej utgångna (giltiga) TLS-certifikat som Chrome litar på. Av dessa skulle dessutom över 99 procent ändå löpa ut naturligt före den 15 mars 2027. För många svenska sajter märks inget alls: [[Let's Encrypts ECDSA-rötter och intermediärer kör redan 384 bitar|p256-le-384]], medan bolagets [[RSA-rötter kör 4 096 bitar och intermediärer 2 048 bitar|p256-le-rsa]]."
+    },
+    {
+      "typ": "text",
+      "text": "Det tredje missförståndet handlar om vem som faktiskt styr tempot. I praktiken drivs inte skiftet i första hand av lagstiftning, utan av kryptoagiliteten i webbläsarnas rotprogram. [[Chrome varnar uttryckligen för att datumet kan tidigareläggas|p256-chrome-earlier]] med kortare varsel än normalt om nya uppgifter dyker upp, och från den 1 januari 2027 kräver Mozilla att berörda CA:er [[publicerar statusrapporter varannan vecka i Bugzilla|p256-mozilla-bugzilla]]. Rotprogrammen tvingar alltså fram en omläggning nio och en halv månad före NIST:s formella förbud mot ny användning efter den 31 december 2027."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Sluten rapportering skapar en verifieringsklyfta"
+    },
+    {
+      "typ": "text",
+      "text": "Kärnan i konflikten ligger i hur fynden nådde allmänheten. Enligt det gemensamma uttalandet från [[OpenAI och Anthropic den 5 december 2026|p256-oai-fynd]] hittade forskare separat matematiska svagheter när de testade opublicerade modeller. Båda bolagen beskriver dem som underliggande matematiska brister som alltid har funnits och betonar att de inte utgör ett akut publikt hot. Men samtidigt [[håller de metoder och exakta upptäcktsdatum hemliga|p256-oai-hemligt]], och [[tidigarelägger sin egen interna PQC-migrering till första halvåret 2027|p256-oai-migrering]]."
+    },
+    {
+      "typ": "text",
+      "text": "Det skapar en ovanlig maktförskjutning i cybersäkerheten: ett fåtal AI-labb rapporterar bakom stängda dörrar till statliga säkerhetsmyndigheter, som tillsammans med webbläsaraktörer sätter skarpa utfasningsdatum – utan att oberoende kryptografer får granska bevisen. På den punkten uppstår också en tydlig spricka i hur brådskan beskrivs."
+    },
+    {
+      "typ": "varning",
+      "rubrik": "Verifierat mot overifierat",
+      "text": "Det mest långtgående påståendet kommer från [[Cloudflare, som den 11 december skrev att svagheterna kan utnyttjas utan en kvantdator|p256-cf-utnyttjas]]. Varken NIST, CISA eller AI-labben använder den formuleringen i sina offentliga texter, och inga praktiska angrepp eller matematiska bevis har publicerats. Cloudflares uppgift bör därför läsas som ett obekräftat leverantörspåstående – parallellt med att bolaget driver en massiv kommersiell omläggning där man uppger sig [[nyutfärda över 100 miljoner hanterade certifikat till P-384|p256-cf-100m]] och planerar att vara klar till [[den 15 januari 2027|p256-cf-jan15]], med stöd av vad bolaget uppger är [[14 gånger snabbare P-384-signering i BoringSSL:s riktmärken|p256-cf-boringssl]] (inlämnat för granskning uppströms)."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Tre konkurrerande förklaringar till decemberhändelserna"
+    },
+    {
+      "typ": "text",
+      "text": "Den första tolkningen är Cloudflares: att AI har hittat genvägar som hotar klassisk kryptografi utan kvantdator och därför kräver omedelbar migrering. Bolaget uppger att [[över 70 procent av webbläsartrafiken mot nätverket redan använder PQ-kryptering|p256-cf-70pct]] och att automatisk nyckelutväxling skyddar [[över 45 miljarder dagliga anslutningar till ursprungsservrar|p256-cf-45b]]."
+    },
+    {
+      "typ": "text",
+      "text": "Den andra tolkningen delas av myndigheterna, AI-labben och stora delar av PKI-branschen: en förebyggande, graderad riskminimering där man använder korta certifikatlivslängder för att snabba på en redan planerad övergång. NIST står fast vid att [[post-kvantstandarderna ML-KEM (FIPS 203), ML-DSA (FIPS 204) och SLH-DSA (FIPS 205) förblir säkra|p256-nist-pqc]]. Även certifikatutfärdare och webbläsare snabbar på nästa steg, Merkle Tree Certificates (MTC): Let's Encrypt siktar på [[generell lansering tidigt i februari 2027|p256-le-mtc]] och Mozilla på [[stöd i Firefox under första kvartalet 2027|p256-mozilla-mtc]]."
+    },
+    {
+      "typ": "text",
+      "text": "Den tredje tolkningen kommer från oberoende kryptografer som varnar för larmism. I en debattartikel i Fortune skriver Turingpristagaren och MIT-professorn Shafi Goldwasser – även medgrundare till Duality Technologies, som säljer homomorfisk kryptering – att [[kryptografins grunder inte faller samman utifrån tillgänglig evidens|p256-goldwasser-nej]], och påminner om att de hemliga rapporterna är [[åtskilda från Anthropics publika artikel om strukturerade gitter|p256-goldwasser-separat]]. Bruce Schneier lutar sig mot Peter Gutmanns DKIM-mätning: av nästan [[12 000 domäner 2012 hade över 4 000 svaga nycklar, och 14 år senare körde nästan 2 500 organisationer fortfarande under 1 024 bitar|p256-schneier-dkim]] – medan 18 publicerat privata nycklar i DNS utan belägg för att någon angripit dem. För Schneier är slutsatsen klar: [[konventionell mjukvarusäkerhet är ett långt större akut hot än AI-kryptoanalys|p256-schneier-ej-orolig]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Svensk vinkel: NCSC, NIS2 och tidsgränserna"
+    },
+    {
+      "typ": "text",
+      "text": "I Sverige lade Nationellt cybersäkerhetscenter (NCSC) fast en nationell plan redan i maj 2026: övergången till kvantsäker kryptografi har som målsättning att vara genomförd [[senast 2035, och redan 2030 för särskilt skyddsvärda verksamheter|p256-ncsc-tidplan]]. Rekommendationerna ligger i linje med [[NIS2-direktivet och cybersäkerhetslagens krav på kryptografi|p256-ncsc-nis2]]."
+    },
+    {
+      "typ": "text",
+      "text": "Den 3 december skruvade NCSC upp tonläget med hänvisning till NSA och de stora techbolagen. [[Rekommendationerna står fast men övergången måste nu accelereras|p256-ncsc-plan]], och behovet av prioritering [[har ökat för att känslig information inte ska exponeras|p256-ncsc-dec-varning]]. Som NCSC-chefen John Billow uttrycker det: [[”Nu måste verksamheter prioritera övergången till kvantsäker kryptografi med tanke på den snabba utvecklingen inom AI-området.”|p256-ncsc-billow]]"
+    },
+    {
+      "typ": "rubrik",
+      "text": "Prioriteringslista för svenska CTO:er och säkerhetschefer"
+    },
+    {
+      "typ": "del",
+      "namn": "1. Täpp till DSA, äldre DH och pairing-kryptografi först",
+      "text": "Börja där de amerikanska myndigheterna pekar ut störst omedelbar risk: inventera VPN-tunnlar, äldre SSH-konfigurationer och system som använder DSA, IKE-grupperna 22–24 eller pairing-baserad kryptografi. Uppdatera eller lägg till kompenserande skydd."
+    },
+    {
+      "typ": "del",
+      "namn": "2. Kontrollera CA-kedjor före 23 februari och 15 mars 2027",
+      "text": "Granska inte bara serverns leaf-certifikat utan hela certifikatkedjan upp till roten. Använder du statiska eller långlivade certifikat från en P-256-CA måste de ersättas före Windows-gränsen den 23 februari och webbläsarnas stopp den 15 mars 2027. Kortlivade certifikat via Let's Encrypt eller automatiskt hanterade CDN-kedjor på P-384 flyttas normalt utan manuell insats."
+    },
+    {
+      "typ": "del",
+      "namn": "3. Planera bort P-256 och Ed25519 före 31 december 2027",
+      "text": "NIST [[förbjuder ny användning av kurvor under 384 bitar efter den 31 december 2027|p256-nist-2027]]. För system med amerikanska kunder eller upphandlingskrav blir det skarpt läge även för leaf-nycklar, interna API:er och kodsignering. Nästa etapp faller efter den [[31 december 2028 när RSA och P-384+ blir deprecated|p256-nist-2028]], följt av det [[planerade generella förbudet efter den 31 december 2032|p256-nist-2032]]."
+    },
+    {
+      "typ": "del",
+      "namn": "4. Förbered TLS 1.3 och hybrid PQC – utan att tappa baslinjen",
+      "text": "Slå på TLS 1.3 med hybridnyckelutbytet X25519MLKEM768 där klienter och ursprungsservrar stöder det, och följ NCSC:s grundrekommendation om kryptoagilitet. Men glöm inte Schneiers påminnelse: patchning, åtkomstkontroll och nyckelhantering avgör fortfarande de flesta verkliga intrången."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Tidslinje och nyckelröster",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "27 maj 2026",
+        "rubrik": "Svensk PQC-plan presenteras",
+        "text": "NCSC sätter målet [[2030 för skyddsvärda verksamheter och 2035 för övriga|p256-ncsc-tidplan]] i linje med NIS2."
+      },
+      {
+        "slag": "handelse",
+        "datum": "3 december 2026",
+        "rubrik": "NCSC och webbläsare skärper tempot",
+        "text": "NCSC uppmanar till [[ökad takt|p256-ncsc-plan]], Let's Encrypt bekräftar [[384-bitars ECDSA-kedjor|p256-le-384]] och Google aviserar P-256-stopp."
+      },
+      {
+        "slag": "rost",
+        "datum": "4 december 2026",
+        "belagg": "p256-goldwasser-nej"
+      },
+      {
+        "slag": "handelse",
+        "datum": "5 december 2026",
+        "rubrik": "OpenAI och Anthropic bekräftar fynd",
+        "text": "Bolagen uppger att de hittat matematiska svagheter men [[håller metoder och tidslinjer hemliga|p256-oai-hemligt]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "11 december 2026",
+        "belagg": "p256-cf-utnyttjas"
+      },
+      {
+        "slag": "rost",
+        "datum": "29 december 2026",
+        "belagg": "p256-schneier-ej-orolig"
+      },
+      {
+        "slag": "handelse",
+        "datum": "30 december 2026",
+        "rubrik": "Fem USA-myndigheter namnger algoritmer",
+        "text": "ODNI, ONCD, NSA, CISA och NIST [[graderar risken|p256-cisa-tre]] och NIST uppdaterar tidslinjen för 2027, 2028 och (planerat) 2032."
+      },
+      {
+        "slag": "handelse",
+        "datum": "15 mars 2027",
+        "rubrik": "CA-stopp träder i kraft i webbläsare",
+        "text": "[[Chrome 164+|p256-chrome-datum]], [[Firefox|p256-mozilla-leaf]] och [[Edge|p256-edge-datum]] spärrar P-256 CA-kedjor (Windows redan 23 februari)."
+      }
+    ]
+  },
+  "fragor": [
+    "Hur nära praktisk exploaterbarhet är de AI-upptäckta svagheterna – och får oberoende kryptografer någonsin granska bevisen innan nya krav träder i kraft?",
+    "Kommer Google, Mozilla eller Microsoft att tidigarelägga stoppdatumet den 15 mars 2027 eller utöka spärren till att även omfatta leaf-certifikat och Ed25519?",
+    "Hinner svenska NIS2-klassade organisationer inventera äldre VPN- och identitetssystem med DSA, IKE 22–24 och pairing-kryptografi under första halvåret 2027?",
+    "Hur snabbt kommer EU:s och NCSC:s formella tidslinjer (2030/2035) att revideras när USA och webbläsarnas rotprogram driver takten?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-01",
+      "text": "Faktagranskning före publicering: rättade ”outgångna” till ”ej utgångna (giltiga)” TLS-certifikat (engelskans unexpired), begränsade panelrutan Leaf-nycklar till Chrome-belägget, tydliggjorde Shafi Goldwassers debattartikel och roll i Duality Technologies, förtydligade avsändare och förbehåll för Cloudflare/Windows, BoringSSL, NIST 2032 och Gutmanns DKIM-enheter samt NCSC:s målsättning och Science-signalens datum."
+    },
+    {
+      "datum": "2027-01-01",
+      "text": "Första versionen publicerad utifrån femmyndighetsuttalandet, NIST:s uppdaterade tidslinje, rotprogrammens besked, Cloudflare, Let's Encrypt, OpenAI/Anthropic, NCSC samt expertkommentarer."
+    }
+  ]
+}
