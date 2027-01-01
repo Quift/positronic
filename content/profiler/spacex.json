@@ -1,0 +1,122 @@
+{
+  "id": "spacex",
+  "led": "marknad",
+  "lins": "ai_lab",
+  "namn": "SpaceX Super Intelligence",
+  "kort": "SpaceXSI",
+  "roll": "Amerikanskt AI-labb (tidigare SpaceXSI/xAI) bakom Grok-modellerna, Grok Build och Grok Bot.",
+  "ingress": "SpaceX:s AI-verksamhet bytte namn till SpaceX Super Intelligence i användarvillkoren den 12 oktober 2026. Under årets sista dagar släppte bolaget den stängda företagsbetan Grok 5 Beta parallellt med nya enterprise-kontroller, molnintegrationer via Vertex AI och Microsoft Foundry samt tvingande ljudvattenmärkning i EU och EES.",
+  "instrument": {
+    "typ": "serie",
+    "titel": "Grok API: outputpris per miljon tokens under långkontextgränsen (USD)",
+    "enhet": "USD/MTok",
+    "tak": 14,
+    "serier": [
+      {
+        "etikett": "Grok 4.3 (<200k)",
+        "varde": 2.5,
+        "belagg": "sxapi-g43-price"
+      },
+      {
+        "etikett": "Grok 5 Beta promo (<256k)",
+        "varde": 3,
+        "belagg": "g5-docs-beta-discount"
+      },
+      {
+        "etikett": "Grok 4.7 (<200k)",
+        "varde": 6,
+        "belagg": "sxapi-g47-price"
+      },
+      {
+        "etikett": "Grok 5 Beta listpris (<256k)",
+        "varde": 6,
+        "belagg": "g5-docs-price-out"
+      },
+      {
+        "etikett": "Grok 4.7 Fast (Grok Build)",
+        "varde": 12,
+        "belagg": "sxapi-g47-fast"
+      }
+    ],
+    "not": "Källa: docs.grok.com per 1 januari 2027. Priser avser ordinarie globalt endpoint före långkontextgräns (200k tokens för Grok 4.3/4.7; 256k för Grok 5 Beta). USA-endpointet har 10 procents påslag."
+  },
+  "lage": [
+    {
+      "namn": "Flaggskeppsmodell",
+      "varde": "Grok 5 Beta",
+      "not": "Stängd företagsbeta från 31 dec 2026; tidigare Grok 4.7",
+      "belagg": "g5-docs-access"
+    },
+    {
+      "namn": "EU-datapolicyn",
+      "varde": "Ingen EU-lagring",
+      "not": "Data residency endast USA (+10 %); AudioSeal-ljud tvingande i EU/EES",
+      "belagg": "sxsec-us-only"
+    },
+    {
+      "namn": "Ljudvattenmärkning",
+      "varde": "Tvingande i EU/EES",
+      "not": "AudioSeal via IP-adress även om teamet valt bort märkning",
+      "belagg": "sxsec-wm-eu-mandate"
+    },
+    {
+      "namn": "API-lagring (standard)",
+      "varde": "30 dagar",
+      "not": "Krypterat i vila; ZDR finns som teamval men stänger lagrade API:er",
+      "belagg": "sxsec-no-train"
+    },
+    {
+      "namn": "Träningskluster (Grok 5)",
+      "varde": "220 000 GPU:er",
+      "not": "Egenuppgift: GB300 NVL72 under 11 dagar",
+      "belagg": "g5-sx-cluster"
+    },
+    {
+      "namn": "Certifiering",
+      "varde": "SOC 2 Type 2",
+      "not": "Egenuppgift; Trust Center kräver NDA",
+      "belagg": "sxsec-soc2"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Modell- och API-skiftet",
+      "text": "Bolaget namnändrades från SpaceXSI/xAI till [[SpaceX Super Intelligence|g5-simon-rename]] i användarvillkoren den 12 oktober 2026. Flaggskeppet [[Grok 5 Beta|g5-docs-access]] kompletterar [[Grok 4.7 (500 000 tokens kontext)|sxapi-g47-price]] och distribueras även via [[Google Cloud Vertex AI|sxapi-vertex-access]] och [[Microsoft Foundry|sxapi-foundry-access]]."
+    },
+    {
+      "rubrik": "Drift, styrning och EU-villkor",
+      "text": "Trots utbyggda enterprise-kontroller kring [[identitet, nätverk och SIEM-loggning|sxsec-layers]] saknar bolaget regional datalagring utanför USA – [[data residency är endast amerikansk|sxsec-us-only]]. På ljudsidan tvingas [[AudioSeal-vattenmärkning alltid på i EU, EES och Kalifornien|sxsec-wm-eu-mandate]]. Samtidigt visar statusloggen flera timslånga avbrott under hösten och vintern, senast [[5 timmar och 13 minuter den 28 december|sxops-dec28-outage]]."
+    },
+    {
+      "rubrik": "Öppna kunskapsluckor",
+      "text": "Bolaget har ännu inte publicerat [[modellkort för Grok 5|g5-sx-model-card]], MFU eller exakta precisionsval. Värdering redovisas inte i de granskade primärkällorna, och oberoende verifiering av huruvida SOC 2-rapporterna täcker alla nya molnagentytor saknas offentligt."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "Utlovat",
+      "text": "Publicering av [[Grok 5:s modellkort|g5-sx-model-card]] och bredare API-tillgång efter betan."
+    },
+    {
+      "nar": "Öppen fråga",
+      "text": "Om och när regional datalagring i EU införs för Grok API, Grok Build och Grok Bot."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2027-01-01",
+      "text": "Profil skapad med verifierade uppgifter om Grok 5 Beta, API-uppdateringar, driftstatus och EU-villkor.",
+      "artikel": "grok-api-enterprise-och-modelluppdateringar"
+    },
+    {
+      "datum": "2027-01-01",
+      "text": "Driftstörningar under hösten och vintern 2026 tillagda utifrån status.x.ai/history.",
+      "artikel": "grok-build-och-grok-bot-driftstatus-och-funktioner"
+    },
+    {
+      "datum": "2027-01-01",
+      "text": "Säkerhetslager, ZDR-avvägning, USA-bunden datalagring och tvingande AudioSeal-märkning i EU/EES dokumenterade.",
+      "artikel": "grok-sakerhet-integritet-och-vattenmarkning"
+    }
+  ]
+}

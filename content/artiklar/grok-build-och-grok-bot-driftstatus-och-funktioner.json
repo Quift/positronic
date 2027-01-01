@@ -1,0 +1,142 @@
+{
+  "slug": "grok-build-och-grok-bot-driftstatus-och-funktioner",
+  "led": "infrastruktur",
+  "profiler": [
+    "spacex"
+  ],
+  "etikett": "Drift & agenter",
+  "rubrik": "Grok Build och Grok Bot i full drift – men loggen visar långa vinteravbrott",
+  "ingress": "På nyårsdagens morgon visade status.x.ai grönt över hela linjen och märkte tjänsterna som ”90 Days Operational”. En genomgång av samma sajts incidenthistorik ger en annan bild: så sent som den 28 december låg både Grok Build och Grok Bot nere i 5 timmar och 13 minuter. Samtidigt byggs Grok Bot ut till delade teamagenter med mötesnärvaro i Meet, Zoom och Teams.",
+  "kort": "Grön statussida den 1 januari döljer ett 5 timmar och 13 minuter långt avbrott den 28 december.",
+  "publicerad": "2027-01-01",
+  "uppdaterad": "2027-01-01",
+  "instrument": {
+    "typ": "serie",
+    "titel": "Utvalda driftstörningar i Grok Build/Bot okt–dec 2026 (minuter)",
+    "enhet": "min",
+    "tak": 500,
+    "serier": [
+      {
+        "etikett": "31 dec (inloggning)",
+        "varde": 41,
+        "belagg": "sxops-dec31-signin"
+      },
+      {
+        "etikett": "30 dec (Voice/Build)",
+        "varde": 86,
+        "belagg": "sxops-dec30-voice"
+      },
+      {
+        "etikett": "13 okt (Cursor-tjänster)",
+        "varde": 166,
+        "belagg": "sxops-oct13-cursor"
+      },
+      {
+        "etikett": "28 dec (storstörning)",
+        "varde": 313,
+        "belagg": "sxops-dec28-outage"
+      },
+      {
+        "etikett": "1 nov (fakturering)",
+        "varde": 315,
+        "belagg": "sxops-nov1-billing"
+      },
+      {
+        "etikett": "15 okt (Grok-modeller)",
+        "varde": 416,
+        "belagg": "sxops-oct15-grok"
+      },
+      {
+        "etikett": "29 okt (Cloud Agents)",
+        "varde": 462,
+        "belagg": "sxops-oct29-cloud"
+      }
+    ],
+    "not": "Källa: status.x.ai/history (läst 1 januari 2027). Avser dokumenterad varaktighet per enskild post; den 29 oktober redovisades även en separat 9 timmar och 34 minuter lång degradering av VS Code-tillägg."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "Klockan 09:38 UTC den 1 januari 2027 redovisade [[status.x.ai inga aktiva driftstörningar|sxops-active-none]] för Grok Build, Grok Bot, Grok eller Grok API. På översiktssidan lyser samtliga komponenter med etiketten ”90 Days Operational”. Men när man öppnar incidenthistoriken bakom fliken framträder ett annat mönster av återkommande, timslånga avbrott."
+    },
+    {
+      "typ": "text",
+      "text": "Den färskaste större smällen inträffade den [[28 december 2026 och varade i 5 timmar och 13 minuter|sxops-dec28-outage]]. Då slogs prestandan för Default- och Grok-modellerna ut över hela bredden: Grok Build Automations, Cloud Agents, Terminal UI, cursor.com, Desktop och Grok Bot klassades som ”Major outage”. Under nyårsveckan följde ytterligare två kortare störningar: [[1 timme och 26 minuter den 30 december|sxops-dec30-voice]] för Voice och Grok Build Desktop samt [[41 minuters inloggningsfel den 31 december|sxops-dec31-signin]] för betalande användare."
+    },
+    {
+      "typ": "rubrik",
+      "text": "En koncentrationsrisk för agentflöden"
+    },
+    {
+      "typ": "text",
+      "text": "Går man längre tillbaka i samma 90-dagarsfönster syns flera längre svackor. Den [[13 oktober påverkades Cursor-tjänsterna i 2 timmar och 46 minuter|sxops-oct13-cursor]], den [[15 oktober tog Grok-modeller stryk i 6 timmar och 56 minuter|sxops-oct15-grok]], den [[29 oktober degraderades Cloud Agents i 7 timmar och 42 minuter|sxops-oct29-cloud]] och den [[1 november drabbades faktureringspanelen i 5 timmar och 15 minuter|sxops-nov1-billing]]."
+    },
+    {
+      "typ": "text",
+      "text": "Incidentloggen illustrerar det driftberoende som uppstår när utvecklar- och kontorsflöden flyttas till molnbaserade agentplattformar. När samma centrala modellager driver kodningsagenter i terminalen, schemalagda automationer och delade chattbotar får ett enda bakomliggande fel omedelbar följdverkan över hela arbetsdagen. Statussidans förenklade 90-dagarssummering fångar inte frekvensen och längden i de enskilda posterna."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Grok Bot växer in i teamets vardag"
+    },
+    {
+      "typ": "text",
+      "text": "Parallellt flyttar SpaceXSI fram Grok Bot från personlig assistent till delat teamverktyg. Enligt bolagets dokumentation kräver [[Team Bots en Team- eller Enterprise-plan och minst två personer|sxops-teambots-plan]]. Medlemmarna delas in i tre roller – [[Owner, Manager och Collaborator|sxops-teambots-roles]] – och när en Collaborator lär boten något för hela teamet sparas det som ett förslag som en Owner eller Manager måste godkänna eller avvisa."
+    },
+    {
+      "typ": "text",
+      "text": "Samma dokumentation pekar på behörighetsknuten som följer med delade agenter: [[funktionen Allow Shared Logins är avstängd som standard|sxops-teambots-shared]], eftersom varje användare annars agerar genom chefens konto inklusive ändringar och skrivningar. Team Bots kan även anslutas till Slack, Microsoft Teams och videosamtal i [[Google Meet, Zoom och Microsoft Teams för planerna Team, Enterprise, Ultra och Super|sxops-meetings-plans]]."
+    },
+    {
+      "typ": "text",
+      "text": "För svenska ingenjörs- och driftteam är slutsatsen jordnära: det går utmärkt att pröva Team Bots och molnagenter på icke-kritiska uppgifter, men den dokumenterade avbrottshistoriken gör att manuella reservvägar – och strikt avstängda delade inloggningar – bör vara standard före bred utrullning."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Utvalda driftavbrott under vintern 2026",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "15 oktober 2026",
+        "rubrik": "Nära sju timmars modellstörning",
+        "text": "Förhöjda fel på Grok-modeller påverkade Grok Build i [[6 timmar och 56 minuter|sxops-oct15-grok]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "29 oktober 2026",
+        "rubrik": "Cloud Agents degraderas",
+        "text": "[[7 timmar och 42 minuters degradering|sxops-oct29-cloud]] för Cloud Agents och Automation."
+      },
+      {
+        "slag": "handelse",
+        "datum": "1 november 2026",
+        "rubrik": "Faktureringspanelen nere",
+        "text": "[[5 timmar och 15 minuters driftstörning|sxops-nov1-billing]] för cursor.com och dashboard."
+      },
+      {
+        "slag": "handelse",
+        "datum": "28 december 2026",
+        "rubrik": "Större avbrott över alla agentytor",
+        "text": "[[5 timmar och 13 minuter Major outage|sxops-dec28-outage]] slog ut Grok Build och Grok Bot samtidigt."
+      },
+      {
+        "slag": "handelse",
+        "datum": "1 januari 2027",
+        "rubrik": "Full drift vid nyårsstart",
+        "text": "[[Inga aktiva incidenter|sxops-active-none]] noterade klockan 09:38 UTC."
+      }
+    ]
+  },
+  "fragor": [
+    "Varför visar status.x.ai etiketten ”90 Days Operational” när historiken redovisar flera timslånga avbrott och Major outages under samma period?",
+    "Vilka rotårsaker låg bakom det fem timmar långa avbrottet den 28 december, och vilka redundansåtgärder har satts in?",
+    "Hur väl fungerar granskningskön för delat minne (Review learnings) i praktiken när tiotals medarbetare matar samma Team Bot?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot status.x.ai och docs.grok.com. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-01",
+      "text": "Publicerad utifrån SpaceXSI:s statussida, incidenthistorik samt dokumentationen för Grok Bot Team Bots och Meetings."
+    }
+  ]
+}

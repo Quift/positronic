@@ -1,0 +1,128 @@
+{
+  "slug": "grok-api-enterprise-och-modelluppdateringar",
+  "led": "praktik",
+  "profiler": [
+    "spacex"
+  ],
+  "etikett": "API & plattformar",
+  "rubrik": "SpaceXSI stramar åt Grok API inför företagsdrift – rampgränser och molnkanaler",
+  "ingress": "Den senaste månadens uppdateringar i SpaceXSI:s API-dokumentation handlar mindre om nya modeller och mer om produktionshärdning. Nya rampbegränsningar i december, avvecklingen av grok-build-0.1 och färska guider för Vertex AI och Microsoft Foundry sätter ramarna för bolag som vill köra Grok 4.7 i drift. Priserna för Grok 4.7 ligger fast, men plötsliga trafiktoppar möts numera av HTTP 429.",
+  "kort": "Rampbegränsningar ger HTTP 429 vid trafiktoppar samtidigt som molnjättar tar in Grok.",
+  "publicerad": "2027-01-01",
+  "uppdaterad": "2027-01-01",
+  "instrument": {
+    "typ": "serie",
+    "titel": "Grok 4.7 API-listpris per miljon tokens (USD)",
+    "enhet": "USD/MTok",
+    "tak": 14,
+    "serier": [
+      {
+        "etikett": "Input (<200k)",
+        "varde": 2,
+        "belagg": "sxapi-g47-price"
+      },
+      {
+        "etikett": "Input (≥200k)",
+        "varde": 4,
+        "belagg": "sxapi-g47-price"
+      },
+      {
+        "etikett": "Output (<200k)",
+        "varde": 6,
+        "belagg": "sxapi-g47-price"
+      },
+      {
+        "etikett": "Output (≥200k)",
+        "varde": 12,
+        "belagg": "sxapi-g47-price"
+      }
+    ],
+    "not": "Källa: docs.grok.com (läst 1 januari 2027). Cachad input kostar 0,50 USD (<200k) och 1,00 USD (≥200k). Vid USA-endpoint tillkommer 10 procent."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "SpaceXSI:s officiella ändringslogg och dokumentation visar ett tydligt skifte från enbart modellsläpp till produktionshärdning och livscykelstyrning. Den [[14 december 2026 införde bolaget rampbegränsningar|sxapi-ramp-limit]] i Grok API: plötsliga trafikökningar kan nu mötas av HTTP 429 även när ett team ligger under sina vanliga RPS- och TPM-gränser. Enligt dokumentationen returnerar sådana svar felkoden [[slow_down tillsammans med en retry-after-header|sxapi-ramp-code]], medan jobb som körs via [[Batch API slipper rampgränserna|sxapi-ramp-batch]]."
+    },
+    {
+      "typ": "text",
+      "text": "Samtidigt stramas livscykeln åt. Den tidiga kodmodellen [[grok-build-0.1 nådde end of life den 19 november 2026|sxapi-build-eol]] och serveras inte längre via API:et. För kostnadskontroll har varje API-svar sedan [[april 2026 burit fältet cost_in_usd_ticks|sxapi-cost-ticks]], vilket gör att utvecklingsteam kan följa den exakta kostnaden per anrop i produktion."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Grok 4.7 som arbetshäst och strikta JSON-svar"
+    },
+    {
+      "typ": "text",
+      "text": "Innan Grok 5 Beta öppnas brett förblir Grok 4.7 API:ets huvudsakliga arbetshäst. Enligt [[release notes från den 21 september|sxapi-g47-note]] och [[prislistan|sxapi-g47-price]] har modellen 500 000 tokens kontext och kostar 2,00 USD per miljon inputtokens, 0,50 USD cachat och 6,00 USD ut under 200 000 prompttokens. Från 200 000 tokens dubblas priset till 4,00, 1,00 och 12,00 USD. Den billigare [[Grok 4.3 (1 miljon tokens kontext) ligger kvar på 1,25 / 2,50 USD|sxapi-g43-price]]."
+    },
+    {
+      "typ": "text",
+      "text": "För automatiserade flöden lyfter SpaceXSI fram schemastyrd avkodning via Structured Outputs, som uppdaterades den 30 december. Bolaget uppger att [[svaret garanterat följer det definierade schemat för stödda JSON Schema-funktioner|sxapi-structured-guarantee]], med rekommendation om [[Draft 2020-12 och acceptans för Draft-07|sxapi-structured-draft]]. I verktygsanrop är strict-läget implicit alltid påslaget, vilket minskar risken för trasiga JSON-objekt i agentkedjor."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Distribution via molnjättarnas kanaler"
+    },
+    {
+      "typ": "text",
+      "text": "Den 30 december uppdaterades även guiderna för två tunga enterprise-kanaler. På [[Google Cloud Vertex AI aktiveras Grok som partnermodell i Model Garden|sxapi-vertex-access]] och nås över samma OpenAI-kompatibla API (både Responses API och Chat Completions), med globala eller regionala endpoints och [[Zero Data Retention-alternativ under Google Clouds policyer|sxapi-vertex-zdr]]."
+    },
+    {
+      "typ": "text",
+      "text": "Parallellt erbjuds modellerna i [[Microsoft Foundry med Entra ID-autentisering och Azure Marketplace-fakturering|sxapi-foundry-access]], där team kan välja mellan [[Serverless för rörliga laster och Provisioned Throughput Units (PTU)|sxapi-foundry-sku]] för förutsägbar volym samt valfria filter i Azure AI Content Safety. Poängen för större bolag är enkel: de lånar molnjättarnas befintliga avtal, identitetsstyrning och fakturering i stället för att sätta upp ännu en fristående API-relation."
+    },
+    {
+      "typ": "varning",
+      "rubrik": "Vad dokumentationen ännu inte lovar",
+      "text": "Både Vertex AI- och Foundry-guiderna hänvisar vidare till respektive modellkort för exakt regional tillgång, kvoter och datavillkor. Prispåslaget på 10 procent gäller bara SpaceXSI:s eget USA-endpoint, och hur snabbt Grok 5 Beta når molnjättarnas plattformar framgår inte av den granskade dokumentationen. För svenska team som flyttar laster till Grok API blir den praktiska läxan att införa mjuk upprampning och exponential backoff mot slow_down-svar innan skarpa jobb läggs ut."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Viktiga steg i API-loggen",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "30 april 2026",
+        "rubrik": "Exakt kostnad per svar införs",
+        "text": "Fältet [[cost_in_usd_ticks läggs till|sxapi-cost-ticks]] i API-svarens usage-objekt."
+      },
+      {
+        "slag": "handelse",
+        "datum": "21 september 2026",
+        "rubrik": "Grok 4.7 släpps i API:et",
+        "text": "[[500 000 tokens kontext och 2 / 6 USD per MTok|sxapi-g47-note]] under 200 000 prompttokens."
+      },
+      {
+        "slag": "handelse",
+        "datum": "19 november 2026",
+        "rubrik": "grok-build-0.1 stängs ned",
+        "text": "Den tidiga kodmodellen når [[end of life|sxapi-build-eol]] och tas bort ur API:et."
+      },
+      {
+        "slag": "handelse",
+        "datum": "14 december 2026",
+        "rubrik": "Rampbegränsningar aktiveras",
+        "text": "Plötsliga trafiktoppar möts av [[HTTP 429 med felkoden slow_down|sxapi-ramp-code]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "30 december 2026",
+        "rubrik": "Molnguider och schemadokument uppdateras",
+        "text": "SpaceXSI uppdaterar dokumentationen för [[Vertex AI|sxapi-vertex-access]], [[Microsoft Foundry|sxapi-foundry-access]] och [[Structured Outputs|sxapi-structured-guarantee]]."
+      }
+    ]
+  },
+  "fragor": [
+    "Hur brant får trafiken öka i praktiken innan rampgränsen utlöser HTTP 429 slow_down för en ny produktionslast?",
+    "När får Grok 5 Beta stöd i Google Cloud Model Garden och Microsoft Foundry, och följer 50-procentsrabatten med dit?",
+    "Vilka exakta EU-regioner på Vertex AI och Microsoft Foundry tillåter Grok-modellerna utan dataexport utanför Europa?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna på docs.grok.com. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-01",
+      "text": "Publicerad utifrån SpaceXSI:s ändringslogg, rate limits, prislista, Structured Outputs samt guiderna för Vertex AI och Microsoft Foundry."
+    }
+  ]
+}

@@ -1,6 +1,37 @@
 [
   {
     "datum": "2027-01-01",
+    "artikel": "grok-5-beta-spacex-super-intelligence",
+    "skede": "före publicering",
+    "poster": [
+      {
+        "fel": "Belägget hfard-sweden innehöll ett utdrag över en tabellgräns med ellips (”National statistics offices (Estonia, Slovenia, Philippines, Sweden, Singapore, …) 20,623”) som maskinkontrollen inte kunde verifiera mot Hugging Face-sidan.",
+        "ratt": "Delade upp utdraget i hfard-sweden (namnlistan utan ellips) och nytt belägg hfard-nso-count (”20,623 Those countries Gender pay gap by economic activity, resident marriages by cohort”) och länkade båda i artikeln om ARD 1.0."
+      },
+      {
+        "fel": "Ingressen angav SpaceXSI:s egna uppgifter (1,8 biljoner parametrar, looped transformer, 220 000 Nvidia GB300-GPU:er, 11 dagar) som naket faktum och kallade High för ”mellanläget”.",
+        "ratt": "Lade till ”enligt bolaget”, preciserade ”220 000 Nvidia-GPU:er (i GB300 NVL72-rack)” och ändrade ”mellanläget High” till ”läget High” i ingress och kortrad."
+      },
+      {
+        "fel": "Panelrutorna Lansering (31 dec) och AA-index (#8/77) saknade datumet respektive placeringen i sina refererade beläggs ordagranna utdrag.",
+        "ratt": "Skapade beläggen g5-sx-launch-date (datum och beta från lanseringsinlägget) och g5-aa-rank8 (# 8 / 77 från Artificial Analysis) och kopplade panelrutorna dit."
+      },
+      {
+        "fel": "Flera centrala förbehåll saknades: 93,85 procents icke-hallucineringsgrad på AA-Omniscience angavs utan träffsäkerheten (48,50 %), AA:s kostnad per uppgift angavs utan att förtydliga listpris och SpaceX-API-grund för latenstid, AA:s +25-poängshopp mot 60−34 = 26 förklarades inte, och CathedralBench buntades ihop med vägrantester.",
+        "ratt": "Samtliga förbehåll, enheter (t.ex. High och snitt 122 000 outputtokens på GNC, medianracket på 86 % av 136 kW) och skillnaden mellan API-betaåtkomst och generell betaåtkomst lades till i artikel, profil och berörda belägg."
+      },
+      {
+        "fel": "Avsnittet om River-1-Base angav siffror utan bolagsattribuering eller förbehåll och förenklade precisionsvalet till att hela lager 0–50 och 51–61 kördes i NVFP4 respektive MXFP8.",
+        "ratt": "Texten anger nu ”enligt bolaget”, BF16-ekvivalent MFU vid 16K-kontext, median goodput i steady state, 5,45 USD/GPU-timme samt att precisionen gäller täta och routade gate/up-projektioner (med down- och gradientprojektioner över FP32-mastervikter)."
+      },
+      {
+        "fel": "Formuleringen kring SpaceXSI:s påstående ”publicly available models” saknade kontexten om SpaceX/Tesla-testerna, g5-aa-boilerplate värderade AA:s FAQ som ”felaktigt”, g5-hn-grok3 lades fram som påminnelse snarare än kommentatorsuppgift och g5-hn-nater daterades till 1 januari 2027.",
+        "ratt": "Kvalificerade påståendet med SpaceX/Tesla-testerna, neutraliserade g5-aa-boilerplate, skärpte attribueringen till HN-kommentatorn och ändrade datumet på g5-hn-nater till 31 december 2026."
+      }
+    ]
+  },
+  {
+    "datum": "2027-01-01",
     "artikel": "p256-ai-kryptografi-nist-webblasare",
     "skede": "före publicering",
     "poster": [

@@ -1,0 +1,230 @@
+{
+  "slug": "grok-5-beta-spacex-super-intelligence",
+  "led": "vetenskap",
+  "profiler": [
+    "grok-5"
+  ],
+  "etikett": "Modeller & inferens",
+  "rubrik": "Grok 5 Beta hoppar 25 poäng – vinner på pris, inte toppnivå",
+  "ingress": "SpaceX Super Intelligence lanserade den 31 december en beta av Grok 5, med API-åtkomst begränsad till utvalda företagsteam. Enligt bolaget är det en proprietär 1,8 biljoner parametrar stor looped transformer tränad på 220 000 Nvidia-GPU:er (i GB300 NVL72-rack) under 11 dagar. Oberoende tester från Artificial Analysis bekräftar ett kraftigt lyft mot Grok 4.7 men placerar modellen som åtta, bakom Anthropic och OpenAI. Den stora förskjutningen sitter i kostnad per uppgift – där läget High matchar Max till 57 procent lägre pris – samtidigt som modellkort, MFU och exakta precisionsval saknas.",
+  "kort": "Läget High matchar Max på 60 poäng men kapar kostnaden per uppgift med 57 procent.",
+  "publicerad": "2027-01-01",
+  "uppdaterad": "2027-01-01",
+  "instrument": {
+    "typ": "panel",
+    "titel": "Oberoende tester bekräftar prislyft – men viktiga uppgifter saknas",
+    "rutor": [
+      {
+        "namn": "Lansering",
+        "matare": {
+          "slag": "kalender",
+          "dagar": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "markerade": [
+            31
+          ]
+        },
+        "varde": "31 dec",
+        "under": "Beta · SpaceX Super Intelligence",
+        "belagg": "g5-sx-launch-date"
+      },
+      {
+        "namn": "AA-index",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.6,
+          "min": "0",
+          "max": "100"
+        },
+        "varde": "60 poäng",
+        "under": "Rank #8 av 77 (Max)",
+        "belagg": "g5-aa-rank8"
+      },
+      {
+        "namn": "High mot Max",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.43,
+          "min": "0",
+          "max": "6,97 USD"
+        },
+        "varde": "2,98 USD",
+        "under": "57 % lägre kostnad/uppgift",
+        "belagg": "g5-aa-high-vs-max"
+      },
+      {
+        "namn": "Modellkort",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Saknas",
+        "under": "Utlovas senare av SpaceXSI",
+        "belagg": "g5-sx-model-card"
+      }
+    ],
+    "not": "Visaren för High mot Max visar 2,98 / 6,97 = 42,8 procent av kostnaden per uppgift i Max-läget (57 procent lägre) i Artificial Analysis Intelligence Index v5.1.1."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "På årets sista dag släppte [[SpaceX Super Intelligence|g5-simon-rename]] – tidigare SpaceXSI, namnändrat i användarvillkoren den 12 oktober 2026 – en beta av Grok 5, där [[API-åtkomsten bara gäller utvalda företagsteam|g5-docs-access]]. Bolaget uppger att modellen är en [[1,8 biljoner parametrar stor looped transformer tränad på 100 biljoner tokens|g5-sx-arch]], byggd i en ny C++-träningsstack på [[220 000 Nvidia-GPU:er under 11 dagar|g5-sx-cluster]]. Förfrågningar med [[batch-sampling (n > 1) returnerar ännu felkod 400|g5-docs-batch]]."
+    },
+    {
+      "typ": "text",
+      "text": "Oberoende tester från Artificial Analysis visar att lyftet från föregångaren är verkligt men inte ger någon ny världsetta. På Intelligence Index v5.1.1 hoppar Grok 5 (Max) från [[Grok 4.7:s (xhigh) 34 poäng|g5-aa-grok47]] till [[60 poäng|g5-aa-model-summary]] ([[rank #8 av 77|g5-aa-rank8]]) – en ökning som Artificial Analysis sammanfattar som 25 poäng utifrån oavrundade siffror (20–26 poäng över jämförda resonemangsnivåer). Det räcker för att gå förbi [[Gemini 4 Neon (xhigh) på 59 poäng|g5-aa-neon]], men lämnar modellen bakom [[GPT-6.3 Astra (Max, 61)|g5-aa-astra]], [[Claude Fable 5.2 (Max, 62)|g5-aa-fable52]] och ettan [[Claude Opus 5.6 (Max, 65)|g5-aa-opus56]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Där slaget faktiskt avgörs: kostnad per uppgift"
+    },
+    {
+      "typ": "text",
+      "text": "Det mest konkreta skiftet i Grok 5 ligger i inferensekonomin och de styrbara resonemangsnivåerna. Över de fyra lägena når modellen [[48 poäng i Low, 57 i Medium och 60 i både High och Max|g5-aa-efforts]]. I Artificial Analysis mätningar kostar High-läget [[2,98 USD per uppgift mot 6,97 USD för Max|g5-aa-high-vs-max]] – 57 procent lägre pris för samma poäng."
+    },
+    {
+      "typ": "text",
+      "text": "Samtidigt kapas [[körtiden från 10,3 till 4,5 minuter per uppgift|g5-aa-effort-time]] och väntetiden till första svarstoken från [[75,76 till 17,70 sekunder|g5-aa-effort-ttfa]] (mätt mot SpaceX:s API). Artificial Analysis beräknar Grok 5:s kostnad utifrån standardlistpriset, inte den tillfälliga betarabatten. Jämfört med konkurrenterna i toppen framstår priskompressionen tydligt: [[GPT-6.3 Astra (Max) kostar 9,33 USD per uppgift|g5-aa-astra-cost]], [[Gemini 4 Neon (xhigh) 10,79 USD|g5-aa-neon-cost]] och [[Claude Opus 5.6 (Max) hela 11,54 USD|g5-aa-opus56-cost]] med en snittid på [[27,2 minuter|g5-aa-opus56-time]] (för 65 poäng). Föregångaren Grok 4.7 (xhigh) låg på [[14,48 USD per uppgift|g5-aa-grok47-cost]]."
+    },
+    {
+      "typ": "text",
+      "text": "På praktiskt agentarbete tar Grok 5 (Max) dessutom två tunga förstaplatsnoteringar: [[1 822 Elo på AA-Briefcase|g5-aa-briefcase]] och [[83,44 av 150 poäng på FrontierRSI v1.2|g5-frsi-top]] (kört i Grok Build), där [[Grok 4.7 låg på 27,52|g5-frsi-g47]]. På terminaluppgifter hoppar modellen till [[79 procent på Terminal-Bench-Science och 68 procent på Terminal-Bench 4.1|g5-aa-terminal]], med en [[93,85 procents icke-hallucineringsgrad vid 48,50 procents träffsäkerhet på AA-Omniscience v1.1|g5-aa-omniscience]]."
+    },
+    {
+      "typ": "text",
+      "text": "SpaceX Super Intelligence kopplar effektiviteten till en [[egenskriven inferensmotor i ren CUDA och inline PTX|g5-sx-inference]] och uppger att flottan levererar [[fem gånger fler tokens per GPU än Grok 4.7|g5-sx-5x]], kombinerat med en [[cacherabatt höjd från 75 till 90 procent|g5-aa-cache]]. Den siffran per GPU är dock bolagets egen och inte oberoende verifierad. API-listpriset är [[2,00 USD per miljon inputtokens|g5-docs-price-in]] och [[6,00 USD per miljon outputtokens|g5-docs-price-out]] under 256 000 tokens, med [[50 procents betarabatt|g5-docs-beta-discount]]. Från 256 000 tokens tillämpas det [[högre långkontextpriset på hela anropet|g5-docs-price-long]] (i API-dokumentationen listpriserna 4,00 USD in och 12,00 USD ut)."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Stora luckor i tunga tester och i redovisningen"
+    },
+    {
+      "typ": "text",
+      "text": "I bolagets egen jämförelsetabell syns tydliga svagheter mot Anthropic. Grok 5 Beta tappar markant mot Claude Opus 5.6 på [[HLE-Diamond (60,2 mot 75,9 procent)|g5-sx-hle]], [[DeepFinance (63,1 mot 77,6 procent)|g5-sx-deepfinance]] och [[GDPx 1.0 (29,9 mot 33,7 procent)|g5-sx-gdpx]]. Dessutom är [[Max-läget långsammare än medianen (10,3 mot 8,4 minuter)|g5-aa-model-slow]] för jämförbara modeller."
+    },
+    {
+      "typ": "text",
+      "text": "I gengäld lyfter bolaget interna siffror på [[TeslaBench (85,3 mot 82,7 procent för Opus 5.6)|g5-sx-teslabench]] och [[SpaceX:s GNC-test (High: 94,8 procent vid i snitt 122 000 outputtokens)|g5-sx-gnc]] och hävdar att modellen [[på SpaceX:s och Teslas verkliga ingenjörstester överträffar alla allmänt tillgängliga modeller|g5-sx-public-claim]]. Under säkerhetsrubriken redovisar SpaceXSI egna resultat på [[BioSecBench Redteam Refusal (90,6 mot 79,7 procent)|g5-sx-biosec]], [[CathedralBench (54,2 mot 29,0 procent pass@1 på den svåra delmängden – ett cyberförmågemått snarare än vägran)|g5-sx-cathedral]] och [[långa jailbreaks (0,00 mot 0,65 procents skadlig efterlevnad)|g5-sx-jailbreak]]."
+    },
+    {
+      "typ": "varning",
+      "rubrik": "Det som inte går att verifiera ännu",
+      "text": "Flera centrala uppgifter spretar eller saknas helt i primärkällorna. Kontextfönstret anges till [[576 000 tokens i API-dokumentationen|g5-docs-context]] (med [[128 000 tokens standardgräns för output|g5-docs-output]]), [[500 000 tokens hos Artificial Analysis|g5-aa-context]] och utlovade [[1 miljon tokens efter betan till tredubbla priset|g5-sx-long-context]]. Artificial Analysis FAQ hävdar dessutom fortfarande att [[parameterantalet inte offentliggjorts|g5-aa-boilerplate]]. Uppgiften som cirkulerar i sekundärpress om att Grok 5 tränas i BF16 med planerad övergång till MXFP8 och NVFP4 finns inte i SpaceXSI:s officiella lanseringsinlägg eller API-dokumentation. Inget [[modellkort|g5-sx-model-card]], ingen MFU-siffra och inga kontrollerade ablationer mot traditionella arkitekturer har publicerats."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Tre konkurrerande förklaringar till hoppet"
+    },
+    {
+      "typ": "text",
+      "text": "Hur mycket av Grok 5:s lyft som faktiskt beror på looped transformer-arkitekturen går inte att avgöra utifrån dagens material. Den första förklaringsmodellen – som SpaceX Super Intelligence självt lyfter fram – pekar på skalan och det rekursiva djupet: 1,8 biljoner parametrar, 100 biljoner tokens, en ny C++-stack och [[ett justerat RL-recept för looped-modeller|g5-sx-rl-loop]]. Under träningen körde medianracket bland bolagets GB300 NVL72-rack enligt egen uppgift på [[86 procent av märkeffekten 136 kW|g5-sx-power]], och nästa modell uppges redan ligga på 91 procent."
+    },
+    {
+      "typ": "text",
+      "text": "Den andra förklaringen fokuserar på system- och priskompression snarare än arkitektur: egen CUDA-/PTX-inferens, 90 procents cacherabatt och effektiv effort scaling gör att High-läget träffar en praktisk kostnadströskel för företagsflöden även utan att vara etta i rå resonemangspoäng."
+    },
+    {
+      "typ": "text",
+      "text": "Den tredje förklaringsmodellen betonar mätosäkerhet och bristen på insyn. På Hacker News ifrågasätter kommentatorer både formuleringen [[”publicly available models”|g5-hn-keyle]] och att [[ett publikt blogginlägg sällan avslöjar unikt försprång|g5-hn-nater]], samtidigt som en kommentator skriver att [[Grok 3 fortfarande inte släppts som öppen källkod|g5-hn-grok3]] i slutet av 2026. Som metodkontext – inte som påstående om Grok 5 – redovisar FrontierRSI dessutom sin [[granskning mot reward hacking|g5-frsi-policy]] och en [[tidigare diskvalificering av Grok 4.7 (trial 600)|g5-frsi-hack-g47]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Kontrasten samma dag: River-1-Base"
+    },
+    {
+      "typ": "text",
+      "text": "Samma dag som Grok 5 lanserade ex-xAI-medgrundaren [[Igor Babuschkins River AI|g5-simon-babuschkin]] basmodellen [[River-1-Base med öppna vikter, 2,66 biljoner parametrar (52,8 miljarder aktiva)|g5-river-intro]]. Kontrasten i öppenhet och hårdvarueffektivitet är skarp: enligt bolaget tränade fyra personer modellen på 2 304 GB300-GPU:er med [[57,3 procent uthållig BF16-ekvivalent MFU vid 16K-kontext och 97,7 procent median goodput i steady state|g5-river-mfu]] för cirka [[7,5 miljoner USD räknat till 5,45 USD per GPU-timme|g5-river-cost]]."
+    },
+    {
+      "typ": "text",
+      "text": "Där SpaceXSI tiger om numerisk precision redovisar River AI uttryckligen att [[täta och routade gate/up-projektioner i lager 0–50 kördes i NVFP4 och i lager 51–61 i MXFP8 (med down- och gradientprojektioner över FP32-mastervikter)|g5-river-fp4]]. Eftersom River-1-Base är en ren basmodell går slutkvaliteten inte att jämföra rakt av med en färdigposttränad resonemangsmodell som Grok 5 – men [[Simon Willison beskriver båda släppen som uppfriskande transparens kring träningsberäkning|g5-simon-transparency]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Vad svenska team bör göra nu"
+    },
+    {
+      "typ": "text",
+      "text": "För svenska utvecklingsteam och inköpare är det ännu för tidigt att bygga produktionsflöden på Grok 5: API-åtkomsten är begränsad till utvalda företagsteam i betan, [[batch-sampling i ett enskilt anrop (n > 1) saknas|g5-docs-batch]] och 1M-kontextpriset är enligt SpaceXSI satt till tredubbla standardnivån efter betan. Den verkliga lärdomen inför 2027 är att sluta köpa enskilda topplaceringar i maxlägen. Skillnaden mellan Grok 5 High (2,98 USD) och Max (6,97 USD) – liksom glappet till Claude Opus 5.6 (11,54 USD) – visar att styrda resonemangsnivåer och cacherabatt numera ofta betyder mer för fakturan än fem poängs skillnad i ett samlingsindex. Innan en europeisk utrullning bör svenska bolag dessutom invänta modellkort, oberoende verifiering av långkontextpriser och klara villkor kring EU-datalagring."
+    }
+  ],
+  "teknik": {
+    "titel": "Så fungerar looped transformers och effort scaling",
+    "steg": [
+      {
+        "namn": "Återanvända lager",
+        "text": "I stället för att stapla unika lager på höjden kör en looped transformer samma lagervikter flera gånger per token för att bygga större effektivt djup utan lika många unika parametrar."
+      },
+      {
+        "namn": "Högre kostnad per token",
+        "text": "Eftersom varje token passerar fler beräkningssteg förstärks varje mikrosekunds latens i kärnor och kommunikation – därför lägger SpaceXSI tid på ren CUDA/PTX-kod och grafruntime."
+      },
+      {
+        "namn": "Styrbar resonemangsbudget",
+        "text": "Via API-parametern för effort level (low, medium, high, max) kan utvecklare begränsa hur mycket resonemangsarbete modellen gör per svar, vilket kapar tid och kostnad när taket nåtts."
+      }
+    ],
+    "avvagning": "High-läget ger samma 60 poäng på AA Intelligence Index som Max till mindre än halva kostnaden (2,98 mot 6,97 USD) och mindre än halva körtiden (4,5 mot 10,3 minuter).",
+    "begransning": "Utan publicerade ablationer mot täta eller glesa MoE-modeller i samma storlek går det inte att isolera hur stor del av Grok 5:s lyft som kommer från själva loopningen."
+  },
+  "forlopp": {
+    "rubrik": "Tidslinje och reaktioner",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "12 oktober 2026",
+        "rubrik": "SpaceXSI byter namn i villkoren",
+        "text": "Namnet ändras till [[SpaceX Super Intelligence|g5-simon-rename]] i användarvillkoren."
+      },
+      {
+        "slag": "handelse",
+        "datum": "31 december 2026",
+        "rubrik": "Grok 5 Beta och River-1-Base släpps",
+        "text": "SpaceXSI öppnar [[API-beta för utvalda företagsteam för Grok 5|g5-docs-access]] samma dag som River AI släpper [[River-1-Base med öppna vikter|g5-river-intro]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "31 december 2026",
+        "rubrik": "Oberoende tester publiceras",
+        "text": "Artificial Analysis mäter [[60 poäng i High och Max|g5-aa-high-vs-max]] och FrontierRSI v1.2 ger [[83,44 poäng i Grok Build|g5-frsi-top]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "31 december 2026",
+        "belagg": "g5-simon-transparency"
+      },
+      {
+        "slag": "rost",
+        "datum": "1 januari 2027",
+        "belagg": "g5-hn-keyle"
+      },
+      {
+        "slag": "rost",
+        "datum": "31 december 2026",
+        "belagg": "g5-hn-nater"
+      }
+    ]
+  },
+  "fragor": [
+    "Vad är det faktiska kontextfönstret i produktion när betan avslutas – 500 000, 576 000 eller 1 miljon tokens – och hur slår tredubbla priset mot konkurrenterna?",
+    "Vilken numerisk precision, MFU och total träningskostnad användes för Grok 5, och vad visar det utlovade modellkortet?",
+    "Hur mycket av lyftet på +25–26 poäng kommer från looped transformer-arkitekturen jämfört med 220 000 GPU:er, 100 biljoner tokens och ny RL-träning?",
+    "När får europeiska team utanför den stängda betan tillgång, och vilka EU-datavillkor och priser gäller då?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-01",
+      "text": "Granskning före publicering: lade till bolagsattribuering i ingressen och River-avsnittet, korrigerade panelbeläggen (g5-sx-launch-date och g5-aa-rank8), skärpte förbehåll för AA-Omniscience, SpaceX GNC, CathedralBench, API-åtkomst, River-1-Base-precision och HN-datum."
+    },
+    {
+      "datum": "2027-01-01",
+      "text": "Första versionen publicerad utifrån SpaceX Super Intelligences lanseringsinlägg, API-dokumentationen, Artificial Analysis, FrontierRSI v1.2, River AI och Simon Willison."
+    }
+  ]
+}

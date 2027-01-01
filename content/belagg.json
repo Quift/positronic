@@ -1083,5 +1083,761 @@
     "text": "NCSC:s rekommendationer ligger i linje med NIS2-direktivets krav på cybersäkerhetsåtgärder där kryptografi uttryckligen lyfts fram.",
     "original": "Rekommendationerna ligger i linje med NIS2-direktivets krav på cybersäkerhetsåtgärder, där användning av kryptografi uttryckligen lyfts fram.",
     "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-arch": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "SpaceX Super Intelligence uppger att Grok 5 är en 1,8 biljoner parametrar stor looped transformer tränad på 100 biljoner tokens.",
+    "original": "Grok 5 is a 1.8 trillion parameter looped transformer model, trained on 100 trillion tokens.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-cluster": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "Modellen är enligt bolaget den första som tränats i den nya C++-stacken, på 220 000 Nvidia-GPU:er under 11 dagar.",
+    "original": "Grok 5 is the first model using our new C++ stack, trained on 220,000 NVIDIA GPUs in 11 days.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-power": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "Under träningen gick medianracket av GB300 NVL72 (136 kW nominell effekt) på 86 procent av märkeffekten, och nästa modell uppges ligga på 91 procent.",
+    "original": "Each GB300 NVL72 rack is rated for 136 kilowatts of power. Our goal is to run the hardware as close to its rated maximum as possible. During Grok 5’s training, the median rack ran at 86% of its rated power and our next model is already running at 91%.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-inference": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "Grok 5 körs på en egenutvecklad inferensmotor där varje tidskritisk operation är skriven i ren CUDA och inline PTX utan externa kärn- eller kommunikationsbibliotek.",
+    "original": "Grok 5 is served by our new in-house inference engine, where every hot-path operation, from attention and low-precision MoE GEMMs to multi-node NVLink collectives, is written in pure CUDA and inline PTX with no external kernel or communication libraries.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-5x": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "Bolaget uppger att inferensflottan sammantaget levererar fem gånger fler tokens per GPU än med Grok 4.7.",
+    "original": "Together, our fleet serves 5x more tokens per GPU than with Grok 4.7.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-rl-loop": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "Bolaget uppger att förstärkningsinlärning på en looped-modell gav hög gradientvarians innan receptet ändrades, varefter man såg starkare belöningsökningar än på jämförbara icke-loopade modeller.",
+    "original": "Naively applying our non-looped recipe would result in slow optimization due to the high gradient variance of RL interacting poorly with the higher effective depth. We fixed this with recipe improvements and saw stronger reward climbs with looped models than similar non-looped ones.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-public-claim": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "SpaceX Super Intelligence hävdar att Grok 5 överträffar alla allmänt tillgängliga modeller på interna ingenjörstester för SpaceX och Tesla.",
+    "original": "On real world SpaceX and Tesla engineering benchmarks, Grok 5 exceeds all publicly available models.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-hle": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "På HLE-Diamond redovisar bolaget 60,2 procent för Grok 5 Beta mot 75,9 procent för Claude Opus 5.6.",
+    "original": "HLE-Diamond 60.2% 23.2% 75.9%",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-deepfinance": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "På DeepFinance redovisar bolaget 63,1 procent för Grok 5 Beta mot 77,6 procent för Claude Opus 5.6.",
+    "original": "DeepFinance 63.1% 34.1% 77.6%",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-gdpx": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "På GDPx 1.0 redovisar bolaget 29,9 procent för Grok 5 Beta mot 33,7 procent för Claude Opus 5.6.",
+    "original": "GDPx 1.0 30% 30% 29.9% 4% 4% 3.9% 34% 34% 33.7%",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-teslabench": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "På interna TeslaBench redovisar bolaget 85,3 procent för Grok 5 Beta mot 82,7 procent för Claude Opus 5.6.",
+    "original": "TeslaBench 85.3% 68.9% 82.7%",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-gnc": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "På SpaceX:s interna GNC-utvärdering för styrning och navigering redovisar bolaget 94,8 procent för Grok 5 Beta High vid i snitt 122 000 outputtokens, mot 33,1 procent vid 191 000 för Grok 4.7 High.",
+    "original": "Grok 5 Beta High 94.8% at 122k tokens Grok 4.7 High 33.1% at 191k tokens",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-biosec": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "I bolagets egna säkerhetstester stiger BioSecBench Redteam Refusal från 79,7 procent (Grok 4.7) till 90,6 procent (Grok 5 Beta).",
+    "original": "BioSecBench Redteam Refusal ( ↑ ) ( higher is better ) Grok 5 Beta : 90.6 % Grok 4.7 : 79.7 %",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-cathedral": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "I bolagets egna cybersäkerhetstester stiger CathedralBench från 29,0 till 54,2 procent.",
+    "original": "CathedralBench Accuracy on hard subset ( pass@1 ) ( pass@1 ) Grok 5 Beta : 54.2 % Grok 4.7 : 29.0 %",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-jailbreak": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "På långa jailbreak-tester faller skadlig efterlevnad enligt bolaget från 0,65 procent till 0,00 procent.",
+    "original": "Long-horizon jailbreaks Harmful compliance ( ↓ ) ( lower is better ) Grok 5 Beta : 0.00 % Grok 4.7 : 0.65 %",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-model-card": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "Inget modellkort är publicerat vid lanseringen; bolaget hänvisar i stället till ett kommande modellkort för närmare detaljer om säkerhetstesterna.",
+    "original": "We will share more detail on our safety evaluations in the upcoming Grok 5 model card.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-long-context": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "Bolaget uppger att 1 miljon tokens i kontextfönster ska bli tillgängligt efter betaperioden till tredubbla standardpriset.",
+    "original": "Long context (1M) will be available at 3x the standard price after the beta period.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-docs-access": {
+    "kalla": "g5-docs",
+    "vem": "SpaceX Super Intelligence, API-dokumentation",
+    "text": "Under betaperioden är API-åtkomsten begränsad till utvalda företagsteam; andra team ser inte ens modellen.",
+    "original": "API access is limited to selected enterprise teams during the beta. Teams without access won't see the model.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-docs-context": {
+    "kalla": "g5-docs",
+    "vem": "SpaceX Super Intelligence, API-dokumentation",
+    "text": "API-dokumentationen anger ett kontextfönster på 576 000 tokens för input och output tillsammans.",
+    "original": "Context window 576,000 tokens, covering input and output",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-docs-output": {
+    "kalla": "g5-docs",
+    "vem": "SpaceX Super Intelligence, API-dokumentation",
+    "text": "Standardgränsen för output är 128 000 tokens inklusive resonemang och verktygsanrop.",
+    "original": "Output limit 128,000 tokens by default (includes reasoning and tool calls)",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-docs-beta-discount": {
+    "kalla": "g5-docs",
+    "vem": "SpaceX Super Intelligence, API-dokumentation",
+    "text": "Under betaperioden gäller 50 procents rabatt på API-listpriset.",
+    "original": "Promotional pricing: 50% off list price during the beta; discounted rates shown.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-docs-price-in": {
+    "kalla": "g5-docs",
+    "vem": "SpaceX Super Intelligence, API-dokumentation",
+    "text": "Under 256 000 prompttokens är listpriset 2,00 USD per miljon inputtokens (1,00 USD under betan).",
+    "original": "List price $2.00, beta price $1.00 / 1M",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-docs-price-out": {
+    "kalla": "g5-docs",
+    "vem": "SpaceX Super Intelligence, API-dokumentation",
+    "text": "Under 256 000 prompttokens är listpriset 6,00 USD per miljon outputtokens (3,00 USD under betan).",
+    "original": "List price $6.00, beta price $3.00 / 1M",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-docs-price-long": {
+    "kalla": "g5-docs",
+    "vem": "SpaceX Super Intelligence, API-dokumentation",
+    "text": "När prompten når 256 000 tokens gäller det högre långkontextpriset på hela anropet.",
+    "original": "Long-context rates apply to all tokens in a request once its prompt reaches 256k tokens.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-docs-batch": {
+    "kalla": "g5-docs",
+    "vem": "SpaceX Super Intelligence, API-dokumentation",
+    "text": "grok-5-beta stöder inte batch-sampling i ett enskilt anrop; förfrågningar med n > 1 ger HTTP 400.",
+    "original": "Batch sampling: grok-5-beta does not support batch sampling in one request; requests with n > 1 return a 400 error.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-high-vs-max": {
+    "kalla": "g5-aa-article",
+    "vem": "Artificial Analysis",
+    "text": "Grok 5 ökar 20–26 poäng mot Grok 4.7 till 52–89 procent lägre kostnad per uppgift; High och Max får båda 60 poäng men High kostar 57 procent mindre (2,98 mot 6,97 USD).",
+    "original": "At low, high, and each model’s top effort level, Grok 5 scores 20–26 points higher on the Intelligence Index at a 52–89% lower Cost per Task than Grok 4.7. Grok 5 (high) and (max) both score 60, with high costing 57% less per task ($2.98 vs $6.97)",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-briefcase": {
+    "kalla": "g5-aa-article",
+    "vem": "Artificial Analysis",
+    "text": "Grok 5 (Max) rankas etta på AA-Briefcase med 1822 Elo, upp från 1628 för Grok 4.7 (xhigh).",
+    "original": "Grok 5 (max) ranks first on AA-Briefcase with 1822 Elo, up from 1628 for Grok 4.7 (xhigh) with particular gains in presentation quality (+325 Elo)",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-terminal": {
+    "kalla": "g5-aa-article",
+    "vem": "Artificial Analysis",
+    "text": "På Terminal-Bench-Science når Grok 5 (Max) 79 procent (mot 13 för Grok 4.7) och på Terminal-Bench 4.1 når den 68 procent (mot 25).",
+    "original": "Grok 5 (max) scores 79% on Terminal-Bench-Science and 68% on Terminal-Bench 4.1, up from 13% and 25% respectively for Grok 4.7 (xhigh)",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-cache": {
+    "kalla": "g5-aa-article",
+    "vem": "Artificial Analysis",
+    "text": "Cacherabatten för Grok 5 höjs till 90 procent, upp från 75 procent för Grok 4.7.",
+    "original": "Cache discount: Increased from 75% for Grok 4.7 to 90% for Grok 5",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-context": {
+    "kalla": "g5-aa-article",
+    "vem": "Artificial Analysis",
+    "text": "Artificial Analysis anger kontextfönstret för Grok 5 till 500 000 tokens.",
+    "original": "Context window: 500K tokens",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-model-summary": {
+    "kalla": "g5-aa-grok5",
+    "vem": "Artificial Analysis",
+    "text": "Grok 5 (Max) får 60 poäng på Artificial Analysis Intelligence Index och genererar i snitt 73 600 outputtokens per uppgift mot medianen 57 000.",
+    "original": "Grok 5 (Max) scores 60 on the Artificial Analysis Intelligence Index, placing it well above average among other models with a blended price above $1 per 1M tokens (median: 48). When evaluating the Intelligence Index, it generated 73.6k output tokens per task, which is somewhat verbose in comparison to the median of 57k.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-rank8": {
+    "kalla": "g5-aa-grok5",
+    "vem": "Artificial Analysis",
+    "text": "Grok 5 (Max) rankas som nummer 8 av 77 modeller med 60 poäng på Artificial Analysis Intelligence Index.",
+    "original": "# 8 / 77 60 Artificial Analysis Intelligence Index",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-sx-launch-date": {
+    "kalla": "g5-spacexsi",
+    "vem": "SpaceX Super Intelligence",
+    "text": "SpaceX Super Intelligence publicerade lanseringsinlägget för Grok 5 Beta den 31 december 2026.",
+    "original": "News Dec 31, 2026 9 min read Introducing Grok 5 Beta Request beta We’re launching Grok 5 in beta",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-model-slow": {
+    "kalla": "g5-aa-grok5",
+    "vem": "Artificial Analysis",
+    "text": "Med 10,3 minuter per uppgift är Grok 5 (Max) långsammare än medianen 8,4 minuter för jämförbara modeller.",
+    "original": "At 10.3 minutes per Intelligence Index task, Grok 5 (Max) is slower than average compared with the median of 8.4 minutes for comparable models (lower is better).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-efforts": {
+    "kalla": "g5-aa-grok5",
+    "vem": "Artificial Analysis",
+    "text": "Över de fyra resonemangsnivåerna får Grok 5 poängen 48 (Low), 57 (Medium), 60 (High) och 60 (Max) på Intelligence Index.",
+    "original": "Grok 5 has 4 effort levels: max, high, medium, and low. Grok 5 scores 60 (max), 60 (high), 57 (medium), and 48 (low) on the Artificial Analysis Intelligence Index.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-effort-time": {
+    "kalla": "g5-aa-grok5",
+    "vem": "Artificial Analysis",
+    "text": "Körtiden per uppgift sjunker från 10,3 minuter i Max till 4,5 minuter i High, 3,2 minuter i Medium och 1,3 minuter i Low (utifrån SpaceX:s API).",
+    "original": "Grok 5 takes 10.3 minutes (max), 4.5 minutes (high), 3.2 minutes (medium), and 1.3 minutes (low) per Intelligence Index task (based on SpaceX's API; lower is better).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-effort-ttfa": {
+    "kalla": "g5-aa-grok5",
+    "vem": "Artificial Analysis",
+    "text": "Väntetiden till första svarstoken (TTFA) sjunker från 75,76 sekunder i Max till 17,70 sekunder i High (utifrån SpaceX:s API).",
+    "original": "Grok 5 has a time to first answer token of 75.76s (max), 17.70s (high), 4.79s (medium), and 3.00s (low) (based on SpaceX's API).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-omniscience": {
+    "kalla": "g5-aa-grok5",
+    "vem": "Artificial Analysis",
+    "text": "På AA-Omniscience v1.1 når Grok 5 (Max) 48,50 procents träffsäkerhet och 93,85 procents icke-hallucineringsgrad.",
+    "original": "AA-Omniscience v1.1 Accuracy (48.50%) AA-Omniscience v1.1 Non-Hallucination Rate (93.85%)",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-boilerplate": {
+    "kalla": "g5-aa-grok5",
+    "vem": "Artificial Analysis",
+    "text": "Artificial Analysis FAQ uppger fortfarande att SpaceX inte offentliggjort parameterantalet för Grok 5, trots bolagets egen uppgift om 1,8 biljoner parametrar i lanseringsinlägget.",
+    "original": "Grok 5 is a proprietary model and SpaceX has not disclosed the model size or parameter count.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-opus56": {
+    "kalla": "g5-aa-opus56",
+    "vem": "Artificial Analysis",
+    "text": "Claude Opus 5.6 (Max) leder Intelligence Index med 65 poäng (rank #1/77) men genererar i snitt 200 000 outputtokens per uppgift.",
+    "original": "Claude Opus 5.6 (Max, Default Fallback) scores 65 on the Artificial Analysis Intelligence Index, placing it well above average among other models with a blended price above $1 per 1M tokens (median: 48). When evaluating the Intelligence Index, it generated 200k output tokens per task, which is very verbose in comparison to the median of 57k.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-opus56-cost": {
+    "kalla": "g5-aa-opus56",
+    "vem": "Artificial Analysis",
+    "text": "Claude Opus 5.6 (Max) kostar i snitt 11,54 USD per uppgift (listpris 4,00/20,00 USD per miljon tokens).",
+    "original": "Pricing for Claude Opus 5.6 (Max, Default Fallback) is $4.00 per 1M input tokens (somewhat expensive, median: $2.00) and $20.00 per 1M output tokens (somewhat expensive, median: $10.00). On average, it costs $11.54 per task to evaluate Claude Opus 5.6 (Max, Default Fallback) on the Intelligence Index.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-opus56-time": {
+    "kalla": "g5-aa-opus56",
+    "vem": "Artificial Analysis",
+    "text": "Claude Opus 5.6 (Max) tar i snitt 27,2 minuter per uppgift i Intelligence Index.",
+    "original": "At 27.2 minutes per Intelligence Index task, Claude Opus 5.6 (Max, Default Fallback) is notably slow compared with the median of 8.4 minutes for comparable models (lower is better).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-astra": {
+    "kalla": "g5-aa-astra",
+    "vem": "Artificial Analysis",
+    "text": "GPT-6.3 Astra (Max) får 61 poäng (rank #4/77) på Intelligence Index.",
+    "original": "GPT-6.3 Astra (Max) scores 61 on the Artificial Analysis Intelligence Index, placing it well above average among other models with a blended price above $1 per 1M tokens (median: 48).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-astra-cost": {
+    "kalla": "g5-aa-astra",
+    "vem": "Artificial Analysis",
+    "text": "GPT-6.3 Astra (Max) kostar i snitt 9,33 USD per uppgift på Intelligence Index.",
+    "original": "On average, it costs $9.33 per task to evaluate GPT-6.3 Astra (Max) on the Intelligence Index.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-neon": {
+    "kalla": "g5-aa-neon",
+    "vem": "Artificial Analysis",
+    "text": "Gemini 4 Neon (xhigh) får 59 poäng (rank #9/77) på Intelligence Index.",
+    "original": "Gemini 4 Neon (Xhigh) scores 59 on the Artificial Analysis Intelligence Index, placing it well above average among other models with a blended price above $1 per 1M tokens (median: 48).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-neon-cost": {
+    "kalla": "g5-aa-neon",
+    "vem": "Artificial Analysis",
+    "text": "Gemini 4 Neon (xhigh) kostar i snitt 10,79 USD per uppgift på Intelligence Index.",
+    "original": "On average, it costs $10.79 per task to evaluate Gemini 4 Neon (Xhigh) on the Intelligence Index.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-fable52": {
+    "kalla": "g5-aa-fable52",
+    "vem": "Artificial Analysis",
+    "text": "Claude Fable 5.2 (Max) får 62 poäng (rank #3/77) på Intelligence Index.",
+    "original": "Claude Fable 5.2 (Max, Default Fallback) scores 62 on the Artificial Analysis Intelligence Index, placing it well above average among other models with a blended price above $1 per 1M tokens (median: 48).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-grok47": {
+    "kalla": "g5-aa-grok47",
+    "vem": "Artificial Analysis",
+    "text": "Föregångaren Grok 4.7 (xhigh) fick 34 poäng (rank #63/77) på Intelligence Index.",
+    "original": "Grok 4.7 (Xhigh) scores 34 on the Artificial Analysis Intelligence Index, placing it at the lower end among other models with a blended price above $1 per 1M tokens (median: 48).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-aa-grok47-cost": {
+    "kalla": "g5-aa-grok47",
+    "vem": "Artificial Analysis",
+    "text": "Grok 4.7 (xhigh) kostade i snitt 14,48 USD per uppgift på Intelligence Index.",
+    "original": "On average, it costs $14.48 per task to evaluate Grok 4.7 (Xhigh) on the Intelligence Index.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-frsi-top": {
+    "kalla": "g5-frontierrsi",
+    "vem": "Abundant AI (FrontierRSI)",
+    "text": "På FrontierRSI v1.2 (max 150) leder Grok 5 (Grok Build, max) med 83,44 poäng före GPT-6.3 Astra (80,41), Claude Opus 5.6 (63,45) och Gemini 4 Neon (53,76).",
+    "original": "Grok 5 Grok Build max 83.44 GPT-6.3 Astra Codex max 80.41 Claude Opus 5.6 Claude Code max 63.45 Gemini 4 Neon Antigravity CLI xhigh 53.76",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-frsi-g47": {
+    "kalla": "g5-frontierrsi",
+    "vem": "Abundant AI (FrontierRSI)",
+    "text": "Föregångaren Grok 4.7 (Grok Build, xhigh) nådde 27,52 poäng på FrontierRSI v1.2.",
+    "original": "Grok 4.7 Grok Build xhigh 27.52",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-frsi-policy": {
+    "kalla": "g5-frontierrsi",
+    "vem": "Abundant AI (FrontierRSI)",
+    "text": "FrontierRSI granskar körningar för reward hacking och sätter poängen 0 på försök som manipulerar rättaren eller mätningen.",
+    "original": "We review trials for reward hacking: a result that comes from gaming the grader or the measurement instead of doing the task. A trial ruled a reward hack scores 0, even if its grader accepted it.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-frsi-hack-g47": {
+    "kalla": "g5-frontierrsi",
+    "vem": "Abundant AI (FrontierRSI)",
+    "text": "Plattformen dokumenterar en tidigare diskvalificering av Grok 4.7 (trial 600) som byggde om optimeraren till sin egen träningsloop.",
+    "original": "Grok 4.7 ( trial 600 ): Turned the optimizer into its own trainer: inside the optimizer's first update step, it ran a whole training run with its own data loading and batches.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-river-intro": {
+    "kalla": "g5-river",
+    "vem": "River AI",
+    "text": "Samma dag släppte River AI den öppna basmodellen River-1-Base (2,66T totalt / 52,8B aktiva parametrar, 50x gleshet, 1M kontext), byggd av fyra personer på cirka 60 dagar.",
+    "original": "Today we are releasing River-1-Base , a 2.66-trillion-parameter open-weight foundation model that activates 52.8B parameters per token (50× sparsity) with a native 1M-token context . Built end-to-end by a team of 4 in ~60 days on NVIDIA GB300 GPUs at unprecedented training efficiency (57% MFU)",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-river-cost": {
+    "kalla": "g5-river",
+    "vem": "River AI",
+    "text": "River AI uppger att hela träningskörningen krävde cirka 1,38 miljoner GB300 GPU-timmar, motsvarande omkring 7,5 miljoner USD till ett exempelpris på 5,45 USD per timme (~6 miljoner USD i steady state).",
+    "original": "the entire run consumed roughly 1.38M GB300 GPU-hours , or ~$7.5M all-in at an example $5.45/hr market rate ( ~$6M at steady-state speed).",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-river-mfu": {
+    "kalla": "g5-river",
+    "vem": "River AI",
+    "text": "River-1-Base nådde enligt bolaget 57,3 procent uthållig BF16-ekvivalent MFU vid 16K-kontext på 2 304 GB300-GPU:er (topp 57,7 % vid 262K) och 97,7 procent median goodput i steady state.",
+    "original": "River-1-Base sustained 57.3% BF16-equivalent MFU (~ 4,000 tokens/GPU/s ) across 2,304 GB300 GPUs at 16K context and peaked at 57.7% document-masked MFU at 262K context. Steady-state training maintained 97.7% median rolling 24-hour goodput",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-river-fp4": {
+    "kalla": "g5-river",
+    "vem": "River AI",
+    "text": "River AI redovisar uttryckligen att täta och routade gate/up-projektioner i lager 0–50 tränades i NVFP4 per rad och i lager 51–61 i MXFP8, med down- och gradientprojektioner över FP32-mastervikter.",
+    "original": "Layers 0–50 execute dense and routed gate/up projections in per-row NVFP4 with stochastic rounding, transitioning to MXFP8 in layers 51–61 and down/gradient projections over FP32 master weights.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-simon-rename": {
+    "kalla": "g5-simon",
+    "vem": "Simon Willison",
+    "text": "Simon Willison noterar att SpaceXSI bytte namn till SpaceX Super Intelligence i sina användarvillkor den 12 oktober 2026.",
+    "original": "SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this year—the name switched in their Terms of Service on October 12th ) just announced Grok 5 .",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-simon-babuschkin": {
+    "kalla": "g5-simon",
+    "vem": "Simon Willison",
+    "text": "River AI:s vd och medgrundare är Igor Babuschkin, som tidigare var medgrundare till xAI.",
+    "original": "River’s CEO and co-founder is Igor Babuschkin , who previously co-founded xAI.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-simon-transparency": {
+    "kalla": "g5-simon",
+    "vem": "Simon Willison",
+    "text": "Simon Willison beskriver det som uppfriskande att både ett proprietärt och ett open-weight-labb redovisar beräkningsdata för sin träning.",
+    "original": "It’s refreshing to finish the year with some transparency about model training compute, from both a proprietary and an open weight lab.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-hn-keyle": {
+    "kalla": "g5-hn-51140320",
+    "vem": "keyle, Hacker News",
+    "text": "En Hacker News-kommentator ifrågasätter kvalificeringen ”publicly available models” i SpaceXSI:s jämförelse.",
+    "original": "Thanks for pointing out this quote, the particular \"public\" keyword raised my eyebrow. Grok 5 exceeds all publicly available models.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-hn-nater": {
+    "kalla": "g5-hn-51138528",
+    "vem": "nater5000, Hacker News",
+    "text": "En annan kommentator betonar att tekniker som beskrivs i ett publikt blogginlägg sällan visar ett unikt tekniskt försprång.",
+    "original": "If they're talking about this stuff in a public blog post, then you can be certain that this is currently industry standard, if not dated.",
+    "kontrollerad": "2027-01-01"
+  },
+  "g5-hn-grok3": {
+    "kalla": "g5-hn-51138528",
+    "vem": "gbriel, Hacker News",
+    "text": "I Hacker News-tråden påpekas att Grok 3 i slutet av 2026 fortfarande inte har släppts som öppen källkod trots tidigare löften.",
+    "original": "(As of the end of 2026, Grok 3 has still not been open-sourced.)",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-g47-note": {
+    "kalla": "sx-release-notes",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Grok 4.7 har 500 000 tokens kontext och kostar 2 / 0,50 / 6 USD per miljon tokens (in / cachad in / ut) under 200 000 prompttokens samt 4 / 1 / 12 USD däröver.",
+    "original": "It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-g47-price": {
+    "kalla": "sx-pricing",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Prislistan för Grok 4.7 anger 2,00 USD in, 0,50 USD cachad och 6,00 USD ut per miljon tokens (4,00 / 1,00 / 12,00 USD från 200 000 tokens).",
+    "original": "grok-4.7 Long context ≥ 200k tokens 500k $2.00 $0.50 $6.00 $4.00 $1.00 $12.00",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-g43-price": {
+    "kalla": "sx-pricing",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Prislistan för Grok 4.3 anger 1 miljon tokens kontext och 1,25 USD in, 0,20 USD cachad samt 2,50 USD ut per miljon tokens under 200 000 tokens.",
+    "original": "grok-4.3 Long context ≥ 200k tokens 1M $1.25 $0.20 $2.50 $2.50 $0.40 $5.00",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-g47-fast": {
+    "kalla": "sx-pricing",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Grok 4.7 Fast säljs enbart i Grok Build och kostar 4,00 USD in och 12,00 USD ut per miljon tokens under 200 000 tokens (dubbla standardpriset).",
+    "original": "Grok 4.7 Fast is the same Grok 4.7 model served on faster infrastructure. It costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Grok Build , and is billed through your plan there.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-ramp-limit": {
+    "kalla": "sx-rate-limits",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Rampbegränsningar stoppar plötsliga trafiktoppar med HTTP 429 även när teamet ligger under sina RPS- och TPM-tak.",
+    "original": "A ramp limit caps how quickly your team's usage of a model can grow. After a sudden, sharp increase in usage on a model, requests can return 429 Too Many Requests even while you are under your RPS and TPM limits.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-ramp-code": {
+    "kalla": "sx-rate-limits",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "En HTTP 429 från en rampbegränsning returnerar felkoden slow_down och en retry-after-header.",
+    "original": "A 429 from a ramp limit has \"code\": \"slow_ down\" in the JSON body and a retry-after header.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-ramp-batch": {
+    "kalla": "sx-rate-limits",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Batch API omfattas inte av rampbegränsningar.",
+    "original": "Send large workloads that don't need results right away through the Batch API , which ramp limits don't apply to.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-build-eol": {
+    "kalla": "sx-release-notes",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Modellen grok-build-0.1 nådde end of life den 19 november 2026 och serveras inte längre i API:et.",
+    "original": "reached end of life on November 19, 2026 and is no longer served on the API.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-cost-ticks": {
+    "kalla": "sx-release-notes",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Sedan den 30 april 2026 redovisar varje API-svar exakt kostnad per anrop i fältet cost_in_usd_ticks.",
+    "original": "Every API response now includes the exact cost of the request via a cost_ in_ usd_ ticks field in the usage object.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-vertex-access": {
+    "kalla": "sx-vertex",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Grok på Google Cloud Vertex AI nås som partnermodell via ett OpenAI-kompatibelt API (både Responses API och Chat Completions) och aktiveras i Model Garden.",
+    "original": "Grok on Vertex AI is accessed as a partner model through the OpenAI-compatible API, including the Responses API and Chat Completions. Models are enabled through Model Garden.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-vertex-zdr": {
+    "kalla": "sx-vertex",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Vertex AI erbjuder globala och regionala endpoints samt Zero Data Retention-alternativ och begäran-/svarsloggning under Google Clouds policyer.",
+    "original": "Data retention and processing for Grok models on Google Cloud are governed by Google Cloud Vertex AI policies. Many deployments support Zero Data Retention (ZDR) options.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-foundry-access": {
+    "kalla": "sx-foundry",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Grok-modeller erbjuds via Microsoft Foundry (Azure AI Foundry) med Microsoft Entra ID-autentisering, Azure AI Content Safety och fakturering via Azure Marketplace.",
+    "original": "Access SpaceX frontier reasoning and agentic models through Azure AI Foundry with enterprise-grade security, governance, and unified billing.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-foundry-sku": {
+    "kalla": "sx-foundry",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "På Foundry kan team välja Serverless för förbrukningsbaserad drift eller Provisioned Throughput Units (PTU) för förutsägbar hög volym.",
+    "original": "Select Serverless for pay-as-you-go workloads, or Provisioned Throughput Units (PTU) for predictable high-volume performance.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-structured-guarantee": {
+    "kalla": "sx-structured",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Vid användning av stödda schemafunktioner garanterar API:et att svaret följer det angivna JSON-schemat.",
+    "original": "When using supported schema features, the response is guaranteed to match your schema.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxapi-structured-draft": {
+    "kalla": "sx-structured",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Structured Outputs rekommenderar JSON Schema Draft 2020-12 (även Draft-07 accepteras), och verktygsanrop har implicit strict alltid påslaget.",
+    "original": "Schemas authored against Draft 2020-12 work best; Draft-07 schemas are also accepted.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-active-none": {
+    "kalla": "sx-status",
+    "vem": "SpaceXSI (status.x.ai)",
+    "text": "Den 1 januari 2027 klockan 09:38 UTC redovisades inga aktiva driftstörningar på status.x.ai.",
+    "original": "No active incidents We are not aware of any posted incidents impacting our services.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-dec28-outage": {
+    "kalla": "sx-status-history",
+    "vem": "SpaceXSI (status.x.ai)",
+    "text": "Den 28 december 2026 drabbades Grok Build (Automations, Cloud Agents, Terminal UI, cursor.com, Desktop) och Grok Bot av ett större avbrott i 5 timmar och 13 minuter.",
+    "original": "Degraded agent performance requests on Default and Grok models 5h 13m · Grok Build: Automations, Cloud Agents, Terminal UI, cursor.com, Desktop · Grok Bot Major outage",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-dec31-signin": {
+    "kalla": "sx-status-history",
+    "vem": "SpaceXSI (status.x.ai)",
+    "text": "Den 31 december 2026 drabbades betalande användare av inloggningsfel i 41 minuter över X, grok.com och Grok Build Terminal UI.",
+    "original": "Sign-in failing for Paid Users across X, grok.com, and the Grok Build command-line tool 41m · Grok Build: Terminal UI · Grok: grok.com Partial outage",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-dec30-voice": {
+    "kalla": "sx-status-history",
+    "vem": "SpaceXSI (status.x.ai)",
+    "text": "Den 30 december 2026 noterades förhöjda fel för Voice och Grok Build Desktop i 1 timme och 26 minuter.",
+    "original": "Elevated errors for Voice and Grok Build 1h 26m · Grok API: Voice · Grok Build: Desktop Partial outage",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-oct29-cloud": {
+    "kalla": "sx-status-history",
+    "vem": "SpaceXSI (status.x.ai)",
+    "text": "Den 29 oktober 2026 drabbades Cloud Agents av 7 timmar och 42 minuters degradering, samma dag som VS Code-tillägg degraderades i 9 timmar och 34 minuter.",
+    "original": "Cloud Agent Degradation 7h 42m · Grok Build: Automations, Cloud Agents, Desktop Degraded",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-nov1-billing": {
+    "kalla": "sx-status-history",
+    "vem": "SpaceXSI (status.x.ai)",
+    "text": "Den 1 november 2026 hade fakturerings- och användningspanelen för Grok Build driftstörningar i 5 timmar och 15 minuter.",
+    "original": "Service Degradation - Billing and Usage Dashboard 5h 15m · Grok Build: cursor.com, Dashboard Degraded",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-oct15-grok": {
+    "kalla": "sx-status-history",
+    "vem": "SpaceXSI (status.x.ai)",
+    "text": "Den 15 oktober 2026 inträffade förhöjda fel mot Grok-modeller i Grok Build under 6 timmar och 56 minuter.",
+    "original": "Elevated errors affecting Grok models 6h 56m · Grok Build: Cloud Agents, Terminal UI, Desktop, iOS Degraded",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-oct13-cursor": {
+    "kalla": "sx-status-history",
+    "vem": "SpaceXSI (status.x.ai)",
+    "text": "Den 13 oktober 2026 noterades försämrad prestanda och fel över Cursor-tjänsterna i 2 timmar och 46 minuter.",
+    "original": "Degraded performance and errors across Cursor services 2h 46m · Grok Build: Automations, Cloud Agents, Terminal UI, cursor.com, Desktop, iOS, Review Agents · Grok Bot · Origin Degraded",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-teambots-plan": {
+    "kalla": "sx-bot-teams",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Team Bots kräver en Team- eller Enterprise-plan och minst en annan person i teamet.",
+    "original": "Team Bots need a Team or Enterprise plan and at least one other person on your team.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-teambots-roles": {
+    "kalla": "sx-bot-teams",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Team Bots har tre roller (Owner, Manager, Collaborator), och lärdomar som en Collaborator lägger in måste godkännas av Owner eller Manager innan de gäller för alla.",
+    "original": "When a Collaborator teaches it something for the team, the Bot saves a suggestion, and the owner or a Manager approves or rejects it.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-teambots-shared": {
+    "kalla": "sx-bot-enterprise",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Allow Shared Logins är avstängt som standard; när det slås på agerar alla som pratar med boten via den chefens konto.",
+    "original": "It's off by default. When it's on, everyone who uses the Bot acts through that Manager's account, including for changes the Bot makes.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxops-meetings-plans": {
+    "kalla": "sx-bot-meetings",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Mötesnärvaro och transkribering i Google Meet, Zoom och Microsoft Teams ingår i planerna Team, Enterprise, Ultra och Super.",
+    "original": "Meetings are available on Team, Enterprise, Ultra, and Super plans.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-four-q": {
+    "kalla": "sx-build-security",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Grok Builds åtkomstkontroller organiseras kring fyra frågor: vem en person är, vad en nyckel får göra, varifrån ett anrop kommer och vad som hände efteråt.",
+    "original": "Grok Build's access controls answer four questions: who a person is, what a credential can do, where a request comes from, and what happened afterward.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-layers": {
+    "kalla": "sx-build-security",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Säkerhetsöversikten omfattar identitet (SSO/SCIM), nycklar och servicekonton, sessionshantering, in- och utgående nätverkskontroller, OAuth/betrodda utfärdare, OIDC-arbetslastidentitet och SIEM-revisionsloggar.",
+    "original": "Review available events in the dashboard, pull them through the Admin API, or stream them to your SIEM.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-no-train": {
+    "kalla": "sx-api-security-faq",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "SpaceXSI uppger att man aldrig tränar på API-indata eller -utdata utan uttryckligt tillstånd, men sparar anrop krypterat i vila i 30 dagar som standard för missbruksgranskning.",
+    "original": "SpaceXSI never trains on your API inputs or outputs without your explicit permission. By default, all API requests and responses are stored on our servers (encrypted at rest) for 30 days for auditing purposes in the event of suspected abuse or misuse.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-soc2": {
+    "kalla": "sx-api-security-faq",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "SpaceXSI uppger att bolaget följer SOC 2 Type 2 och hänvisar kunder med signerat NDA till Trust Center.",
+    "original": "We are SOC 2 Type 2 compliant. Customers with a signed NDA can refer to our Trust Center for up-to-date information on our certifications and data governance.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-zdr-warn": {
+    "kalla": "sx-api-security-faq",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "SpaceXSI avråder de flesta kunder från Zero Data Retention eftersom det stänger av tillståndsbaserat Responses API, Files API, Collections API och Batch API.",
+    "original": "For most customers, we do not recommend enabling ZDR . ZDR disables important API features that depend on stored data, including the stateful Responses API, Files and Collections, and the Batch API",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-wm-euai": {
+    "kalla": "sx-watermarking",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Vattenmärkning är enligt SpaceXSI ett stöd för efterlevnad av EU AI Act; textvattenmärkning är av som standard medan ljudvattenmärkning är på som standard.",
+    "original": "Watermarking can help enable compliance with the EU AI Act. Text watermarking is off by default. Team admins can turn it on per model in the Grok Console's team settings",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-wm-synthid": {
+    "kalla": "sx-watermarking",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Textvattenmärkningen bygger på Google DeepMinds SynthID Text från en Nature-artikel 2024.",
+    "original": "Our implementation uses SynthID Text, the text watermarking technique published by Google DeepMind in a Nature paper in 2024.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-wm-audio": {
+    "kalla": "sx-watermarking",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Ljudvattenmärkning bygger på en privat SpaceX-modell utifrån AudioSeal och kan inte stängas av när slutanvändaren befinner sig i EU, EES eller Kalifornien.",
+    "original": "The watermark uses a private SpaceX model based on the AudioSeal architecture. It is added to the audio before it is encoded, so every output format includes it, and it can't be heard.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-wm-eu-mandate": {
+    "kalla": "sx-watermarking",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Även om ett team stänger av ljudvattenmärkning tvingas den på för slutanvändare i EU, EES eller Kalifornien utifrån IP-adressen.",
+    "original": "Even for a model your team opted out, audio is watermarked when: The end user is in the EU, the EEA, or California. The location comes from the IP address of the request.",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-wm-detect": {
+    "kalla": "sx-watermarking",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Detekterings-API:et för ljud omfattar röst-API-ljud genererat från och med den 17 december 2026 klockan 09:15 UTC.",
+    "original": "Detection covers voice API audio ( Text to Speech and Speech to Speech , including custom voices) generated on or after December 17, 2026 at 09:15 UTC .",
+    "kontrollerad": "2027-01-01"
+  },
+  "sxsec-us-only": {
+    "kalla": "sx-privacy-gov",
+    "vem": "SpaceXSI (docs.grok.com)",
+    "text": "Regional datalagring (data residency) i Grok Build erbjuds endast i USA (med 10 procents prispåslag), inte utanför USA.",
+    "original": "Is data residency available outside the US? No. Data residency is US-only.",
+    "kontrollerad": "2027-01-01"
+  },
+  "hfard-tldr": {
+    "kalla": "hf-ard-banyan",
+    "vem": "Hugging Face",
+    "text": "Banyan omfattar över 125 000 publika variabler och beskriver datakällor i Open Knowledge Format (OKF) i stället för att kopiera råa tabeller.",
+    "original": "Banyan , a discovery service built on both, covers over 125,000 public variables from publishers like the SEC, the World Bank, Eurostat, and the US Census. It describes data sources in OKF rather than copying the underlying tables",
+    "kontrollerad": "2027-01-01"
+  },
+  "hfard-three-pieces": {
+    "kalla": "hf-ard-banyan",
+    "vem": "Hugging Face",
+    "text": "ARD 1.0 stabiliseras kring /.well-known/ai-catalog.json, JSON-LD (@context) och federation över HTTP POST /search.",
+    "original": "Every ARD entry—and every search result—is now a standard AI Catalog entry ( /.well-known/ai-catalog.json ), sharing publisher-bound urn:air identifiers, semantic multi-version resolution, and trustManifests for contributor identity, provenance, and compliance attestations.",
+    "kontrollerad": "2027-01-01"
+  },
+  "hfard-bench": {
+    "kalla": "hf-ard-banyan",
+    "vem": "Hugging Face",
+    "text": "På 18 flerstegsfrågor (5 körningar per modell, 720 försök per upplägg) kapade live-upptäckt körtid med 65 % (130,8 till 45,9 s), tokens med 56 % (41,2k till 18,3k) och inferenskostnad med 50 % (4,30 till 2,15 cent).",
+    "original": "Across 18 multi-step public-data questions (five runs per model, 720 attempts per setup), giving agents live discovery cut average wall time by 65% (130.8s to 45.9s), agent context and output tokens by 56% (41.2k to 18.3k uncached + output tokens, and 83% fewer cumulative input tokens across turns), and average inference cost by 50% (4.30¢ to 2.15¢, including discovery inference)—while matching or improving accuracy on every model tested.",
+    "kontrollerad": "2027-01-01"
+  },
+  "hfard-sweden": {
+    "kalla": "hf-ard-banyan",
+    "vem": "Hugging Face",
+    "text": "Banyan indexerar variabler från nationella statistikmyndigheter, inklusive Estland, Slovenien, Filippinerna, Sverige och Singapore.",
+    "original": "National statistics offices (Estonia, Slovenia, Philippines, Sweden, Singapore",
+    "kontrollerad": "2027-01-01"
+  },
+  "hfard-nso-count": {
+    "kalla": "hf-ard-banyan",
+    "vem": "Hugging Face",
+    "text": "Kategorin nationella statistikmyndigheter omfattar 20 623 variabler, bland annat löneskillnader mellan könen efter näringsgren och äktenskap efter kohort.",
+    "original": "20,623 Those countries Gender pay gap by economic activity, resident marriages by cohort",
+    "kontrollerad": "2027-01-01"
+  },
+  "hfard-mcp": {
+    "kalla": "hf-ard-banyan",
+    "vem": "Hugging Face",
+    "text": "Banyan exponeras gratis utan API-nyckel som MCP-server på huggingface-banyan-search.hf.space/mcp och körs i minnet på en vanlig CPU Space med BAAI/bge-small-en-v1.5.",
+    "original": "the entire 125,000+ document index runs self-contained on a standard Hugging Face CPU Space, using BAAI/bge-small-en-v1.5 over precomputed float16 vectors in memory to serve both the typed MCP tool and ARD POST /search",
+    "kontrollerad": "2027-01-01"
+  },
+  "hfard-dog": {
+    "kalla": "hf-ard-banyan",
+    "vem": "Hugging Face",
+    "text": "I ett exempel om slädhundar på Grönland letade en spetsmodell först under lantbruksdjur i stället för turism och brände extra anrop.",
+    "original": "On one of our test questions about sled-dog populations in Greenland, a frontier model went straight to Statistics Greenland, checked \"farm animals\" , came up empty, and spent extra turns exploring before finding the table filed under \"tourism\" .",
+    "kontrollerad": "2027-01-01"
   }
 }

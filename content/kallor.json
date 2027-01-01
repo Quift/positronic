@@ -320,5 +320,215 @@
     "url": "https://www.ncsc.se/sv/aktuellt/kvantsaker-kryptografi/",
     "datum": "2026-05-27",
     "slag": "myndighet"
+  },
+  "g5-spacexsi": {
+    "utgivare": "SpaceX Super Intelligence",
+    "titel": "Introducing Grok 5",
+    "url": "https://spacexsi.com/news/grok-5",
+    "datum": "2026-12-31",
+    "slag": "primar"
+  },
+  "g5-docs": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Grok 5 Beta — API Documentation",
+    "url": "https://docs.grok.com/developers/grok-5-beta",
+    "datum": "2026-12-31",
+    "slag": "primar"
+  },
+  "g5-aa-article": {
+    "utgivare": "Artificial Analysis",
+    "titel": "Grok 5 scores 60 on the Artificial Analysis Intelligence Index, in line with Gemini 4 Neon (xhigh) and behind only Anthropic and OpenAI models",
+    "url": "https://artificialanalysis.ai/articles/grok-5",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-aa-grok5": {
+    "utgivare": "Artificial Analysis",
+    "titel": "Grok 5: Intelligence, Performance & Price Analysis",
+    "url": "https://artificialanalysis.ai/models/grok-5",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-aa-opus56": {
+    "utgivare": "Artificial Analysis",
+    "titel": "Claude Opus 5.6: Intelligence, Performance & Price Analysis",
+    "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-aa-astra": {
+    "utgivare": "Artificial Analysis",
+    "titel": "GPT-6.3 Astra: Intelligence, Performance & Price Analysis",
+    "url": "https://artificialanalysis.ai/models/gpt-6-3-astra",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-aa-neon": {
+    "utgivare": "Artificial Analysis",
+    "titel": "Gemini 4 Neon: Intelligence, Performance & Price Analysis",
+    "url": "https://artificialanalysis.ai/models/gemini-4-neon",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-aa-fable52": {
+    "utgivare": "Artificial Analysis",
+    "titel": "Claude Fable 5.2: Intelligence, Performance & Price Analysis",
+    "url": "https://artificialanalysis.ai/models/claude-fable-5-2",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-aa-grok47": {
+    "utgivare": "Artificial Analysis",
+    "titel": "Grok 4.7: Intelligence, Performance & Price Analysis",
+    "url": "https://artificialanalysis.ai/models/grok-4-7",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-frontierrsi": {
+    "utgivare": "Abundant AI (FrontierRSI)",
+    "titel": "FrontierRSI v1.2 Leaderboard & Reward Hacking Audit",
+    "url": "https://frontier-rsi.org",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-river": {
+    "utgivare": "River AI",
+    "titel": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency",
+    "url": "https://river.ai/river-1-base",
+    "datum": "2026-12-31",
+    "slag": "primar"
+  },
+  "g5-simon": {
+    "utgivare": "Simon Willison",
+    "titel": "Grok 5 and River-1-Base",
+    "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+    "datum": "2026-12-31",
+    "slag": "analys"
+  },
+  "g5-hn-51140320": {
+    "utgivare": "Hacker News",
+    "titel": "Grok 5 and River-1-Base (discussion)",
+    "url": "https://news.ycombinator.com/item?id=51140320",
+    "datum": null,
+    "slag": "press"
+  },
+  "g5-hn-51138528": {
+    "utgivare": "Hacker News",
+    "titel": "Grok 5 (discussion)",
+    "url": "https://news.ycombinator.com/item?id=51138528",
+    "datum": null,
+    "slag": "press"
+  },
+  "sx-release-notes": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Release notes — Grok API",
+    "url": "https://docs.grok.com/developers/release-notes",
+    "datum": "2026-12-31",
+    "slag": "primar"
+  },
+  "sx-rate-limits": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Rate limits — Grok API",
+    "url": "https://docs.grok.com/developers/rate-limits",
+    "datum": "2026-12-31",
+    "slag": "primar"
+  },
+  "sx-pricing": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Pricing — Grok API",
+    "url": "https://docs.grok.com/developers/pricing",
+    "datum": "2026-12-17",
+    "slag": "primar"
+  },
+  "sx-vertex": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Google Cloud Vertex AI — Community integrations",
+    "url": "https://docs.grok.com/developers/community/google-cloud-vertex-ai",
+    "datum": "2026-12-30",
+    "slag": "primar"
+  },
+  "sx-foundry": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Microsoft Foundry — Community integrations",
+    "url": "https://docs.grok.com/developers/community/microsoft-foundry",
+    "datum": "2026-12-30",
+    "slag": "primar"
+  },
+  "sx-structured": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Structured outputs — Grok API",
+    "url": "https://docs.grok.com/developers/model-capabilities/text/structured-outputs",
+    "datum": "2026-12-30",
+    "slag": "primar"
+  },
+  "sx-status": {
+    "utgivare": "SpaceX Super Intelligence (status.x.ai)",
+    "titel": "Service Status",
+    "url": "https://status.x.ai/",
+    "datum": "2027-01-01",
+    "slag": "primar"
+  },
+  "sx-status-history": {
+    "utgivare": "SpaceX Super Intelligence (status.x.ai)",
+    "titel": "Service Status History",
+    "url": "https://status.x.ai/history",
+    "datum": "2027-01-01",
+    "slag": "primar"
+  },
+  "sx-bot-teams": {
+    "utgivare": "SpaceX Super Intelligence (Grok Bot Docs)",
+    "titel": "Team Bots",
+    "url": "https://docs.grok.com/grok-bot/team-bots",
+    "datum": "2026-11-23",
+    "slag": "primar"
+  },
+  "sx-bot-meetings": {
+    "utgivare": "SpaceX Super Intelligence (Grok Bot Docs)",
+    "titel": "Add a Bot to your meetings",
+    "url": "https://docs.grok.com/grok-bot/meetings",
+    "datum": "2026-12-07",
+    "slag": "primar"
+  },
+  "sx-bot-enterprise": {
+    "utgivare": "SpaceX Super Intelligence (Grok Bot Docs)",
+    "titel": "Grok Bot for teams and enterprises",
+    "url": "https://docs.grok.com/grok-bot/teams-and-enterprises",
+    "datum": "2026-12-16",
+    "slag": "primar"
+  },
+  "sx-build-security": {
+    "utgivare": "SpaceX Super Intelligence (Grok Build Docs)",
+    "titel": "Security overview — Access and identity",
+    "url": "https://docs.grok.com/build/agents-window/security",
+    "datum": "2026-12-29",
+    "slag": "primar"
+  },
+  "sx-api-security-faq": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Security FAQ — Grok API",
+    "url": "https://docs.grok.com/developers/faq/security",
+    "datum": "2026-12-17",
+    "slag": "primar"
+  },
+  "sx-watermarking": {
+    "utgivare": "SpaceX Super Intelligence (API Docs)",
+    "titel": "Output watermarking — Grok API",
+    "url": "https://docs.grok.com/developers/advanced-api-usage/watermarking",
+    "datum": "2026-12-31",
+    "slag": "primar"
+  },
+  "sx-privacy-gov": {
+    "utgivare": "SpaceX Super Intelligence (Grok Build Docs)",
+    "titel": "Privacy and data governance",
+    "url": "https://docs.grok.com/build/agents-window/enterprise/privacy-and-data-governance",
+    "datum": "2026-12-03",
+    "slag": "primar"
+  },
+  "hf-ard-banyan": {
+    "utgivare": "Hugging Face",
+    "titel": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "datum": "2026-12-30",
+    "slag": "primar"
   }
 }

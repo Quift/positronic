@@ -1,0 +1,132 @@
+{
+  "id": "grok-5",
+  "led": "vetenskap",
+  "lins": "llm_model",
+  "namn": "Grok 5 Beta",
+  "kort": "Grok 5",
+  "roll": "SpaceX Super Intelligences proprietära 1,8T-modell (looped transformer, enligt bolaget) i beta.",
+  "ingress": "Grok 5 Beta lanserades den 31 december 2026 av SpaceX Super Intelligence (tidigare SpaceXSI), med API-åtkomst begränsad till utvalda företagsteam. Enligt bolaget kombinerar modellen 1,8 biljoner parametrar i en looped transformer med styrbara resonemangsnivåer, men den saknar ännu modellkort, öppna vikter och bred API-tillgång.",
+  "instrument": {
+    "typ": "serie",
+    "titel": "Poäng på Artificial Analysis Intelligence Index v5.1.1 (0–100)",
+    "enhet": "poäng",
+    "tak": 100,
+    "serier": [
+      {
+        "etikett": "Grok 4.7 xhigh",
+        "varde": 34,
+        "belagg": "g5-aa-grok47"
+      },
+      {
+        "etikett": "Grok 5 Low",
+        "varde": 48,
+        "belagg": "g5-aa-efforts"
+      },
+      {
+        "etikett": "Grok 5 Medium",
+        "varde": 57,
+        "belagg": "g5-aa-efforts"
+      },
+      {
+        "etikett": "Gemini 4 Neon (xhigh)",
+        "varde": 59,
+        "belagg": "g5-aa-neon"
+      },
+      {
+        "etikett": "Grok 5 High",
+        "varde": 60,
+        "belagg": "g5-aa-efforts"
+      },
+      {
+        "etikett": "Grok 5 Max",
+        "varde": 60,
+        "belagg": "g5-aa-efforts"
+      },
+      {
+        "etikett": "GPT-6.3 Astra (Max)",
+        "varde": 61,
+        "belagg": "g5-aa-astra"
+      },
+      {
+        "etikett": "Claude Fable 5.2 (Max)",
+        "varde": 62,
+        "belagg": "g5-aa-fable52"
+      },
+      {
+        "etikett": "Claude Opus 5.6 (Max)",
+        "varde": 65,
+        "belagg": "g5-aa-opus56"
+      }
+    ],
+    "not": "Poäng från Artificial Analysis per 31 december 2026. Skalan börjar på noll. Kostnad per uppgift (listpriser, exkl. betarabatt) skiljer stort: Grok 5 High 2,98 USD, Max 6,97 USD, GPT-6.3 Astra 9,33 USD, Gemini 4 Neon 10,79 USD och Claude Opus 5.6 11,54 USD."
+  },
+  "lage": [
+    {
+      "namn": "API-pris in",
+      "varde": "2,00 USD/MTok",
+      "not": "Listpris <256k tokens; 1,00 USD i beta (50 % rabatt)",
+      "belagg": "g5-docs-price-in"
+    },
+    {
+      "namn": "API-pris ut",
+      "varde": "6,00 USD/MTok",
+      "not": "Listpris <256k tokens; 3,00 USD i beta (50 % rabatt)",
+      "belagg": "g5-docs-price-out"
+    },
+    {
+      "namn": "Kontextfönster",
+      "varde": "576 000 tokens",
+      "not": "docs.grok.com (500k hos AA; 1M utlovas efter beta)",
+      "belagg": "g5-docs-context"
+    },
+    {
+      "namn": "Vikters licens",
+      "varde": "Proprietär",
+      "not": "API-beta för utvalda företagsteam; inga öppna vikter",
+      "belagg": "g5-docs-access"
+    },
+    {
+      "namn": "Lokal VRAM 4-bit",
+      "varde": "Ej tillämpligt",
+      "not": "Stängd molnmodell; kan ej köras lokalt",
+      "belagg": "g5-docs-access"
+    },
+    {
+      "namn": "Parameterantal",
+      "varde": "1 800 B",
+      "not": "Egenuppgift (1,8T looped transformer); ej i AA FAQ",
+      "belagg": "g5-sx-arch"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Arkitektur och träning",
+      "text": "SpaceX Super Intelligence uppger att Grok 5 är en [[1,8 biljoner parametrar stor looped transformer tränad på 100 biljoner tokens|g5-sx-arch]], tränad i en ny C++-stack på [[220 000 Nvidia-GPU:er under 11 dagar|g5-sx-cluster]]. Bolaget redovisar ingen MFU-siffra, träningskostnad eller numerisk precision. Inferensmotorn är enligt bolaget [[skriven i ren CUDA och inline PTX|g5-sx-inference]]."
+    },
+    {
+      "rubrik": "Prestanda och prisbild",
+      "text": "På Artificial Analysis Intelligence Index v5.1.1 får både High och Max [[60 poäng|g5-aa-model-summary]] ([[rank #8 av 77 för Max|g5-aa-rank8]]), men High kostar [[2,98 USD per uppgift mot 6,97 USD för Max|g5-aa-high-vs-max]]. Modellen leder [[AA-Briefcase (Max) med 1 822 Elo|g5-aa-briefcase]] och [[FrontierRSI v1.2 (Grok Build, Max) med 83,44 poäng|g5-frsi-top]], men tappar i SpaceXSI:s jämförelsetabell mot Claude Opus 5.6 på [[HLE-Diamond (60,2 mot 75,9 procent)|g5-sx-hle]] och [[DeepFinance (63,1 mot 77,6 procent)|g5-sx-deepfinance]]."
+    },
+    {
+      "rubrik": "Åtkomst och öppna luckor",
+      "text": "Under betaperioden är [[API-åtkomsten begränsad till utvalda företagsteam|g5-docs-access]] och [[batch-sampling i ett enskilt anrop (n > 1) saknas|g5-docs-batch]]. Efter betan utlovas [[1 miljon tokens till tredubbla priset|g5-sx-long-context]]. Inget [[modellkort|g5-sx-model-card]] är ännu publicerat."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "Utlovat",
+      "text": "Publicering av [[Grok 5:s modellkort|g5-sx-model-card]] med närmare detaljer om säkerhetstesterna."
+    },
+    {
+      "nar": "Efter betan",
+      "text": "Allmän API-tillgång, slutligt kontextfönster och [[1M-kontext till tredubbla standardpriset|g5-sx-long-context]]."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2027-01-01",
+      "text": "Profilen skapad i samband med lanseringen av Grok 5 Beta och oberoende tester från Artificial Analysis och FrontierRSI v1.2.",
+      "artikel": "grok-5-beta-spacex-super-intelligence"
+    }
+  ]
+}

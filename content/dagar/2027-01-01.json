@@ -1,26 +1,33 @@
 {
   "datum": "2027-01-01",
-  "huvud": "p256-ai-kryptografi-nist-webblasare",
+  "huvud": "grok-5-beta-spacex-super-intelligence",
   "nytt": [
-    "p256-ai-kryptografi-nist-webblasare"
+    "grok-5-beta-spacex-super-intelligence",
+    "p256-ai-kryptografi-nist-webblasare",
+    "grok-api-enterprise-och-modelluppdateringar",
+    "grok-build-och-grok-bot-driftstatus-och-funktioner",
+    "grok-sakerhet-integritet-och-vattenmarkning",
+    "huggingface-ard-1-0-banyan-oppna-data"
   ],
   "uppdaterat": [
-    "nist-pqc-overgang"
+    "grok-5",
+    "nist-pqc-overgang",
+    "spacex"
   ],
   "signaler": [
+    {
+      "led": "praktik",
+      "utgivare": "PathGuided",
+      "datum": "2026-12-21",
+      "titel": "Three low-cost models scored above Claude Opus 5.5 on 28 coding tasks",
+      "url": "https://pathguided.com/reports/workhorses"
+    },
     {
       "led": "praktik",
       "utgivare": "Simon Willison",
       "datum": "2026-12-31",
       "titel": "unkernel: Linux-kärna kompilerad till WebAssembly som ny sandbox för kod",
       "url": "https://simonwillison.net/2026/Dec/31/unkernel/"
-    },
-    {
-      "led": "praktik",
-      "utgivare": "Simon Willison",
-      "datum": "2026-12-30",
-      "titel": "Jarvis: Röststyrd agent i Bambu Studio för direkt 3D-modellering och utskrift",
-      "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
     },
     {
       "led": "marknad",
@@ -31,24 +38,24 @@
     },
     {
       "led": "marknad",
-      "utgivare": "Computer Sweden",
+      "utgivare": "The Robot Report",
       "datum": "2026-12-30",
-      "titel": "Microsoft skärper inloggningskraven för Exchange Online och fasar ut äldre SMTP-autentisering",
-      "url": "https://computersweden.se/article/4265699/microsoft-skarper-inloggningskraven-for-exchange-online.html"
-    },
-    {
-      "led": "vetenskap",
-      "utgivare": "SpaceXSI",
-      "datum": "2026-12-31",
-      "titel": "Grok 5: 1,8 biljoner parametrar och ny C++-stack",
-      "url": "https://spacexsi.com/news/grok-5"
+      "titel": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+      "url": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/"
     },
     {
       "led": "vetenskap",
       "utgivare": "River AI",
       "datum": "2026-12-31",
-      "titel": "River-1-Base: modell med 2,66 biljoner parametrar och öppna vikter",
+      "titel": "Introducing River-1-Base: Open-Weight Pretraining Beyond Frontier Efficiency",
       "url": "https://river.ai/river-1-base"
+    },
+    {
+      "led": "vetenskap",
+      "utgivare": "Hugging Face",
+      "datum": "2026-12-30",
+      "titel": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery"
     },
     {
       "led": "vetenskap",
@@ -66,17 +73,17 @@
     },
     {
       "led": "makt",
-      "utgivare": "Tom's Hardware",
+      "utgivare": "The Guardian",
       "datum": "2026-12-31",
-      "titel": "Claude Desktop sent plaintext chat titles to third-party tracker Sift through a cloaked subdomain",
-      "url": "https://www.tomshardware.com/tech-industry/cyber-security/claude-desktop-sent-plaintext-chat-titles-to-third-party-tracker-sift-through-a-cloaked-subdomain-telemetry-included-hardware-details-timestamps-and-chat-urls-with-zero-exemptions-for-enterprise-customers"
+      "titel": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+      "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent"
     },
     {
-      "led": "makt",
-      "utgivare": "Computer Sweden",
-      "datum": "2026-12-30",
-      "titel": "Techjättarnas chefer ska vittna om AI-säkerhet inför USA:s kongress",
-      "url": "https://computersweden.se/article/4265648/techjattarnas-chefer-ska-vittna-om-ai-sakerhet-infor-usas-kongress.html"
+      "led": "infrastruktur",
+      "utgivare": "Data Center Dynamics",
+      "datum": "2026-12-31",
+      "titel": "NeuralSat contracts EnduroSat on Neuron-0 orbital compute relay network",
+      "url": "https://www.datacenterdynamics.com/en/news/neuralsat-contracts-endurosat-on-neuron-0-orbital-compute-relay-network/"
     },
     {
       "led": "infrastruktur",
@@ -84,13 +91,6 @@
       "datum": "2026-12-31",
       "titel": "High-NA EUV unlocks curved chip interconnects with 2.5% frequency gain",
       "url": "https://www.tomshardware.com/tech-industry/semiconductors/high-na-euv-unlocks-curved-chip-interconnects-that-improve-chip-frequencies-early-imec-design-study-demonstrates-2-5-percent-frequency-gain-on-1nm-class-process"
-    },
-    {
-      "led": "infrastruktur",
-      "utgivare": "380kv.eu",
-      "datum": "2026-12-30",
-      "titel": "Europe's Electricity, Live: realtidsvy över Europas elnät inklusive Sverige",
-      "url": "https://380kv.eu/"
     }
   ]
 }

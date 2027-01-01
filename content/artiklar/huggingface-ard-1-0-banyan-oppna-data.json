@@ -1,0 +1,137 @@
+{
+  "slug": "huggingface-ard-1-0-banyan-oppna-data",
+  "led": "vetenskap",
+  "profiler": [],
+  "etikett": "Agenter & öppna data",
+  "rubrik": "Hugging Face släpper ARD 1.0 och Banyan – kopplar agenter till 125 000 variabler",
+  "ingress": "Med standarden Agentic Resource Discovery (ARD) 1.0 och katalogen Banyan vill Hugging Face låta AI-agenter hitta och fråga myndighetsstatistik direkt hos källan i stället för att lagra kopierade tabeller. Katalogen täcker över 125 000 variabler – inklusive Sverige och Eurostat – via en öppen MCP-server. I bolagets egna tester halverades inferenskostnaden, men resultaten är ännu inte oberoende reproducerade.",
+  "kort": "I egna tester kapade live-upptäckt körtiden med 65 procent och kostnaden med 50 procent.",
+  "publicerad": "2027-01-01",
+  "uppdaterad": "2027-01-01",
+  "instrument": {
+    "typ": "panel",
+    "titel": "Hugging Face:s egna testresultat (18 frågor, 720 försök per upplägg)",
+    "rutor": [
+      {
+        "namn": "Publicerad",
+        "matare": {
+          "slag": "kalender",
+          "dagar": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "markerade": [
+            30
+          ]
+        },
+        "varde": "30 dec",
+        "under": "125 000+ öppna variabler",
+        "belagg": "hfard-tldr"
+      },
+      {
+        "namn": "Körtid",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.35,
+          "min": "0 s",
+          "max": "130,8 s"
+        },
+        "varde": "45,9 s",
+        "under": "65 % kortare väggtid",
+        "belagg": "hfard-bench"
+      },
+      {
+        "namn": "Tokens",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.44,
+          "min": "0",
+          "max": "41,2k"
+        },
+        "varde": "18,3k",
+        "under": "56 % färre (okachade + ut)",
+        "belagg": "hfard-bench"
+      },
+      {
+        "namn": "Kostnad",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.5,
+          "min": "0",
+          "max": "4,30 ¢"
+        },
+        "varde": "2,15 ¢",
+        "under": "50 % lägre inkl. sökning",
+        "belagg": "hfard-bench"
+      }
+    ],
+    "not": "Samtliga siffror är Hugging Face:s egna mätningar från den 30 december 2026 och har ännu inte reproducerats oberoende. Visarna anger andelen kvar av baslinjen utan Banyan."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "Den 30 december lanserade Hugging Face version 1.0 av protokollet Agentic Resource Discovery (ARD) tillsammans med den öppna katalogen Banyan. I stället för att kopiera in tunga myndighetstabeller i en vektordatabas indexerar [[Banyan över 125 000 publika variabler som strukturerade beskrivningar|hfard-tldr]] i Open Knowledge Format (OKF). Agenten söker fram rätt variabelkort, läser måttenheter och fallgropar, och anropar sedan originalutgivarens levande API direkt."
+    },
+    {
+      "typ": "text",
+      "text": "Grundtanken är att ersätta gissningslekar i främmande API:er. Hugging Face lyfter fram ett konkret exempel om slädhundar på Grönland där en spetsmodell först [[sökte under lantbruksdjur hos Grönlands statistikmyndighet i stället för under turism|hfard-dog]], vilket kostade extra turer och tokens. Upptäcktsbaserad RAG minskar behovet av att trycka in tusentals verktygsbeskrivningar i kontextfönstret eller baka in datakataloger i modellvikterna."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Tre byggstenar och svensk statistik"
+    },
+    {
+      "typ": "text",
+      "text": "Med ARD 1.0 låses standarden kring tre komponenter: [[AI Catalog-poster på /.well-known/ai-catalog.json med urn:air-identifierare och trustManifests|hfard-three-pieces]], öppna vokabulärer via JSON-LD (@context) samt inbyggd federation över HTTP POST /search som bevarar källhänvisning och behörighetsgränser. Samma kataloglager kan användas internt bakom brandväggen för företagsdatalager."
+    },
+    {
+      "typ": "text",
+      "text": "Katalogen rymmer i dag bland annat 48 299 variabler från US Census, över 8 000 från SEC EDGAR, 7 559 från Eurostat, 1 498 från Världsbanken och [[20 623 variabler|hfard-nso-count]] från [[nationella statistikmyndigheter, inklusive Sverige|hfard-sweden]]. Tjänsten exponeras [[gratis utan API-nyckel som MCP-server på huggingface-banyan-search.hf.space/mcp|hfard-mcp]] och drivs självständigt i minnet på en vanlig CPU Space med float16-vektorer från modellen BAAI/bge-small-en-v1.5."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Egna tester visar halverad kostnad"
+    },
+    {
+      "typ": "text",
+      "text": "I ett internt test på [[18 flerstegsfrågor (fem körningar per modell, 720 försök per upplägg)|hfard-bench]] uppger Hugging Face att live-upptäckt via Banyan sänkte den genomsnittliga körtiden med 65 procent (från 130,8 till 45,9 sekunder), minskade okachade in- och ut-tokens med 56 procent (41,2k till 18,3k; 83 procent färre kumulativa intokens) och halverade inferenskostnaden från 4,30 till 2,15 cent per fråga inklusive själva sökningen. Enligt inlägget bibehölls eller förbättrades träffsäkerheten på samtliga testade modeller."
+    },
+    {
+      "typ": "varning",
+      "rubrik": "Begränsningar att bära med sig",
+      "text": "Mätningarna kommer från Hugging Face självt och omfattar endast 18 frågor, utan oberoende reproduktion eller fullständig redovisning av vilka modeller som ingick i testtabellen. Eftersom sökmotorn använder en engelskspråkig inbäddningsmodell återstår också att se hur väl den träffar nordiska och svenska termer i de nationella statistikserierna. Trots brasklapparna pekar ARD 1.0 och OKF mot en praktisk standard för att låta mindre, billigare modeller arbeta med färska fakta utan att träna om vikterna."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Från 0.5 till 1.0",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "Juni 2026",
+        "rubrik": "Första ARD-utkastet",
+        "text": "Hugging Face introducerar ARD för att söka efter MCP-servrar, Skills och Spaces i körning."
+      },
+      {
+        "slag": "handelse",
+        "datum": "30 december 2026",
+        "rubrik": "ARD 1.0 och Banyan lanseras",
+        "text": "[[125 000+ publika variabler|hfard-tldr]] exponeras gratis via [[MCP-server och POST /search|hfard-mcp]]."
+      }
+    ]
+  },
+  "fragor": [
+    "Håller kostnads- och tidsbesparingarna på 50 respektive 65 procent i oberoende tester bortom Hugging Face:s 18 utvalda frågor?",
+    "Hur väl fungerar sökning på svenska mot de svenska variablerna när indexet drivs av den engelska modellen BAAI/bge-small-en-v1.5?",
+    "Kommer svenska myndigheter och SCB att publicera egna /.well-known/ai-catalog.json-filer under 2027?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot Hugging Face:s bloggpost. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-01",
+      "text": "Publicerad utifrån Hugging Face:s lanseringsinlägg om ARD 1.0 och Banyan (30 december 2026)."
+    }
+  ]
+}

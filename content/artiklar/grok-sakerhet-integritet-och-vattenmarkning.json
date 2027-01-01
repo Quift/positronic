@@ -1,0 +1,135 @@
+{
+  "slug": "grok-sakerhet-integritet-och-vattenmarkning",
+  "led": "makt",
+  "profiler": [
+    "spacex"
+  ],
+  "etikett": "Säkerhet & EU AI Act",
+  "rubrik": "SpaceXSI tvingar ljudvattenmärkning i EU – men saknar europeisk datalagring",
+  "ingress": "Under årets sista dagar uppdaterade SpaceXSI både sin säkerhetsöversikt för Grok Build och reglerna för osynlig vattenmärkning i Grok API. Textmärkning med SynthID Text förblir avstängd som standard, medan ljud från röst-API:erna alltid vattenmärks för slutanvändare i EU, EES och Kalifornien. Samtidigt visar bolagets egna styrningsdokument att regional datalagring fortfarande bara finns i USA.",
+  "kort": "AudioSeal tvingas på för EU-användare, medan ZDR stänger lagrade API:er och EU-lagring saknas.",
+  "publicerad": "2027-01-01",
+  "uppdaterad": "2027-01-01",
+  "instrument": {
+    "typ": "panel",
+    "titel": "Standardinställningar i SpaceXSI:s dokumentation den 1 januari 2027",
+    "rutor": [
+      {
+        "namn": "Textvattenmärke",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Av som norm",
+        "under": "SynthID Text · slås på per modell",
+        "belagg": "sxsec-wm-euai"
+      },
+      {
+        "namn": "Ljud i EU/EES",
+        "matare": {
+          "slag": "lampa",
+          "pa": true
+        },
+        "varde": "Tvingande",
+        "under": "AudioSeal · styrs av IP-adress",
+        "belagg": "sxsec-wm-eu-mandate"
+      },
+      {
+        "namn": "ZDR + Batch API",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Avstängt",
+        "under": "Kräver 30-dagarslagring",
+        "belagg": "sxsec-zdr-warn"
+      },
+      {
+        "namn": "EU-datalagring",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Saknas",
+        "under": "Endast USA (+10 % pris)",
+        "belagg": "sxsec-us-only"
+      }
+    ],
+    "not": "Sammanställning av SpaceXSI:s officiella dokumentation på docs.grok.com, läst den 1 januari 2027."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "Tre nyckeltexter i SpaceXSI:s dokumentation – uppdaterade mellan den 17 och 31 december – visar hur bolaget försöker förena företagsdrift med EU AI Act. Den mest konkreta nyheten gäller osynlig vattenmärkning. Den [[31 december skrev SpaceXSI att vattenmärkning kan bidra till efterlevnad av EU AI Act|sxsec-wm-euai]], men att reglerna skiljer sig kraftigt åt mellan text och ljud."
+    },
+    {
+      "typ": "text",
+      "text": "För text från Grok-modellerna (inklusive Grok 5 Beta och Grok 4.7) är märkningen avstängd som standard och måste aktiveras per modell av en teamadministratör. Tekniken bygger på [[Google DeepMinds SynthID Text från en Nature-artikel 2024|sxsec-wm-synthid]]. För röst-API:erna gäller motsatsen: syntetiskt tal från Text to Speech och Speech to Speech märks alltid som standard med [[en privat SpaceX-modell byggd på AudioSeal|sxsec-wm-audio]]. Även om ett företag stänger av ljudmärkningen i konsolen [[tvingas den på för slutanvändare i EU, EES och Kalifornien utifrån IP-adress|sxsec-wm-eu-mandate]]. Detekterings-API:et täcker ljud genererat från den [[17 december 2026 klockan 09:15 UTC|sxsec-wm-detect]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Sju kontrollager – och priset för nollagring"
+    },
+    {
+      "typ": "text",
+      "text": "Den 29 december uppdaterades också säkerhetsöversikten för kodningsplattformen Grok Build. Enligt SpaceXSI byggs åtkomstkontrollerna kring [[fyra frågor: vem personen är, vad nyckeln får göra, varifrån anropet kommer och vad som hände efteråt|sxsec-four-q]]. I praktiken innebär det sju lager: identitet via SSO/SCIM, nycklar och servicekonton, sessionshantering, in- och utgående nätverksspärrar, OAuth-appar/betrodda utfärdare, kortlivade OIDC-arbetslastidentiteter samt [[revisionsloggar som kan strömmas till SIEM|sxsec-layers]]."
+    },
+    {
+      "typ": "text",
+      "text": "I API:ets säkerhets-FAQ framträder däremot en klassisk målkonflikt mellan integritet och funktion. Bolaget uppger att det [[aldrig tränar på API-data utan tillstånd, men sparar anrop krypterat i vila i 30 dagar|sxsec-no-train]] för missbruksgranskning, och hänvisar till [[SOC 2 Type 2-efterlevnad|sxsec-soc2]]. Team kan slå på Zero Data Retention (ZDR), men [[SpaceXSI avråder de flesta kunder från ZDR eftersom det stänger av tillståndsbaserat Responses API, Files API, Collections API och Batch API|sxsec-zdr-warn]]. I praktiken innebär det att varje organisation måste välja mellan serverlagrade agentflöden och total avsaknad av disklagring, vilket ofta tvingar fram mer klientlogik i egna system."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Största luckan för svenska köpare"
+    },
+    {
+      "typ": "text",
+      "text": "För europeiska organisationer som granskar överföring av personuppgifter och känslig kod kvarstår den största begränsningen i dokumentet om datastyrning. På frågan om regional datalagring erbjuds utanför USA är svaret kort: [[”No. Data residency is US-only.”|sxsec-us-only]] Även den amerikanska garanti som finns medför 10 procents prispåslag och utesluter vissa externa verktyg och BYOK-upplägg."
+    },
+    {
+      "typ": "text",
+      "text": "Mönstret är tydligt: SpaceXSI levererar teknisk spårbarhet mot EU AI Act genom AudioSeal och valfri SynthID Text, men förutsätter att europeiska bolag antingen accepterar amerikansk databehandling eller själva skär bort serverlagrad funktionalitet genom ZDR och lokala omvägar."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Decemberuppdateringar i styrningsdokumenten",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "3 december 2026",
+        "rubrik": "USA-låsning bekräftas",
+        "text": "Dokumentet om datastyrning anger att [[regional datalagring endast finns i USA|sxsec-us-only]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "17 december 2026",
+        "rubrik": "Startpunkt för ljuddetektering",
+        "text": "Detekterings-API:et täcker [[röstljud genererat från 17 december kl. 09:15 UTC|sxsec-wm-detect]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "29 december 2026",
+        "rubrik": "Säkerhetsöversikt för Grok Build",
+        "text": "Samlar [[sju kontrollager inklusive OIDC-identitet och SIEM-loggning|sxsec-layers]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "31 december 2026",
+        "rubrik": "Vattenmärkningsregler för EU AI Act",
+        "text": "[[SynthID Text som tillval och tvingande AudioSeal i EU/EES|sxsec-wm-eu-mandate]] dokumenteras."
+      }
+    ]
+  },
+  "fragor": [
+    "Hur står sig SpaceXSI:s frivilliga textvattenmärkning mot kommande genomförandekrav i EU AI Act under 2027?",
+    "Vad krävs för att bolaget ska erbjuda regional datalagring inom EU/EES utan 10 procents påslag?",
+    "Hur tillförlitligt kan SpaceXSI:s ansökningsbaserade detekterings-API identifiera kortare AI-genererade text- eller ljudklipp efter komprimering?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna på docs.grok.com. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-01",
+      "text": "Publicerad utifrån SpaceXSI:s säkerhetsöversikt, säkerhets-FAQ, datastyrningsdokument och dokumentation om vattenmärkning."
+    }
+  ]
+}
