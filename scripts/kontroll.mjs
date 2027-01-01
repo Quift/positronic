@@ -5,7 +5,7 @@ import path from "node:path";
 
 const LINSER = new Set([
   "llm_model", "image_model", "video_model", "voice_model", "music_model",
-  "agent_harness", "ai_app", "ai_lab", "ai_hardware", "datacenter_project",
+  "agent_harness", "ai_app", "ai_lab", "ai_hardware", "robotics_system", "datacenter_project",
   "ai_technique", "ai_regulation", "person_dossier",
 ]);
 

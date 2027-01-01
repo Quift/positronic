@@ -8,6 +8,7 @@ export type LinsId =
   | "ai_app"
   | "ai_lab"
   | "ai_hardware"
+  | "robotics_system"
   | "datacenter_project"
   | "ai_technique"
   | "ai_regulation"
