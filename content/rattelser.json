@@ -1,5 +1,28 @@
 [
   {
+    "datum": "2027-01-02",
+    "artikel": "starcloud-fcc-88000-orbitala-ai-satelliter",
+    "skede": "före publicering",
+    "poster": [
+      {
+        "fel": "Belägget gq-prior-val saknade ordet ”the” i ”As for the price” jämfört med Tom's Hardwares artikeltext.",
+        "ratt": "Utdraget återger nu ordagrant ”As for the price, …” och avsändaren förtydligar att Tom's Hardware återger Groqs avvisningsyrkande."
+      },
+      {
+        "fel": "Belägget sc-fcc-no-aggregate spände över sidbrytning och fotnoter mellan sida 6 och 7 i FCC DA 26-1400, vilket bröt maskinkontrollen.",
+        "ratt": "Utdraget kortades till den sammanhängande raden på sida 6 (”neither part 25 nor part 100 of the Commission’s rules assess collision risk on an aggregate”)."
+      },
+      {
+        "fel": "Belägget sc-fcc-kaband-200 listade FCC som avsändare i stället för Starcloud, och panelrutan Beslut (31 dec) samt profilens Operatör-ruta pekade på belägg som saknade datumet respektive anropssignalen S00803.",
+        "ratt": "Avsändaren i sc-fcc-kaband-200 ändrades till Starcloud (återgiven av FCC), och nya belägg sc-fcc-adopted och sc-fcc-callsign kopplades till panelrutan respektive profilrutan. Även felen i länkningen av sc-wp-cost, sc-mccalip-terr och sc-ds-60x i tidslinje och profiler rättades."
+      },
+      {
+        "fel": "Flera väsentliga förbehåll saknades: Starclouds uppgift om noll satelliter i Ka-bandet i normalläge, vitpapprets interna inkonsekvens (5 miljoner USD per 100 ton = 50 USD/kg mot 30 USD/kg) och vattenskillnad (1,7 miljoner ton över tio år mot över 1 miljon ton per år i bloggen), McCalips förbehåll om vertikal integration, svärmens marginella MFU-ökning (+0,2 procentenheter i HotCarbon '26) samt FCC:s argument om raketutsläpp och återinträde i NEPA-avslaget.",
+        "ratt": "Samtliga förbehåll och enheten USD/MWh i panelrutan Orbital LCOE lades till i artikeln, med nya belägg sc-fcc-kaband-zero, sc-fcc-nepa-caveat, sc-hc-mfu-swarm och sc-ds-petition. Även sc-wp-solar och teknikrutan för dawn-dusk SSO preciserades."
+      }
+    ]
+  },
+  {
     "datum": "2027-01-01",
     "artikel": "grok-5-beta-spacex-super-intelligence",
     "skede": "före publicering",

@@ -1,0 +1,89 @@
+{
+  "datum": "2027-01-02",
+  "huvud": "starcloud-fcc-88000-orbitala-ai-satelliter",
+  "nytt": [
+    "starcloud-fcc-88000-orbitala-ai-satelliter",
+    "epoch-ai-2026-kapacitets-och-benchmark-sammanfattning",
+    "groq-nvidia-20-miljarder-licensaffar-rattsprocess",
+    "anthropic-claude-desktop-integritet-grupptalan",
+    "google-ftc-1-miljard-forlikning-gemini-skolor"
+  ],
+  "uppdaterat": [
+    "starcloud-orbital-datacenter",
+    "spacex",
+    "google",
+    "claude-opus-5-6"
+  ],
+  "signaler": [
+    {
+      "led": "praktik",
+      "utgivare": "Simon Willison",
+      "datum": "2027-01-02",
+      "titel": "No more trivial problems",
+      "url": "https://simonwillison.net/2027/Jan/2/trivial/"
+    },
+    {
+      "led": "praktik",
+      "utgivare": "Simon Willison",
+      "datum": "2026-12-30",
+      "titel": "Jarvis: röststyra Bambu Studio med OpenAI Skydive",
+      "url": "https://simonwillison.net/2026/Dec/30/jarvis/"
+    },
+    {
+      "led": "marknad",
+      "utgivare": "Tom's Hardware",
+      "datum": "2027-01-02",
+      "titel": "Groq says its $20 billion Nvidia deal wasn’t a sale, asks court to toss former engineers’ lawsuit",
+      "url": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval"
+    },
+    {
+      "led": "marknad",
+      "utgivare": "Computer Sweden",
+      "datum": "2026-12-30",
+      "titel": "Metas AI-chef kallade människor för “dumma” – spår framtid där ingen arbetar",
+      "url": "https://computersweden.se/article/4265661/metas-ai-chef-kallade-manniskor-for-dumma-spar-framtid-dar-ingen-arbetar.html"
+    },
+    {
+      "led": "vetenskap",
+      "utgivare": "Epoch AI",
+      "datum": "2027-01-02",
+      "titel": "The Epoch Brief - January 2, 2027",
+      "url": "https://epochai.substack.com/p/the-epoch-brief-january-2-2027"
+    },
+    {
+      "led": "vetenskap",
+      "utgivare": "TechCrunch AI",
+      "datum": "2026-12-31",
+      "titel": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/"
+    },
+    {
+      "led": "makt",
+      "utgivare": "Tom's Hardware",
+      "datum": "2027-01-02",
+      "titel": "China's draft AI law expands Beijing's oversight of 'critical' frontier models",
+      "url": "https://www.tomshardware.com/tech-industry/policy/chinas-draft-ai-law-expands-beijings-oversight-of-critical-frontier-models-planned-legislation-authorizes-system-restriction-interruption-and-suspension-during-ai-related-security-incidents"
+    },
+    {
+      "led": "makt",
+      "utgivare": "DarkSky International",
+      "datum": "2026-12-29",
+      "titel": "DarkSky and partners call on FCC to reconsider SpaceX’s one million orbital data center approval",
+      "url": "https://darksky.org/news/fcc-reconsider-spacex-orbital-data-centers/"
+    },
+    {
+      "led": "infrastruktur",
+      "utgivare": "Data Center Dynamics",
+      "datum": "2026-12-31",
+      "titel": "SpaceX files with FCC for 605 satellite 'Lunarlink' deployment for Moon network",
+      "url": "https://www.datacenterdynamics.com/en/news/spacex-files-with-fcc-for-605-satellite-lunarlink-deployment-for-moon-network/"
+    },
+    {
+      "led": "infrastruktur",
+      "utgivare": "Ars Technica AI",
+      "datum": "2027-01-01",
+      "titel": "Physical AI’s big year came with warning signs of a possible slowdown",
+      "url": "https://arstechnica.com/ai/2027/01/physical-ais-big-year-came-with-flashing-warning-signs-for-robotmaxxing/"
+    }
+  ]
+}

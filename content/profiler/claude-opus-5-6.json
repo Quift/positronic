@@ -1,0 +1,107 @@
+{
+  "id": "claude-opus-5-6",
+  "led": "vetenskap",
+  "lins": "llm_model",
+  "namn": "Claude Opus 5.6",
+  "kort": "Opus 5.6",
+  "roll": "Proprietär flaggskeppsmodell från Anthropic för långa agentiska kod- och kunskapsuppgifter.",
+  "ingress": "Claude Opus 5.6 släpptes i december 2026 och ligger vid årsskiftet i toppen av Artificial Analysis Intelligence Index (#1 av 77). Samtidigt sticker modellen ut som långsam och mycket pratsam i oberoende tester, med en genomsnittskostnad på 11,54 USD per uppgift och tvingande 30-dagars säkerhetsloggning som standard även på Google Cloud.",
+  "instrument": {
+    "typ": "serie",
+    "titel": "Claude API: outputpris per miljon tokens (USD)",
+    "enhet": "USD/MTok",
+    "tak": 45,
+    "serier": [
+      {
+        "etikett": "Haiku 5.5 (från)",
+        "varde": 0.5,
+        "belagg": "co-docs-prices"
+      },
+      {
+        "etikett": "Sonnet 5.6",
+        "varde": 10,
+        "belagg": "co-docs-prices"
+      },
+      {
+        "etikett": "Opus 5.6",
+        "varde": 20,
+        "belagg": "co-docs-prices"
+      },
+      {
+        "etikett": "Fable 5.2",
+        "varde": 40,
+        "belagg": "co-docs-prices"
+      }
+    ],
+    "not": "Källa: Anthropics officiella modelldokumentation (docs.anthropic.com). Avser standardpris för output-tokens."
+  },
+  "lage": [
+    {
+      "namn": "API-pris input",
+      "varde": "4,00 USD/MTok",
+      "not": "Standardpris enligt Anthropic och Artificial Analysis",
+      "belagg": "co-aa-price"
+    },
+    {
+      "namn": "API-pris output",
+      "varde": "20,00 USD/MTok",
+      "not": "Median bland jämförbara modeller: 10,00 USD/MTok",
+      "belagg": "co-aa-price"
+    },
+    {
+      "namn": "Kontextfönster",
+      "varde": "1 000 000 tokens",
+      "not": "Text- och bildinput, textoutput",
+      "belagg": "co-aa-spec"
+    },
+    {
+      "namn": "Viktlicens",
+      "varde": "Proprietär (API)",
+      "not": "Stängda vikter; tidigaste avveckling 21 dec 2027",
+      "belagg": "co-docs-retire"
+    },
+    {
+      "namn": "Lokal VRAM (4-bit)",
+      "varde": "Ej tillämpligt",
+      "not": "Endast moln- och API-åtkomst",
+      "belagg": "co-aa-spec"
+    },
+    {
+      "namn": "Parameterantal",
+      "varde": "Ej offentliggjort",
+      "not": "Anthropic redovisar inga modellvikter eller storlekstal",
+      "belagg": "co-aa-index"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Prestanda mot kostnad och hastighet",
+      "text": "På Artificial Analysis Intelligence Index når Claude Opus 5.6 (Max, Default Fallback) [[65 poäng och förstaplats bland 77 modeller|co-aa-index]]. Men modellen är också mycket pratsam: [[200 000 output-tokens per uppgift mot medianen 57 000|co-aa-index]], vilket driver snittkostnaden till [[11,54 USD per uppgift|co-aa-price]]. Tidsåtgången landar på [[27,9 minuter per uppgift mot medianen 8,2 minuter|co-aa-perf]]."
+    },
+    {
+      "rubrik": "Säkerhetsloggning och livslängd",
+      "text": "I molndistribution på Google Clouds Gemini-plattform klassas modellen som Advanced AI och omfattas som standard av [[upp till 30 dagars loggning av prompter och svar|co-gcp-zdr]] för säkerhets- och missbruksgranskning. Enligt Anthropics dokumentation är tidigaste avvecklingsdatum [[21 december 2027|co-docs-retire]]."
+    },
+    {
+      "rubrik": "Position i Epoch AI:s årsavslut",
+      "text": "I Epoch AI:s årssammanfattning placeras Opus 5.6 tillsammans med OpenAI:s GPT-Ada och GPT-6.3 Astra [[inom några få ECI-poäng i toppen|ep-three-models]]. Det gör skillnaden mellan kostnad, hastighet och datastyrning minst lika viktig som rå benchmark-poäng för inköpare."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "21 dec 2027",
+      "text": "Tidigaste möjliga avvecklingsdatum enligt Anthropics modelldokumentation."
+    },
+    {
+      "nar": "Öppen fråga",
+      "text": "Hur oberoende granskningar väger toppresultat mot höga tokenvolymer och eventuella säkerhetsnekar i forskningsfrågor."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2027-01-02",
+      "text": "Profil skapad utifrån Anthropics dokumentation, Artificial Analysis v5.1.1, Google Cloud-villkor och Epoch AI:s årssummering.",
+      "artikel": "epoch-ai-2026-kapacitets-och-benchmark-sammanfattning"
+    }
+  ]
+}

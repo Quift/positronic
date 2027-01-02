@@ -1,0 +1,111 @@
+{
+  "id": "starcloud-orbital-datacenter",
+  "led": "infrastruktur",
+  "lins": "datacenter_project",
+  "namn": "Starcloud orbital datacenter constellation",
+  "kort": "Starcloud",
+  "roll": "Planerad rymdbaserad datacenterkonstellation på upp till 88 000 satelliter i solsynkron bana.",
+  "ingress": "Starcloud (tidigare Lumen Orbit) fick den 31 december 2026 ett villkorat FCC-tillstånd (DA 26-1400, Call Sign S00803) för reserv- och nödkommunikation (TT&C) för upp till 88 000 satelliter. Projektet saknar ännu godkänd effektkapacitet i MW i licensen, möter skarp kritik mot avsaknad av miljöprövning och skiljer sig drastiskt från oberoende kostnadskalkyler.",
+  "instrument": {
+    "typ": "serie",
+    "titel": "Starcloud: FCC:s utbyggnadsmilstolpar (antal satelliter)",
+    "enhet": "satelliter",
+    "tak": 90000,
+    "serier": [
+      {
+        "etikett": "Dec 2033",
+        "varde": 1,
+        "belagg": "sc-fcc-milestones-2033"
+      },
+      {
+        "etikett": "Dec 2035 (10 %)",
+        "varde": 8800,
+        "belagg": "sc-fcc-milestones-2035"
+      },
+      {
+        "etikett": "Dec 2038 (50 %)",
+        "varde": 44000,
+        "belagg": "sc-fcc-milestones-2038"
+      },
+      {
+        "etikett": "Dec 2040 (100 %)",
+        "varde": 88000,
+        "belagg": "sc-fcc-milestones-2040"
+      }
+    ],
+    "not": "Källa: FCC Space Bureau DA 26-1400, villkor 8a–d (2026-12-31). Avser övre taket för reserv-TT&C-tillståndet; borgenkrav enligt § 25.165 har efterskänkts."
+  },
+  "lage": [
+    {
+      "namn": "Effektkapacitet (MW)",
+      "varde": "Ej angiven",
+      "not": "Ej fastställd i DA 26-1400; vitpapper räknar på 5 GW",
+      "belagg": "sc-wp-array"
+    },
+    {
+      "namn": "Status",
+      "varde": "Villkorat tillstånd",
+      "not": "Reserv-TT&C för upp till 88 000 satelliter (DA 26-1400)",
+      "belagg": "sc-fcc-grant"
+    },
+    {
+      "namn": "Operatör",
+      "varde": "Starcloud, Inc.",
+      "not": "Anropssignal S00803 (tidigare Lumen Orbit)",
+      "belagg": "sc-fcc-callsign"
+    },
+    {
+      "namn": "Omloppsbanor",
+      "varde": "600–850 km",
+      "not": "Fem solsynkrona skal om vardera 50 km",
+      "belagg": "sc-fcc-shells"
+    },
+    {
+      "namn": "Borgenkrav",
+      "varde": "Efterskänkt",
+      "not": "Undantag från 47 CFR § 25.165 beviljat",
+      "belagg": "sc-fcc-bond-waived"
+    },
+    {
+      "namn": "Oberoende LCOE-referens",
+      "varde": "891 USD/MWh",
+      "not": "McCalip (1 GW/5 år, exkl. GPU:er) mot 398 USD/MWh CCGT",
+      "belagg": "sc-mccalip-orbital"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Tillståndets verkliga gränser",
+      "text": "FCC:s beslut DA 26-1400 täcker enbart [[oskyddad reserv- och nödkommunikation i Ka-bandet|sc-fcc-unprotected]] för [[högst cirka 200 satelliter samtidigt|sc-fcc-kaband-200]]. [[Licensperioden på 15 år|sc-fcc-term]] startar först när den första satelliten certifieras. Efter [[anomalier på experimentsatelliten Starcloud-1|sc-fcc-anomaly]] lade myndigheten till ett särskilt rapporteringsvillkor för omloppsfel."
+    },
+    {
+      "rubrik": "Ekonomi och fysik",
+      "text": "Starcloud räknar i sitt vitpapper på [[0,002 USD/kWh|sc-wp-cost]] vid [[cirka 30 USD/kg uppskjutning|sc-wp-launch]] och angav i november 2026 [[cirka 0,005 USD utan utskriven enhet|sc-blog-cost]]. Oberoende analyser av Andrew McCalip ([[31,2 mdr USD / 891 USD/MWh i rymden|sc-mccalip-orbital]] mot [[14,8 mdr USD / 398 USD/MWh på marken|sc-mccalip-terr]]) och HotCarbon '26 ([[84,1 °C kärntemperatur i en 6×6-svärm|sc-hc-temp]]) pekar i stället på höga kostnader, kyltak och inbäddade utsläpp från uppskjutningarna."
+    },
+    {
+      "rubrik": "Miljöprövning och kritik",
+      "text": "FCC avslog [[begäran om NEPA-miljöprövning|sc-fcc-nepa-deny]] och bedömer inte [[kumulativ kollisionsrisk|sc-fcc-no-aggregate]]. Secure World Foundation kräver [[systemnivåanalys|sc-swf-filing]] och en [[parallell Notice of Inquiry|sc-swf-noi]]."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "Inom 30 dagar",
+      "text": "Starcloud har 30 dagar från 31 december 2026 att tacka nej till de villkorade kraven i DA 26-1400."
+    },
+    {
+      "nar": "Löpande",
+      "text": "Skriftlig felrapportering i ICFS vid banstörningar och halvårsvis rapportering till FCC."
+    },
+    {
+      "nar": "30 dec 2033",
+      "text": "Första godkända satelliten måste vara driftsatt i tilldelad omloppsbana."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2027-01-02",
+      "text": "Profil skapad efter FCC:s villkorade beslut DA 26-1400 för upp till 88 000 satelliter.",
+      "artikel": "starcloud-fcc-88000-orbitala-ai-satelliter"
+    }
+  ]
+}

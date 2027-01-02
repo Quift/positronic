@@ -530,5 +530,131 @@
     "url": "https://huggingface.co/blog/agentic-resource-discovery",
     "datum": "2026-12-30",
     "slag": "primar"
+  },
+  "sc-fcc-starcloud": {
+    "utgivare": "Federal Communications Commission (Space Bureau)",
+    "titel": "Memorandum Opinion and Order and Authorization: Starcloud Orbital Data Center System (DA 26-1400)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1400A1.pdf",
+    "datum": "2026-12-31",
+    "slag": "myndighet"
+  },
+  "sc-fcc-spacex": {
+    "utgivare": "Federal Communications Commission (Space Bureau)",
+    "titel": "Memorandum Opinion and Order and Authorization: SpaceX Orbital Data Center System / Starmind (DA 26-1273)",
+    "url": "https://docs.fcc.gov/public/attachments/DA-26-1273A1.pdf",
+    "datum": "2026-11-25",
+    "slag": "myndighet"
+  },
+  "sc-starcloud-blog": {
+    "utgivare": "Starcloud",
+    "titel": "How data centres in space sustainably enable the AI revolution",
+    "url": "https://www.starcloud.com/how-data-centres-in-space-sustainably-enable-the-ai-revolution",
+    "datum": "2026-11-22",
+    "slag": "primar"
+  },
+  "sc-starcloud-wp": {
+    "utgivare": "Starcloud (tidigare Lumen Orbit)",
+    "titel": "Why we should train AI in space (White Paper v1.03)",
+    "url": "https://starcloudinc.github.io/wp.pdf",
+    "datum": null,
+    "slag": "primar"
+  },
+  "sc-mccalip": {
+    "utgivare": "Andrew McCalip",
+    "titel": "Economics of Orbital vs Terrestrial Data Centers",
+    "url": "https://andrewmccalip.com/space-datacenters",
+    "datum": null,
+    "slag": "analys"
+  },
+  "sc-hotcarbon": {
+    "utgivare": "arXiv (HotCarbon '26)",
+    "titel": "Hot AI in Cold Space: Thermal-Crosstalk-Aware Scheduling for Sustainable Orbital AI Clusters (arXiv:2606.26150v2)",
+    "url": "https://arxiv.org/html/2606.26150v2",
+    "datum": "2026-06-30",
+    "slag": "primar"
+  },
+  "sc-nvidia": {
+    "utgivare": "NVIDIA",
+    "titel": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+    "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+    "datum": "2026-12-01",
+    "slag": "press"
+  },
+  "sc-endurosat": {
+    "utgivare": "EnduroSat",
+    "titel": "NeuralSat Contracts EnduroSat for Neuron-0, the First Node of Its Orbital Relay and Compute Network",
+    "url": "https://www.endurosat.com/news/neuralsat-contracts-endurosat-to-fly-neuron-0-its-first-orbital-compute-node/",
+    "datum": "2026-12-23",
+    "slag": "press"
+  },
+  "sc-swf": {
+    "utgivare": "Secure World Foundation",
+    "titel": "SWF publishes four FCC filings addressing recent applications for orbital data centers",
+    "url": "https://www.swfound.org/news/swf-publishes-three-fcc-filings-addressing-recent-applications-for-orbital-data-centers",
+    "datum": "2026-11-30",
+    "slag": "primar"
+  },
+  "sc-darksky": {
+    "utgivare": "DarkSky International",
+    "titel": "DarkSky and partners call on FCC to reconsider SpaceX’s one million orbital data center approval",
+    "url": "https://darksky.org/news/fcc-reconsider-spacex-orbital-data-centers/",
+    "datum": "2026-12-29",
+    "slag": "primar"
+  },
+  "ep-brief-20270102": {
+    "utgivare": "Epoch AI",
+    "titel": "The Epoch Brief - January 2, 2027",
+    "url": "https://epochai.substack.com/p/the-epoch-brief-january-2-2027",
+    "datum": "2027-01-02",
+    "slag": "analys"
+  },
+  "gq-th-dismiss": {
+    "utgivare": "Tom's Hardware",
+    "titel": "Groq says its $20 billion Nvidia deal wasn’t a sale, asks court to toss former engineers’ lawsuit",
+    "url": "https://www.tomshardware.com/tech-industry/semiconductors/groq-says-its-usd20-billion-nvidia-deal-wasnt-a-sale-asks-court-to-toss-former-engineers-lawsuit-case-could-help-decide-whether-acquihires-need-shareholder-approval",
+    "datum": "2027-01-02",
+    "slag": "press"
+  },
+  "uf-th-lawsuit": {
+    "utgivare": "Tom's Hardware",
+    "titel": "Claude users sue Anthropic over hidden ‘Umber Finch’ scanning software that functioned as spyware",
+    "url": "https://www.tomshardware.com/tech-industry/artificial-intelligence/claude-users-sue-anthropic-over-hidden-umber-finch-scanning-software-that-functioned-as-spyware-proposed-classes-cover-free-pro-max-and-ultra-accounts-checked-between-december-15-and-27",
+    "datum": "2026-12-31",
+    "slag": "press"
+  },
+  "uf-anthropic-privacy": {
+    "utgivare": "Anthropic",
+    "titel": "Privacy Policy (Effective Dec 10, 2026, arkiverad)",
+    "url": "https://web.archive.org/web/20261215104839/https://www.anthropic.com/legal/privacy",
+    "datum": "2026-12-10",
+    "slag": "primar"
+  },
+  "gf-guardian-ftc": {
+    "utgivare": "The Guardian",
+    "titel": "Google treated consent as a ‘speed bump’ in the AI race – a $1bn miscalculation",
+    "url": "https://www.theguardian.com/technology/2026/dec/31/google-ai-schools-consent",
+    "datum": "2026-12-31",
+    "slag": "press"
+  },
+  "gp-gcp-governance": {
+    "utgivare": "Google Cloud",
+    "titel": "Gemini platform and zero data retention",
+    "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/data-governance",
+    "datum": "2026-12-23",
+    "slag": "primar"
+  },
+  "gp-gcp-residency": {
+    "utgivare": "Google Cloud",
+    "titel": "Data residency (Gemini platform)",
+    "url": "https://cloud.google.com/vertex-ai/generative-ai/docs/learn/data-residency",
+    "datum": "2026-12-23",
+    "slag": "primar"
+  },
+  "co-anthropic-docs": {
+    "utgivare": "Anthropic",
+    "titel": "Models overview — Claude Platform Docs",
+    "url": "https://docs.anthropic.com/en/docs/about-claude/models/overview",
+    "datum": null,
+    "slag": "primar"
   }
 }

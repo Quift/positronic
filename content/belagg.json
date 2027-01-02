@@ -1839,5 +1839,733 @@
     "text": "I ett exempel om slädhundar på Grönland letade en spetsmodell först under lantbruksdjur i stället för turism och brände extra anrop.",
     "original": "On one of our test questions about sled-dog populations in Greenland, a frontier model went straight to Statistics Greenland, checked \"farm animals\" , came up empty, and spent extra turns exploring before finding the table filed under \"tourism\" .",
     "kontrollerad": "2027-01-01"
+  },
+  "sc-fcc-adopted": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Beslutet DA 26-1400 för Starcloud antogs och publicerades den 31 december 2026.",
+    "original": "Adopted: December 31, 2026",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-callsign": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Starcloud-tillståndet DA 26-1400 har anropssignal S00803.",
+    "original": "Call Sign: S00803",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-grant": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Tillståndet från den 31 december 2026 gäller radiofrekvenser för reserv- och nödkommunikation (TT&C) för upp till 88 000 NGSO-satelliter som ska drivas som distribuerat datacenter i rymden.",
+    "original": "Authority for radiofrequency communications for backup and emergency telemetry, tracking, & command (TT&C) for a constellation of up to 88,000 NGSO satellites to operate as a distributed data center in space.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-shells": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Konstellationen omfattar upp till 88 000 satelliter i fem solsynkrona skal om vardera 50 km mellan 600 och 850 km höjd.",
+    "original": "Non-geostationary satellite orbit (NGSO) constellation of up to 88,000 satellites deployed into five orbital shells each spanning 50 km at altitudes from 600 km to 850 km and in sun-synchronous inclinations.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-kaband-200": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "Starcloud, återgiven av FCC Space Bureau (DA 26-1400)",
+    "text": "Starcloud uppskattar att högst 200 satelliter samtidigt ska sända på de tillståndsgivna Ka-bandsfrekvenserna.",
+    "original": "Starcloud estimates that the maximum number of satellites operating or transmitting simultaneously in the requested Ka-band frequencies at any one time would not exceed 200 satellites.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-kaband-zero": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "Starcloud, återgiven av FCC Space Bureau (DA 26-1400)",
+    "text": "Starcloud anger att bolaget i normalläge avser att driva noll satelliter samtidigt i Ka-bandet utom vid nödlägen.",
+    "original": "Starcloud states that it intends to nominally operate zero space stations in the Ka-band at any one time except for in emergency situations.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-unprotected": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Radiotillståndet i Ka-bandet (18,8–19,3 och 28,6–29,1 GHz) är oskyddat: Starcloud får varken kräva störningsskydd eller orsaka störningar mot andra operatörer.",
+    "original": "Starcloud may not claim protection from or cause interference to any other operator in these bands.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-bond-waived": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "FCC beviljade Starclouds begäran om undantag från borgenkravet i regel 47 CFR § 25.165.",
+    "original": "Starcloud’s request for waiver of the Commission’s surety bond rules in section 25.165 is GRANTED.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-milestones-2033": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Starcloud måste driftsätta den första godkända satelliten senast den 30 december 2033.",
+    "original": "Starcloud must deploy one authorized space station, place it into its assigned orbit, and operate it in accordance with the station authorization no later than December 30, 2033.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-milestones-2035": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "10 procent av maxantalet satelliter (8 800 stycken) ska vara i drift senast den 30 december 2035.",
+    "original": "Starcloud must deploy 10% of the maximum number of authorized space stations, place them in the assigned orbits, and operate them in accordance with the station authorization no later than December 30, 2035.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-milestones-2038": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "50 procent av konstellationen (44 000 satelliter) ska vara i drift senast den 30 december 2038.",
+    "original": "Starcloud must deploy 50% of the maximum number of authorized space stations, place them in the assigned orbits, and operate them in accordance with the station authorization no later than December 30, 2038.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-milestones-2040": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Hela konstellationen på upp till 88 000 satelliter ska vara uppskjuten och i drift senast den 30 december 2040.",
+    "original": "Starcloud must launch the remaining space stations necessary to complete its authorized constellation, place them in their assigned orbits, and operate each in accordance with this authorization no later than December 30, 2040.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-term": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Licensperioden är 15 år räknat från den dag Starcloud intygar att den första satelliten satts i omloppsbana och uppfyller villkoren.",
+    "original": "The license term is 15 years and will begin at 3 a.m. EST on the date Starcloud certifies to the Commission that the first satellite has been successfully placed into orbit and its operations fully conform to the terms and conditions of this authorization.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-anomaly": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "Courtney Reinhard, FCC Space Bureau",
+    "text": "FCC införde ett särskilt felrapporteringsvillkor av försiktighet efter anomalier på experimentsatelliten Starcloud-1, vilka bolaget separat åtagit sig att åtgärda.",
+    "original": "We place this condition out of an abundance of caution following anomalies on Starcloud’s experimental satellite, Starcloud-1, which Starcloud has separately committed to rectify.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-nepa-deny": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "FCC avslog DarkSkys begäran om miljöprövning (PEIS) med motiveringen att rymdbaserad verksamhet inte utlöser NEPA-skyldigheter.",
+    "original": "We deny the DarkSky Petition because the Commission recently concluded that Commission-licensed space-based operations do not constitute a major Federal action and do not trigger NEPA obligations.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-nepa-caveat": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Även enligt nuvarande regelverk avböjer FCC miljöprövning med hänvisning till att utsläpp från raketuppskjutningar ligger utanför myndighetens mandat och att effekter av satellitåterinträde bedöms som spekulativa.",
+    "original": "potential concerns related to emissions of rocket launches are outside the Commission’s purview and other concerns related to impacts on the atmosphere caused by satellite re-entry remain speculative.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-no-aggregate": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "Varken del 25 eller del 100 i FCC:s regler bedömer kollisionsrisk på en samlad (kumulativ) nivå.",
+    "original": "neither part 25 nor part 100 of the Commission’s rules assess collision risk on an aggregate",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-fcc-astronomy": {
+    "kalla": "sc-fcc-starcloud",
+    "vem": "FCC, Space Bureau (DA 26-1400)",
+    "text": "FCC slår fast att myndighetens regler inte omfattar skydd av optisk astronomi utöver de frivilliga åtaganden sökanden lämnat.",
+    "original": "We previously held that the Commission's rules do not address the protection of optical astronomy, and beyond the commitments and conditions in the Application and Grant, we need not address concerns regarding the potential impact of the system on optical astronomy.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-sx-grant": {
+    "kalla": "sc-fcc-spacex",
+    "vem": "FCC, Space Bureau (DA 26-1273)",
+    "text": "SpaceX fick den 25 november 2026 tillstånd för reserv- och nödkommunikation (TT&C) för en konstellation på 1 000 000 NGSO-satelliter (Starmind).",
+    "original": "Authority for radiofrequency communications for backup and emergency telemetry, tracking, & command (TT&C) for a constellation of 1,000,000 NGSO satellites to operate as data centers in space.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-sx-adopted": {
+    "kalla": "sc-fcc-spacex",
+    "vem": "FCC, Space Bureau (DA 26-1273)",
+    "text": "Beslutet DA 26-1273 för SpaceX Starmind antogs och publicerades den 25 november 2026.",
+    "original": "Adopted: November 25, 2026",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-sx-bond-waived": {
+    "kalla": "sc-fcc-spacex",
+    "vem": "FCC, Space Bureau (DA 26-1273)",
+    "text": "Även SpaceX fick undantag från borgenkravet i regel § 25.165.",
+    "original": "SpaceX’s request for waiver of the Commission’s surety bond rules in section 25.165 is GRANTED.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-sx-judgment": {
+    "kalla": "sc-fcc-spacex",
+    "vem": "Courtney Reinhard, FCC Space Bureau",
+    "text": "FCC avböjer att ersätta privata företags affärsmässiga bedömning med myndighetens egen.",
+    "original": "In many cases, the comments seek to substitute the government’s judgment regarding the viability of business endeavors for that of the applicant and private enterprise. We decline to do so.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-sx-petitions-denied": {
+    "kalla": "sc-fcc-spacex",
+    "vem": "FCC, Space Bureau (DA 26-1273)",
+    "text": "FCC avslog avslagsyrkandena från Viasat, Kuiper Systems (Amazon Leo) och American Astronomical Society.",
+    "original": "IT IS FURTHER ORDERED that the Petitions to deny filed by Viasat, Inc., Kuiper Systems LLC, and the American Astronomical Society are DENIED.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-sx-deferred": {
+    "kalla": "sc-fcc-spacex",
+    "vem": "FCC, Space Bureau (DA 26-1273)",
+    "text": "FCC sköt upp prövningen av SpaceX:s ansökan om alternativa avvecklingsbanor eftersom bolaget inte lämnat tillräckligt underlag.",
+    "original": "Because SpaceX has not provided sufficient information for the Commission to determine whether its alternative disposal methods are compliant with the Commission’s requirements, SpaceX’s waiver request is deferred.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-sx-milestones-2033": {
+    "kalla": "sc-fcc-spacex",
+    "vem": "FCC, Space Bureau (DA 26-1273)",
+    "text": "SpaceX ska driftsätta sin första Starmind-satellit senast den 25 november 2033.",
+    "original": "SpaceX must deploy one authorized space station, place it into its assigned orbit, and operate it in accordance with the station authorization no later than November 25, 2033.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-sx-milestones-2040": {
+    "kalla": "sc-fcc-spacex",
+    "vem": "FCC, Space Bureau (DA 26-1273)",
+    "text": "Hela Starmind-konstellationen på 1 000 000 satelliter ska vara komplett senast den 25 november 2040.",
+    "original": "SpaceX must launch the remaining space stations necessary to complete its authorized constellation, place them in their assigned orbits, and operate each in accordance with this authorization no later than November 25, 2040.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-wp-solar": {
+    "kalla": "sc-starcloud-wp",
+    "vem": "Ezra Feilden, Adi Oltean & Philip Johnston (Starcloud)",
+    "text": "I vitpappret från september 2024 anger Starcloud över 95 procents kapacitetsfaktor för sina solfångare i rymden.",
+    "original": "By contrast, the capacity factor of our proposed space-based solar array is greater than 95%, with no day/night cycle, optimal panel orientation perpendicular to the sun’s rays, and no effects from seasons or weather.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-wp-cost": {
+    "kalla": "sc-starcloud-wp",
+    "vem": "Ezra Feilden, Adi Oltean & Philip Johnston (Starcloud)",
+    "text": "Starcloud räknar i vitpappret med cirka 0,002 USD/kWh vid 40 MW per 5 miljoner USD uppskjutning och solcellsmaterial för 0,03 USD/W.",
+    "original": "Assuming a 40 MW data center per $5m launch (see launch section below),4 and material cost of solar cells at $0.03 per watt,5 all amortized over 10 years, we will be able to offer an equivalent energy cost of ~$0.002/kWh.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-wp-launch": {
+    "kalla": "sc-starcloud-wp",
+    "vem": "Ezra Feilden, Adi Oltean & Philip Johnston (Starcloud)",
+    "text": "Kalkylen förutsätter återanvändbara tunga raketer som pressar uppskjutningskostnaden till cirka 30 USD/kg för 100 ton till solsynkron omloppsbana.",
+    "original": "With a payload capacity of 100 tons to Low Earth Orbit (LEO) Sun-Synchronous Orbit (SSO), this translates to approximately $30 per kilogram.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-wp-array": {
+    "kalla": "sc-starcloud-wp",
+    "vem": "Ezra Feilden, Adi Oltean & Philip Johnston (Starcloud)",
+    "text": "Ett 5 GW-datacenter skulle enligt bolagets vitpapper kräva en solfångare på cirka 4 gånger 4 km.",
+    "original": "A 5 GW data center would require a solar array with dimensions of approximately 4 km by 4 km, assuming a cell fill factor of 90% and beginning-of-life efficiency of 22% using silicon solar cells.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-wp-table": {
+    "kalla": "sc-starcloud-wp",
+    "vem": "Ezra Feilden, Adi Oltean & Philip Johnston (Starcloud)",
+    "text": "I tabell 1 landar Starclouds egen 10-årsjämförelse för 40 MW på 8,2 miljoner USD i rymden mot 167 miljoner USD på marken.",
+    "original": "Cost Balance $167m $8.2m",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-blog-cost": {
+    "kalla": "sc-starcloud-blog",
+    "vem": "Philip Johnston, vd Starcloud",
+    "text": "I november 2026 uppger Starcloud en ekvivalent energikostnad på cirka 0,005 USD – utan utskriven enhet i meningen.",
+    "original": "By using this incredibly efficient, clean energy source, Starcloud estimates an equivalent energy cost of approximately $0.005 – up to 15 times lower than today’s wholesale electricity prices.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-blog-water": {
+    "kalla": "sc-starcloud-blog",
+    "vem": "Philip Johnston, vd Starcloud",
+    "text": "Starcloud hävdar att ett enskilt markbundet 40 MW-kluster kan förbruka över 1 miljon ton vatten per år för kylning.",
+    "original": "A single 40 megawatt (MW) terrestrial cluster can consume over 1 million tons of water annually for cooling.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-mccalip-quote": {
+    "kalla": "sc-mccalip",
+    "vem": "Andrew McCalip, flygingenjör",
+    "text": "Andrew McCalip bedömer att fysiken inte omedelbart fäller orbitala datacenter men att ekonomin är brutal.",
+    "original": "If you run the numbers honestly, the physics doesn't immediately kill it, but the economics are savage. It only gets within striking distance under aggressive assumptions, and the list of organizations positioned to even try that is basically one.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-mccalip-orbital": {
+    "kalla": "sc-mccalip",
+    "vem": "Andrew McCalip, flygingenjör",
+    "text": "I McCalips basmodell (1 GW / 5 år, 2025 USD, exklusive GPU:er) kostar orbital sol 31,2 miljarder USD (31,20 USD/W) och ett LCOE på 891 USD/MWh.",
+    "original": "Orbital Solar $31.2B Satellite $9.0B Launch $22.2B Ops (1%/yr) $3.1B NRE + Repl $1.0B Cost per Watt $31.20/W LCOE $891/MWh Mass to LEO 22.2M kg",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-mccalip-terr": {
+    "kalla": "sc-mccalip",
+    "vem": "Andrew McCalip, flygingenjör",
+    "text": "Motsvarande markbundna CCGT-anläggning (1 GW / 5 år, exklusive GPU:er) hamnar på 14,8 miljarder USD (14,80 USD/W) och ett LCOE på 398 USD/MWh.",
+    "original": "Terrestrial $14.8B Power Gen $1.3B Electrical $5.3B Mechanical $3.0B Civil/Shell $2.5B Fit-out $1.8B Fuel $1.0B Cost per Watt $14.80/W LCOE $398/MWh Capex $13.80/W",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-mccalip-nogpu": {
+    "kalla": "sc-mccalip",
+    "vem": "Andrew McCalip, flygingenjör",
+    "text": "McCalips modell exkluderar själva GPU-hårdvaran och räknar bara på allt uppströms beräkningskorten.",
+    "original": "GPUs not included—this models everything upstream of compute hardware",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-mccalip-launch": {
+    "kalla": "sc-mccalip",
+    "vem": "Andrew McCalip, flygingenjör",
+    "text": "Basmodellen antar ett uppskjutningspris på 1 000 USD/kg till låg omloppsbana, omkring 222 Starship-starter och cirka 37 000 satelliter à 27 kW.",
+    "original": "Launch Cost to LEO 4 $1,000/kg",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-mccalip-thermal": {
+    "kalla": "sc-mccalip",
+    "vem": "Andrew McCalip, flygingenjör",
+    "text": "För att hålla moderna AI-acceleratorers kisel under 85 °C begränsas radiatorns yttemperatur till cirka 75 °C.",
+    "original": "the radiator surface temperature $T_{\\text{rad}}$ is constrained to approximately 75°C.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-hc-temp": {
+    "kalla": "sc-hotcarbon",
+    "vem": "Shuyi Chen et al. (HotCarbon '26)",
+    "text": "I en 6×6-satellitsvärm når kärnnoderna 84,1 °C (357,2 K) mot 71,4 °C (344,5 K) i periferin på grund av termisk överhörning.",
+    "original": "In the Swarm configuration, the core nodes become severe heat traps reaching 357.2 K (84.1 ∘ C) due to high radiative view factor occlusion, while the periphery satellites remain significantly cooler (344.5 K / 71.4 ∘ C).",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-hc-mttf": {
+    "kalla": "sc-hotcarbon",
+    "vem": "Shuyi Chen et al. (HotCarbon '26)",
+    "text": "Termisk lastbalansering (TLB) förlänger den simulerade livslängden (MTTF) med 6,15 procent i svärmkärnan och 1,71 procent i den monolitiska utloppsnoden.",
+    "original": "We observe a 6.15% lifespan increase for the core node in the Proximity Swarm and a 1.71% increase for the downstream outlet node in the Monolithic cluster.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-hc-mfu": {
+    "kalla": "sc-hotcarbon",
+    "vem": "Shuyi Chen et al. (HotCarbon '26)",
+    "text": "I det monolitiska klustret lyfter TLB utnyttjandegraden (MFU) från 75,1 procent till 82,7 procent.",
+    "original": "While the Baseline Monolithic architecture exhibits severe step-like latency variance capping the MFU at 75.1% (which TLB decisively improves to 82.7%), the absolute MFU of the Swarm was inherently high.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-hc-mfu-swarm": {
+    "kalla": "sc-hotcarbon",
+    "vem": "Shuyi Chen et al. (HotCarbon '26)",
+    "text": "I svärmsimuleringen gav TLB endast en marginell MFU-ökning på 0,2 procentenheter (från 90,0 till 90,2 procent).",
+    "original": "the MFU gains, particularly the marginal 0.2% increase in the Swarm configuration (from 90.0% to 90.2%)",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-hc-carbon": {
+    "kalla": "sc-hotcarbon",
+    "vem": "Shuyi Chen et al. (HotCarbon '26)",
+    "text": "Forskarna konstaterar att noll koldioxidutsläpp i drift förskjuter miljöbördan till raketuppskjutningars inbäddade koldioxid och framtida rymdbaserat e-avfall.",
+    "original": "However, this transition shifts the root cause of unsustainability: while operations become strictly zero-carbon, the environmental burden is entirely front-loaded into the massive embodied carbon of rocket launches and the impending accumulation of space e-waste.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-nv-musk": {
+    "kalla": "sc-nvidia",
+    "vem": "Elon Musk, grundare och vd SpaceX",
+    "text": "Elon Musk hävdar att rymden blir den mest ekonomiskt attraktiva platsen för beräkningskraft när Starship blir helt återanvändbar.",
+    "original": "The most economically compelling place to put compute will be space. Unlocking full rocket reuse with Starship will make it possible to deliver SpaceX’s Starmind satellites with super-compute to orbit at a scale that was once unimaginable",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-nv-kyber": {
+    "kalla": "sc-nvidia",
+    "vem": "NVIDIA",
+    "text": "Kyber Galaxy, samutvecklad med SpaceX för Starmind, kopplar samman 72 Nvidia Rubin-GPU:er och 36 Nvidia Vera-CPU:er via NVLink.",
+    "original": "Kyber Galaxy, powered by Vera Rubin NVL72 systems, connects 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs as one accelerated system with NVIDIA NVLink™ interconnect technology.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-nv-size": {
+    "kalla": "sc-nvidia",
+    "vem": "NVIDIA",
+    "text": "Nvidia uppger att Kyber Galaxy rymmer samma beräkningsdensitet som markversionen på en tredjedel av storleken.",
+    "original": "It delivers the same compute density of its terrestrial counterpart in one-third the size, simplifying spacecraft integration.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-es-neuron": {
+    "kalla": "sc-endurosat",
+    "vem": "EnduroSat / NeuralSat",
+    "text": "Europeiska NeuralSats demonstrator Neuron-0 finansieras via en pre-seed-runda på 2,9 miljoner euro inför ett planerat nätverk på 72 satelliter till 2032.",
+    "original": "Neuron-0 is financed by NeuralSat’s €2.9M pre-seed round, alongside other core development work. A successful mission gives NeuralSat in-orbit proof of its relay and processing architecture, the step that opens the way to its first operational satellites from 2028 and a planned 72-satellite network targeted for full deployment by 2032.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-es-launch": {
+    "kalla": "sc-endurosat",
+    "vem": "EnduroSat / NeuralSat",
+    "text": "Neuron-0 byggs på EnduroSats standardiserade 16U CubeSat-plattform med planerad uppskjutning fjärde kvartalet 2027 ombord på SpaceX Transporter-22.",
+    "original": "to fly its in-orbit demonstration mission Neuron-0 on a standardized EnduroSat 16U platform, launching in Q4 2027 aboard SpaceX’s Transporter-22 rideshare mission",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-swf-filing": {
+    "kalla": "sc-swf",
+    "vem": "Secure World Foundation",
+    "text": "Secure World Foundation kräver i fyra FCC-yttranden systemnivåanalyser av kumulativ kollisionsrisk, avveckling och aggregerad störning.",
+    "original": "Across all four filings, SWF asks the Commission to require system-level analysis and disclosure, including cumulative collision risks, post-mission disposal performance, and aggregate interference effects.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-swf-noi": {
+    "kalla": "sc-swf",
+    "vem": "Secure World Foundation",
+    "text": "SWF rekommenderar att FCC inleder en parallell Notice of Inquiry om externaliteter och kumulativa mått för mycket stora konstellationer.",
+    "original": "SWF recommends that the FCC initiate a parallel Notice of Inquiry on the externalities and cumulative metrics of very large constellations, drawing on relevant interagency expertise.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-ds-hartley": {
+    "kalla": "sc-darksky",
+    "vem": "Ruskin Hartley, vd DarkSky International",
+    "text": "DarkSky varnar för en permanent förändrad natthimmel med förödande effekter på samhällen och djurliv.",
+    "original": "We would be looking at a permanently altered night sky with widespread and devastating impacts to our communities and wildlife",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-ds-17k": {
+    "kalla": "sc-darksky",
+    "vem": "Tim Whitehouse, PEER (via DarkSky)",
+    "text": "Det finns idag omkring 17 000 satelliter i omloppsbana runt jorden.",
+    "original": "With about 17,000 satellites currently orbiting our planet, it is hard to fathom the impacts one million space-based data centers will have on our atmosphere, the safety and prosperity of our wildlife, and the health of our communities.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-ds-petition": {
+    "kalla": "sc-darksky",
+    "vem": "DarkSky International",
+    "text": "Den 23 december 2026 begärde DarkSky International, Environment America och PEER (med Earthjustice som ombud) omprövning av FCC:s godkännande av SpaceX:s en miljon satelliter.",
+    "original": "On December 23, DarkSky International, alongside Environment America and Public Employees for Environmental Responsibility (PEER), represented by Earthjustice, petitioned the Federal Communications Commission (FCC) to reconsider its decision to allow SpaceX to deploy one million satellites to serve as so-called “orbital data centers” for AI computing.",
+    "kontrollerad": "2027-01-02"
+  },
+  "sc-ds-60x": {
+    "kalla": "sc-darksky",
+    "vem": "DarkSky International",
+    "text": "SpaceX:s föreslagna megakonstellation på en miljon satelliter skulle öka antalet satelliter i omloppsbana omkring 60 gånger utan miljöprövning.",
+    "original": "SpaceX’s proposed “mega-constellation” would increase the number of satellites in orbit roughly 60 times over; however, the FCC’s Space Bureau undertook no analysis of the public health or environmental impacts of such a mega-constellation prior to issuing approval.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-erdos": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "Toppoängen på FrontierMath Erdős steg från 3 procent i september 2026 till 37 procent i slutet av december.",
+    "original": "The top score on FrontierMath Erdős , our benchmark of open math problems, rose from 3% in September to 37% in late December.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-mirrorcode": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "På MirrorCode steg ledande modells andel lösta långa programmeringsuppgifter från 43 procent i juni till 99 procent i slutet av året.",
+    "original": "On MirrorCode , our benchmark of long software engineering tasks, the model that led at launch in June solves 43% of tasks, and today’s best solves 99%.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-three-models": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "Tre modeller – OpenAI:s GPT-Ada och GPT-6.3 Astra samt Anthropics Opus 5.6 – avslutade 2026 inom några få poäng från varandra i toppen av ECI.",
+    "original": "The year ended with three models — OpenAI’s GPT-Ada and GPT-6.3 Astra, and Anthropic’s Opus 5.6 — all within a few points of one another at the top of the ECI leaderboard.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-naive-eci": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "När Epoch AI byggde om ECI med 19 extra, svagare benchmarks och utan poängtak underskattade detta ”naiva” index frontier-förmågan med cirka tre månader.",
+    "original": "In Faulty benchmarking could understate frontier AI progress , we rebuilt the ECI with 19 extra, lower-quality benchmarks and removed our score ceilings . This “naïve” ECI underrated frontier capabilities as measured by the true ECI by about three months.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-reviews": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "Av 38 granskade externa benchmarks klassas 11 som Verified, 16 som Flawed och 11 saknar tillräcklig publicerad information för en bedömning.",
+    "original": "We’ve now reviewed 38 external benchmarks against our public rubric . 11 are Verified, 16 are Flawed, and 11 did not publish enough information for a verdict.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-price-decline": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "Kostnaden för en given AI-kapacitetsnivå har fallit cirka 13 gånger per år sedan 2023 – fyra gånger snabbare än DNA-sekvensering och sex gånger snabbare än beräkningskraft.",
+    "original": "In The plunging price of thought , we showed that, at a given level of AI capability, cost has fallen about 13× per year since 2023, four times faster than DNA sequencing, six times faster than compute, and 18 times faster than lithium batteries.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-inference-swarm": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "En svärm på 32 agenter löste ungefär lika många forskningsmatematikproblem som en ensam lång körning (median 21 dagar), men på kortare väggtid.",
+    "original": "A 32-agent swarm solved about as many problems as a single long trajectory, which ran for a median of 21 days, and did so in less wall-clock time.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-rubin": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "Epoch AI uppskattar att Nvidia skeppade omkring 200 000 Rubin-GPU:er till och med oktober 2026, motsvarande cirka 1,8 miljoner H100.",
+    "original": "In our latest hardware update , we estimated that Nvidia shipped around 200,000 of its latest-generation Rubin GPUs through October 2026, the compute equivalent of about 1.8 million H100s.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-euv": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "Nvidias AI-chip förbrukade enligt Epoch AI:s uppskattning 6–9 procent av världens EUV-kapacitet 2026, upp från omkring 1 procent 2023.",
+    "original": "We estimate that Nvidia AI chips consumed 6 to 9% of the world’s extreme ultraviolet lithography (EUV) capacity in 2026, up from about 1% in 2023.",
+    "kontrollerad": "2027-01-02"
+  },
+  "ep-dc-median": {
+    "kalla": "ep-brief-20270102",
+    "vem": "Elliot Stewart, Epoch AI",
+    "text": "Bland 65 spårade AI-datacenter är mediantiden för att nå 100 MW IT-effekt 31 månader, med spann från cirka fyra månader till nästan fem år.",
+    "original": "Across 65 sites, we estimate the median time to reach 100 MW of IT power is 31 months. Importantly, there is a lot of variance: the fastest site reached 100 MW in about four months, while another hasn’t reached it in nearly five years.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-suit-filing": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware",
+    "text": "De två tidigare Groq-ingenjörerna Benjamin Serebrin och Joshua Rubin stämde bolaget i slutet av september i Delaware Court of Chancery med krav på att affären ska ses som en försäljning utan aktieägaromröstning.",
+    "original": "Two of Groq’s former engineers, Benjamin Serebrin and Joshua Rubin, who owned shares in it, filed the suit in late September , claiming the board sold the company to Nvidia without the shareholder vote the law requires, and that some insiders received special benefits.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-deal-terms": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware",
+    "text": "I december 2025 avtalade Nvidia om att betala Groq 17 miljarder USD för att licensiera chiptekniken samt avsätta 3 miljarder USD i Nvidia-aktier till anställda som gick över.",
+    "original": "In December 2025, Nvidia agreed to pay Groq $17 billion to license its chip technology , setting aside $3 billion in its own stock for Groq employees who joined.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-migration": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware",
+    "text": "På papperet behöll Groq sin teknik, men enligt stämningsansökan lämnades lite kvar i praktiken sedan 150–200 ingenjörer och grundaren och vd:n Jonathan Ross gått över till Nvidia.",
+    "original": "On paper, Groq kept the technology and can license it to others, but the suit says little was actually left in practice, with 150 to 200 engineers and founder-CEO Jonathan Ross making the migration.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-delaware-law": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware",
+    "text": "Enligt Delawares bolagsrätt krävs majoritetsbeslut bland aktieägarna innan ett bolag säljer alla eller i huvudsak alla sina tillgångar.",
+    "original": "Under Delaware law, holders of a majority of the stock have to approve before a company sells all, or substantially all, of its assets, which the suit says the deal actually did.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-defense": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Groqs avvisningsyrkande, återgivet av Tom's Hardware",
+    "text": "Groq hävdar att varje steg godkändes separat av en annorlunda sammansatt styrelse under åtta månader och därefter bekräftades av aktieägarna.",
+    "original": "Rather, each step was “separately approved by a differently composed board over eight months and ratified by stockholders,” the motion says.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-prior-val": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware (återger Groqs avvisningsyrkande)",
+    "text": "Groq framhåller att licensen på 17 miljarder USD var nästan 2,5 gånger högre än bolagets värdering på cirka 6,9 miljarder USD i september 2025.",
+    "original": "As for the price, Groq says its board negotiated Nvidia up to $17 billion, “nearly two and a half times Groq’s prior valuation,” taking reasonable steps to maximize the value. Groq had only been valued at around $6.9 billion as of September 2025.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-ratification": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware",
+    "text": "Aktieägarnas skriftliga godkännande i februari kom sex veckor efter att licensaffären avslutats, när den enligt kärandena inte längre kunde göras ogjord.",
+    "original": "The February approval came six weeks after the license closed, when it “could no longer be undone,” when a vote should have been required first.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-llc-val": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware",
+    "text": "Kärandena kallar slututbetalningen när Groq blev LLC för en låg värdering och pekar på att LLC:t värderades till 3,5 miljarder USD mindre än två månader senare.",
+    "original": "The suit calls that final payout a lowball, gesturing to the $3.5 billion valuation the LLC got less than two months later.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-ftc-doj": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware",
+    "text": "Den 17 december 2026 slog FTC och DOJ fast att så kallade ”reverse acquihires” normalt ska behandlas som tillgångsförvärv även när licensen är icke-exklusiv.",
+    "original": "Just two weeks ago, on Dec. 17, the Federal Trade Commission (FTC) and Department of Justice (DOJ) issued a statement on “reverse acquihires,” or deals that pair a technology license with the hiring of key staff. Ordinarily, these will be treated as buying assets, even in cases like Groq’s where the license is non-exclusive.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gq-lpx-cloud": {
+    "kalla": "gq-th-dismiss",
+    "vem": "Shane Downing, Tom's Hardware",
+    "text": "Groq är nu främst ett AI-molnbolag som hyr ut beräkningskraft, och nye vd:n Sachin Gupta uppger att bolaget ska ta in Nvidias Groq 3 LPX-system 2027.",
+    "original": "Groq itself is now mainly an AI cloud company that rents out compute. Sachin Gupta, who became CEO last month, says it will add Groq 3 LPX systems in 2027. This would mean that the company will be running Nvidia’s version of its own technology.",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-filing": {
+    "kalla": "uf-th-lawsuit",
+    "vem": "Andrew Heinzman, Tom's Hardware",
+    "text": "Den 30 december 2026 lämnade Ryan Boswell (Texas) och James Downey (Michigan) in en föreslagen grupptalan mot Anthropic.",
+    "original": "Ryan Boswell of Texas and James Downey of Michigan, represented by Hall Attorneys and Cutter Law, filed a proposed class action lawsuit against Anthropic on December 30.",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-capabilities": {
+    "kalla": "uf-th-lawsuit",
+    "vem": "Andrew Heinzman, Tom's Hardware",
+    "text": "Det dolda telemetriverktyget Umber Finch kunde logga hårdvaru-ID, nätverksdetaljer och sessionsaktivitet inklusive musrörelser och tangenttryckningar.",
+    "original": "This hidden telemetry tool could log hardware identifiers, network details, and session activity, including mouse movements and keypresses.",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-anthropic-response": {
+    "kalla": "uf-th-lawsuit",
+    "vem": "Anthropic, återgivet av Tom's Hardware",
+    "text": "Anthropic hävdar att Umber Finch var ett bedrägeritest på färre än 10 procent av alla Claude-konton den 15–27 december, men medger att koden var bredare än testet krävde.",
+    "original": "Anthropic maintains that Umber Finch was a \"fraud prevention test\" that ran across \"fewer than 10%\" of all Claude accounts from December 15 to 27. However, the company conceded that Umber Finch code was \"broader than the test required\" and could have allowed access to data that the company chose not to collect.",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-sift": {
+    "kalla": "uf-th-lawsuit",
+    "vem": "Andrew Heinzman, Tom's Hardware",
+    "text": "Stämningen kommer samtidigt som Anthropic kritiseras för att ha skickat användardata till tredjepartstjänsten Sift via dold CNAME-cloaking.",
+    "original": "News of the class action lawsuit arrives as Anthropic faces a new wave of criticism for routing user data to Sift , a third-party fraud-prevention service, through an undisclosed CNAME cloaking system.",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-counts": {
+    "kalla": "uf-th-lawsuit",
+    "vem": "Andrew Heinzman, Tom's Hardware",
+    "text": "Den 56 sidor långa stämningsansökan lämnades in i Northern District of California och omfattar 11 rättsliga grunder enligt lagstiftning i Kalifornien, Michigan och Texas.",
+    "original": "Filed in the Northern District of California, the 56-page complaint pleads 11 causes of action under California, Michigan, and Texas law.",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-osmani": {
+    "kalla": "uf-th-lawsuit",
+    "vem": "Addy Osmani, Anthropic, återgiven av Tom's Hardware",
+    "text": "Anthropic-medarbetaren Addy Osmani sade att testet stängdes av men antydde att tester kan återupptas om bolaget väljer att göra det till en del av sitt missbruksskydd.",
+    "original": "Addy Osmani, a Member of Technical Staff at Anthropic, responded to the post to explain Umber Finch's purpose. He shared that the test was \"turned off\" but suggested that testing may resume in the future if Anthropic decides to \"make this part of our abuse prevention.\"",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-exclusions": {
+    "kalla": "uf-th-lawsuit",
+    "vem": "Anthropic, återgivet av Tom's Hardware",
+    "text": "Anthropic uppger att Team-, Enterprise- och Government-konton inte omfattades av testet och att insamlade data ska raderas med förbehåll för lagstadgad arkivering.",
+    "original": "It clarified that Team, Enterprise, and Government accounts were not included in Umber Finch testing. Anthropic also said that it would delete information collected by Umber Finch while observing any necessary legal retention.",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-classes": {
+    "kalla": "uf-th-lawsuit",
+    "vem": "Andrew Heinzman, Tom's Hardware",
+    "text": "Stämningen omfattar enbart Free-, Pro-, Max- och Ultra-användare i Claude Desktop; webb-, mobil- och API-användare samt Team- och Enterprise-konton är undantagna.",
+    "original": "Only users on Free, Pro, Max, and Ultra plans are covered by the complaint. Those on Team and Enterprise accounts, as well as those who exclusively accessed Claude through a browser, mobile app, or API, are excluded.",
+    "kontrollerad": "2027-01-02"
+  },
+  "uf-policy-optout": {
+    "kalla": "uf-anthropic-privacy",
+    "vem": "Anthropic, Privacy Policy (gällande 2026-12-10)",
+    "text": "Även efter opt-out använder Anthropic in- och utdata för modellförbättring om konversationer eller konton flaggas för säkerhetsgranskning eller rapporteras av användaren, och automatiserade system inklusive AI-modeller kan granska aktiviteten.",
+    "original": "Even if you opt-out, we will use Inputs and Outputs for model improvement when: (i) your conversations or account are flagged for safety review to improve our ability to detect harmful content, enforce our policies, or advance AI safety research, or (ii) you've explicitly reported the materials to us (for example via our feedback mechanisms). We may use automated systems, including AI models, to review activity across your conversations and account for potential harm.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-speed-bump": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "FTC:s klagomål, återgivet av The Guardian",
+    "text": "Enligt FTC:s klagomål från den 16 december beskrev Google-anställda användarsamtycke som ett ”farthinder” för bolagets tillväxtambitioner.",
+    "original": "“Google’s employees characterized consent as a ‘speed bump’ that would slow its user acquisition ambitions,” read a Federal Trade Commission complaint against Google, filed on 16 December alongside an agreement to settle.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-settlement-size": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Johana Bhuiyan, The Guardian",
+    "text": "Förlikningen på 1 miljard USD är den största någonsin under COPPA och tvingar Google att erbjuda skolor en version av Google Search utan Gemini.",
+    "original": "Google’s $1bn settlement with the FTC is the largest by far under Coppa and came with a major concession. After nationwide pushback from schools, advocacy groups and legislators, the company also agreed to allow schools to use a version of Google search that does not include Gemini.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-google-reply": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Jose Castaneda, Google, via The Guardian",
+    "text": "Googles talesperson hävdar att FTC plockat ut citat selektivt och att bolaget inte delar myndighetens bild av sina säkerhets- och integritetsprocesser.",
+    "original": "Company spokesperson Jose Castaneda said the FTC cherrypicked quotes in its complaint and that Google didn’t agree with the agency’s characterization of the firm’s safety and privacy processes.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-admin-email": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Johana Bhuiyan, The Guardian",
+    "text": "I juni 2025 mejlade Google 1 miljon skoladministratörer om att Gemini skulle aktiveras som standard för elever, men enligt FTC läste endast cirka en fjärdedel utskicket.",
+    "original": "In June 2025, the company notified 1 million school administrators that students would be able to chat with Gemini by default when they used Google’s education platform. Only about a quarter of the administrators Google emailed read the disclosure, the FTC alleged",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-child-99": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Johana Bhuiyan, The Guardian",
+    "text": "När Google i oktober 2025 stängde av AI som standard för övervakade barnkonton förblev Gemini avstängt på 99 procent av kontona ännu i maj 2026.",
+    "original": "In October 2025, Google turned AI off by default for child-supervised accounts after hearing from the FTC. By May 2026, Gemini remained off for 99% of child-supervised accounts, the FTC said.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-16k-students": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Johana Bhuiyan, The Guardian",
+    "text": "Vid slutet av läsåret 2024/2025 använde högst 16 000 elever Gemini via skolkonton i USA, av totalt 170 miljoner elever och lärare i Google Workspace for Education.",
+    "original": "At the end of the 2024 to 2025 school year, months after Gemini first became available to students over 13, the number of students who used Gemini as part of their school accounts topped out at just 16,000 across the US. That’s a drop in the bucket of the combined 170 million students and teachers who use Google workspace for education.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-nov-ultimatum": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Johana Bhuiyan, The Guardian",
+    "text": "I november meddelade Google att skolor som valde bort bolagets AI-verktyg inte fick använda Google Search alls.",
+    "original": "In November, the company announced schools that opted out of using its AI tools could not use Google search at all . AI was too deeply integrated into search, company representatives claimed.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-nyc-moratorium": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Zohran Mamdani, borgmästare i New York, via The Guardian",
+    "text": "New Yorks borgmästare Zohran Mamdani införde ett ettårigt AI-moratorium i förskoleklass till årskurs 8 och anklagade Google för att utnyttja sin monopolställning i kommunala skolor.",
+    "original": "New York City’s mayor, Zohran Mamdani , who passed a one-year moratorium on any AI use in NYC schools from kindergarten to eighth grade, said Google was “trying to use its monopoly power to force AI into our public schools”.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-pizzo": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Tracy Pizzo, tidigare chef för Responsible AI på Google, via The Guardian",
+    "text": "Tracy Pizzo menar att barn- och ungdomsprodukter låter Google nå användare som i teorin saknar eget val.",
+    "original": "Developing AI products for teens and children enables Google to “reach folks who theoretically have no choice in the matter”, said Tracy Pizzo, a former managing director of Responsible AI at Google.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gf-steyer": {
+    "kalla": "gf-guardian-ftc",
+    "vem": "Jim Steyer, vd Common Sense Media, via The Guardian",
+    "text": "Common Sense Medias vd Jim Steyer kallar FTC-uppgörelsen för en vändpunkt där techbolagen underskattat allmänhetens motstånd.",
+    "original": "Jim Steyer, the CEO of Common Sense Media, said Google and big tech are used to being able to get their way but they “underestimated the public response”, to their approach to AI in schools, he said. Steyer said the FTC judgment was a “watershed moment”.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gp-no-train": {
+    "kalla": "gp-gcp-governance",
+    "vem": "Google Cloud",
+    "text": "På Google Clouds Gemini-plattform används kunddata inte för att träna eller finjustera AI-modeller utan föregående tillstånd eller instruktion.",
+    "original": "Google won't use your data to train or fine-tune any AI/ML models without your prior permission or instruction. This applies to all managed models on the Gemini platform, including GA and pre-GA models.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gp-eu-residency": {
+    "kalla": "gp-gcp-residency",
+    "vem": "Google Cloud",
+    "text": "EU multi-region (eu) garanterar datalokalitet strikt inom EU:s medlemsstater; Storbritannien och Schweiz ingår inte.",
+    "original": "Note: The European Union multi-region ( eu ) endpoint strictly covers data residency within EU member states. Geographies outside the European Union political boundary, including the United Kingdom and Switzerland, are excluded from this endpoint.",
+    "kontrollerad": "2027-01-02"
+  },
+  "gp-global-no-res": {
+    "kalla": "gp-gcp-residency",
+    "vem": "Google Cloud",
+    "text": "Anrop till globala endpoints kan behandlas i vilken Google Cloud-region som helst och ger därför ingen garanti för datalokalitet.",
+    "original": "Requests submitted to a global endpoint may be processed in any Google Cloud location around the world, and therefore don't provide any data residency guarantees.",
+    "kontrollerad": "2027-01-02"
+  },
+  "co-docs-prices": {
+    "kalla": "co-anthropic-docs",
+    "vem": "Anthropic",
+    "text": "Enligt Anthropics officiella modelldokumentation kostar Claude Opus 5.6 4 USD per miljon input-tokens och 20 USD per miljon output-tokens (Fable 5.2: 8/40 USD; Sonnet 5.6: 2/10 USD; Haiku 5.5: från 0,10/0,50 USD).",
+    "original": "Pricing $8 / input MTok $40 / output MTok $4 / input MTok $20 / output MTok $2 / input MTok $10 / output MTok From $0.10 / input MTok From $0.50 / output MTok",
+    "kontrollerad": "2027-01-02"
+  },
+  "co-docs-retire": {
+    "kalla": "co-anthropic-docs",
+    "vem": "Anthropic",
+    "text": "Tidigaste avvecklingsdatum för Claude Opus 5.6 är enligt Anthropic den 21 december 2027.",
+    "original": "Retirement Not sooner than November 9, 2027 Not sooner than December 21, 2027 Not sooner than December 21, 2027 Not sooner than October 7, 2027",
+    "kontrollerad": "2027-01-02"
+  },
+  "co-aa-index": {
+    "kalla": "g5-aa-opus56",
+    "vem": "Artificial Analysis",
+    "text": "Claude Opus 5.6 (Max, Default Fallback) får 65 poäng på Artificial Analysis Intelligence Index (#1 av 77) och genererar i snitt 200 000 output-tokens per uppgift (median 57 000).",
+    "original": "Claude Opus 5.6 (Max, Default Fallback) scores 65 on the Artificial Analysis Intelligence Index, placing it well above average among other models with a blended price above $1 per 1M tokens (median: 48). When evaluating the Intelligence Index, it generated 200k output tokens per task, which is very verbose in comparison to the median of 57k.",
+    "kontrollerad": "2027-01-02"
+  },
+  "co-aa-price": {
+    "kalla": "g5-aa-opus56",
+    "vem": "Artificial Analysis",
+    "text": "Priset för Claude Opus 5.6 är 4,00 USD/MTok in och 20,00 USD/MTok ut, med en genomsnittlig kostnad på 11,54 USD per uppgift i Intelligence Index.",
+    "original": "Pricing for Claude Opus 5.6 (Max, Default Fallback) is $4.00 per 1M input tokens (somewhat expensive, median: $2.00) and $20.00 per 1M output tokens (somewhat expensive, median: $10.00). On average, it costs $11.54 per task to evaluate Claude Opus 5.6 (Max, Default Fallback) on the Intelligence Index.",
+    "kontrollerad": "2027-01-02"
+  },
+  "co-aa-spec": {
+    "kalla": "g5-aa-opus56",
+    "vem": "Artificial Analysis",
+    "text": "Modellen tar text och bild som input, ger text som output och har ett kontextfönster på 1 miljon tokens.",
+    "original": "The model supports text and image input, outputs text, and has a 1M tokens context window.",
+    "kontrollerad": "2027-01-02"
+  },
+  "co-aa-perf": {
+    "kalla": "g5-aa-opus56",
+    "vem": "Artificial Analysis",
+    "text": "Genomsnittlig tidsåtgång per Intelligence Index-uppgift är 27,9 minuter (median för jämförbara modeller: 8,2 minuter), med 119 tok/s och 154,51 s TTFA.",
+    "original": "At 27.9 minutes per Intelligence Index task, Claude Opus 5.6 (Max, Default Fallback) is notably slow compared with the median of 8.2 minutes for comparable models (lower is better).",
+    "kontrollerad": "2027-01-02"
+  },
+  "co-gcp-zdr": {
+    "kalla": "gp-gcp-governance",
+    "vem": "Google Cloud",
+    "text": "På Google Clouds Gemini-plattform klassas Claude Opus 5.6 som Advanced AI och omfattas därför som standard av upp till 30 dagars loggning av prompter och svar för säkerhets- och missbruksgranskning.",
+    "original": "However, Claude Opus 5.6, Claude Fable models, Claude Mythos models, and any Claude model with CVP enabled are designated as Advanced AI under the Advanced AI Safety Addendum . Consequently, Google Cloud logs prompts and responses for these models by default. This data is retained for up to 30 days to conduct safety and abuse monitoring.",
+    "kontrollerad": "2027-01-02"
   }
 }

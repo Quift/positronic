@@ -88,6 +88,10 @@
       "text": "Trots utbyggda enterprise-kontroller kring [[identitet, nätverk och SIEM-loggning|sxsec-layers]] saknar bolaget regional datalagring utanför USA – [[data residency är endast amerikansk|sxsec-us-only]]. På ljudsidan tvingas [[AudioSeal-vattenmärkning alltid på i EU, EES och Kalifornien|sxsec-wm-eu-mandate]]. Samtidigt visar statusloggen flera timslånga avbrott under hösten och vintern, senast [[5 timmar och 13 minuter den 28 december|sxops-dec28-outage]]."
     },
     {
+      "rubrik": "Orbital AI-infrastruktur: Starmind och Kyber Galaxy",
+      "text": "Utanför själva AI-labbet beviljades SpaceX den [[25 november 2026|sc-sx-adopted]] ett villkorat FCC-tillstånd (DA 26-1273) för reserv-TT&C till [[1 000 000 Starmind-satelliter|sc-sx-grant]], med [[efterskänkt borgenkrav|sc-sx-bond-waived]] och milstolpar fram till [[25 november 2040|sc-sx-milestones-2040]]. Den 1 december 2026 lanserade bolaget tillsammans med Nvidia rymdplattformen [[Kyber Galaxy (72 Rubin-GPU:er och 36 Vera-CPU:er)|sc-nv-kyber]] för Starmind. Beslutet har begärts omprövat av [[DarkSky International, Environment America och PEER|sc-ds-petition]], och FCC [[sköt upp prövningen av alternativa avvecklingsbanor|sc-sx-deferred]]."
+    },
+    {
       "rubrik": "Öppna kunskapsluckor",
       "text": "Bolaget har ännu inte publicerat [[modellkort för Grok 5|g5-sx-model-card]], MFU eller exakta precisionsval. Värdering redovisas inte i de granskade primärkällorna, och oberoende verifiering av huruvida SOC 2-rapporterna täcker alla nya molnagentytor saknas offentligt."
     }
@@ -103,6 +107,11 @@
     }
   ],
   "andringar": [
+    {
+      "datum": "2027-01-02",
+      "text": "Uppdaterad med FCC:s Starmind-beslut (DA 26-1273) för 1 000 000 satelliter och Nvidias Kyber Galaxy-samarbete.",
+      "artikel": "starcloud-fcc-88000-orbitala-ai-satelliter"
+    },
     {
       "datum": "2027-01-01",
       "text": "Profil skapad med verifierade uppgifter om Grok 5 Beta, API-uppdateringar, driftstatus och EU-villkor.",

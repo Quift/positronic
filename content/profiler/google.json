@@ -1,0 +1,78 @@
+{
+  "id": "google",
+  "led": "marknad",
+  "lins": "ai_lab",
+  "namn": "Google",
+  "kort": "Google",
+  "roll": "Amerikanskt AI-labb och molnleverantör bakom Gemini-modellerna, Google Cloud och Google Search.",
+  "ingress": "Google förenar bred konsumentdistribution genom Search och Workspace for Education med företagsplattformen Google Cloud Vertex AI (Gemini platform). I december 2026 drabbades bolaget både av ett intrång i en molntestmiljö och av en rekordförlikning på 1 miljard USD med FTC rörande samtycke för Gemini i skolor.",
+  "lage": [
+    {
+      "namn": "Flaggskeppsmodell",
+      "varde": "Gemini 4 Carbon",
+      "not": "4,00 / 20,00 USD per MTok; upp till 1M tokens",
+      "belagg": "g4-carbon-beskrivning"
+    },
+    {
+      "namn": "EU-datapolicy",
+      "varde": "EU multi-region (eu)",
+      "not": "Ingen träning på kunddata som standard; UK och Schweiz undantagna",
+      "belagg": "gp-eu-residency"
+    },
+    {
+      "namn": "Träningsrestriktion (Cloud)",
+      "varde": "Ej utan tillstånd",
+      "not": "Gäller samtliga hanterade modeller på Gemini-plattformen",
+      "belagg": "gp-no-train"
+    },
+    {
+      "namn": "Globala endpoints",
+      "varde": "Ingen lokalitetsgaranti",
+      "not": "Anrop kan bearbetas i valfri Google Cloud-region",
+      "belagg": "gp-global-no-res"
+    },
+    {
+      "namn": "Värdering (offentlig)",
+      "varde": "Börsnoterat (Alphabet)",
+      "not": "Ej angiven som separat AI-labbvärdering i verifierade källor",
+      "belagg": "g4-alphabet-nasdaq"
+    },
+    {
+      "namn": "FTC-förlikning (COPPA)",
+      "varde": "1 mdr USD",
+      "not": "Dec 2026; skolor får Search utan Gemini",
+      "belagg": "gf-settlement-size"
+    }
+  ],
+  "avsnitt": [
+    {
+      "rubrik": "Datastyrning i Google Cloud kontra konsumenttjänster",
+      "text": "På företagsplattformen Gemini platform (Vertex AI) förbinder sig Google att [[inte använda kunddata för att träna eller finjustera AI-modeller utan tillstånd|gp-no-train]]. Kunder som väljer EU multi-region (`eu`) får [[datalokalitet strikt inom EU:s medlemsstater – Storbritannien och Schweiz undantas|gp-eu-residency]], medan anrop via [[globala endpoints saknar lokalitetsgaranti|gp-global-no-res]]."
+    },
+    {
+      "rubrik": "FTC-uppgörelsen och skolvillan",
+      "text": "På konsument- och skolsidan slutade 2026 i skarp regulatorisk friktion. Google ingick i december [[en rekordförlikning på 1 miljard USD under COPPA|gf-settlement-size]] efter att ha aktiverat Gemini som standard för elever och barn under 13. Enligt FTC förblev Gemini avstängt på [[99 procent av övervakade barnkonton|gf-child-99]] när det inte slogs på automatiskt."
+    },
+    {
+      "rubrik": "Säkerhet och modellstatus",
+      "text": "Toppmodellen [[Gemini 4 Carbon (4,00/20,00 USD/MTok)|g4-carbon-pris]] rullades ut i november 2026 tillsammans med snabbare syskonmodellen Gemini 4 Hydrogen. Den 24–25 december 2026 drabbades bolaget av [[ett intrång i en fristående molntestmiljö för Gemini|g4-datum-miljo]], där angriparen fick med sig kopior av kod men inga tecken på kunddataåtkomst rapporterades."
+    }
+  ],
+  "harnast": [
+    {
+      "nar": "2027",
+      "text": "Utrullning av Google Search utan Gemini / AI Overviews för amerikanska skolor enligt FTC-förlikningen."
+    },
+    {
+      "nar": "Öppen fråga",
+      "text": "Om Google publicerar ett entydigt besked kring huruvida modellvikter berördes i julintrånget 2026."
+    }
+  ],
+  "andringar": [
+    {
+      "datum": "2027-01-02",
+      "text": "Profil skapad med verifierad Vertex AI-datapolicy, Gemini 4 Carbon-status och FTC-förlikningen på 1 miljard USD.",
+      "artikel": "google-ftc-1-miljard-forlikning-gemini-skolor"
+    }
+  ]
+}

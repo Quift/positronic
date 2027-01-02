@@ -1,0 +1,227 @@
+{
+  "slug": "starcloud-fcc-88000-orbitala-ai-satelliter",
+  "led": "infrastruktur",
+  "profiler": [
+    "starcloud-orbital-datacenter",
+    "spacex"
+  ],
+  "etikett": "Orbital AI-infrastruktur",
+  "rubrik": "FCC ger Starcloud ram för 88 000 satelliter – men bara som reservradio",
+  "ingress": "Amerikanska FCC:s Space Bureau beviljade den 31 december 2026 Starcloud ett villkorat tillstånd för upp till 88 000 satelliter för AI-datacenter i rymden, bara veckor efter SpaceX:s godkännande för 1 000 000 Starmind-satelliter. Men beslutet gäller strikt oskyddad reservradio i Ka-bandet för högst cirka 200 satelliter samtidigt, med efterskänkt borgenkrav och avvisad miljöprövning. Mot bolagets egna energikalkyler står oberoende modeller som landar på mer än dubbla kostnaden jämfört med markbunden gaskraft.",
+  "kort": "Borgenkrav och miljöprövning slopas, medan oberoende kalkyler dömer ut rymdekonomin.",
+  "publicerad": "2027-01-02",
+  "uppdaterad": "2027-01-02",
+  "instrument": {
+    "typ": "panel",
+    "titel": "Jätteram på papperet – men smalt tillstånd och dyr oberoende kalkyl",
+    "rutor": [
+      {
+        "namn": "Beslut",
+        "matare": {
+          "slag": "kalender",
+          "dagar": [
+            27,
+            28,
+            29,
+            30,
+            31
+          ],
+          "markerade": [
+            31
+          ]
+        },
+        "varde": "31 dec",
+        "under": "FCC DA 26-1400 · villkorat",
+        "belagg": "sc-fcc-adopted"
+      },
+      {
+        "namn": "Orbital LCOE",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.89,
+          "min": "0",
+          "max": "1 000 USD/MWh"
+        },
+        "varde": "891 USD/MWh",
+        "under": "McCalip · exkl. GPU:er",
+        "belagg": "sc-mccalip-orbital"
+      },
+      {
+        "namn": "Borgenkrav",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Efterskänkt",
+        "under": "§25.165 · milstolpar 2033–2040",
+        "belagg": "sc-fcc-bond-waived"
+      },
+      {
+        "namn": "NEPA-prövning",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Avslagen",
+        "under": "Ingen samlad miljöprövning",
+        "belagg": "sc-fcc-nepa-deny"
+      }
+    ],
+    "not": "Visaren visar Andrew McCalips basmodell för 1 GW orbital sol under 5 år exklusive GPU:er (891 USD/MWh vid 1 000 USD/kg uppskjutning), mot 398 USD/MWh för markbunden CCGT i samma kalkyl."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "På årets sista dag beviljade amerikanska FCC:s Space Bureau Starcloud ett villkorat tillstånd (DA 26-1400, anropssignal [[S00803|sc-fcc-callsign]]) för [[upp till 88 000 NGSO-satelliter som ska drivas som distribuerat AI-datacenter i rymden|sc-fcc-grant]]. Beslutet har gett rubriker om rymdbaserade superkluster, men själva licensen är långt smalare än antalet satelliter antyder: den gäller enbart reserv- och nödkommunikation (TT&C) i Ka-bandet på [[fem solsynkrona skal mellan 600 och 850 km höjd|sc-fcc-shells]]."
+    },
+    {
+      "typ": "text",
+      "text": "Enligt Starclouds egen redovisning till myndigheten avser bolaget i normalläge att driva [[noll satelliter samtidigt i Ka-bandet utom vid nödlägen|sc-fcc-kaband-zero]] och väntas [[högst 200 satelliter sända samtidigt|sc-fcc-kaband-200]]. Tillståndet ges på [[oskyddad basis utan rätt att kräva störningsskydd eller störa andra operatörer|sc-fcc-unprotected]]. Primär datatrafik förutsätts i stället gå via optiska laserlänkar som faller utanför FCC:s radiospektrumprövning."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Regulatoriskt optionsvärde utan borgenkrav"
+    },
+    {
+      "typ": "text",
+      "text": "Det verkliga skiftet sker inte i omloppsbana ännu, utan i hur amerikanska myndigheter delar ut regulatoriska ramar. FCC [[befriade Starcloud från det vanliga borgenkravet i § 25.165|sc-fcc-bond-waived]] och lade ut en utdragen tidtabell under nya del 100-regler: [[en satellit senast 30 december 2033|sc-fcc-milestones-2033]], [[10 procent (8 800 satelliter) senast 2035|sc-fcc-milestones-2035]], [[50 procent (44 000 satelliter) senast 2038|sc-fcc-milestones-2038]] och [[hela konstellationen senast 30 december 2040|sc-fcc-milestones-2040]]. Själva [[licensperioden på 15 år börjar dessutom ticka först när den första satelliten certifieras i bana|sc-fcc-term]]."
+    },
+    {
+      "typ": "text",
+      "text": "Mönstret sattes drygt fem veckor tidigare. Den [[25 november 2026|sc-sx-adopted]] gav Space Bureau SpaceX grönt ljus för [[reserv-TT&C till 1 000 000 Starmind-satelliter (DA 26-1273)|sc-sx-grant]], även det med [[efterskänkt borgenkrav|sc-sx-bond-waived]] och milstolpar mellan [[november 2033|sc-sx-milestones-2033]] och [[november 2040|sc-sx-milestones-2040]]. FCC [[avslog avslagsyrkanden från Viasat, Kuiper Systems och American Astronomical Society|sc-sx-petitions-denied]] och förklarade att myndigheten inte tänker [[ersätta privata företags bedömning av affärsmässig bärkraft med sin egen|sc-sx-judgment]]. Samtidigt [[sköt myndigheten upp SpaceX:s begäran om alternativa avvecklingsbanor i brist på underlag|sc-sx-deferred]]."
+    },
+    {
+      "typ": "text",
+      "text": "I Starcloud-beslutet syns också hur tidig tekniken faktiskt är. FCC införde ett extra rapporteringsvillkor för omloppsfel [[av försiktighet efter anomalier på experimentsatelliten Starcloud-1|sc-fcc-anomaly]], som bolaget separat åtagit sig att åtgärda."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Operatörskalkyler mot termodynamisk verklighet"
+    },
+    {
+      "typ": "text",
+      "text": "Bakom ansökningarna ligger ett kraftigt glapp mellan bolagens egna kalkyler och oberoende ingenjörsmodeller. I sitt vitpapper från september 2024 uppger Starcloud att rymdbaserade solfångare når [[över 95 procents kapacitetsfaktor utan dag/natt-cykel eller väder|sc-wp-solar]], att ett 5 GW-datacenter skulle kräva en [[solfångare på cirka 4 gånger 4 km|sc-wp-array]] och att [[10-årskostnaden för 40 MW landar på 8,2 miljoner USD i rymden mot 167 miljoner USD på marken|sc-wp-table]]. Det ger enligt bolaget [[cirka 0,002 USD/kWh|sc-wp-cost]] – men hela kalkylen vilar på antagandet att tunga återanvändbara raketer pressar uppskjutningspriset till [[cirka 30 USD/kg|sc-wp-launch]] (även om bolagets egen text anger 5 miljoner USD per 100 ton, vilket motsvarar 50 USD/kg)."
+    },
+    {
+      "typ": "text",
+      "text": "Redan i november 2026 justerade vd:n Philip Johnston upp bolagets egen siffra i ett blogginlägg till [[cirka 0,005 USD (utan utskriven enhet i meningen)|sc-blog-cost]], samtidigt som han framhöll att ett markbundet 40 MW-kluster enligt bolaget kan förbruka [[över 1 miljon ton vatten om året för kylning|sc-blog-water]] (i vitpappret från 2024 angav bolaget 1,7 miljoner ton över tio år)."
+    },
+    {
+      "typ": "text",
+      "text": "När flygingenjören Andrew McCalip räknar på en generisk 1 GW-anläggning över fem år med dagens marknadsnära antaganden – [[1 000 USD/kg till låg omloppsbana|sc-mccalip-launch]] och [[exklusive själva GPU-hårdvaran|sc-mccalip-nogpu]] – blir bilden en helt annan. Orbital solkraft landar på [[31,2 miljarder USD och ett LCOE på 891 USD/MWh|sc-mccalip-orbital]], mer än dubbelt så dyrt som ett markbundet gaskraftverk (CCGT) på [[14,8 miljarder USD och 398 USD/MWh|sc-mccalip-terr]]. McCalip sammanfattar det som att [[fysiken inte omedelbart fäller idén men att ekonomin är brutal, där bara aggressiva antaganden och full vertikal integration – i praktiken i stort sett SpaceX – når i närheten|sc-mccalip-quote]], och pekar på termiska begränsningar: för att hålla moderna AI-acceleratorers kisel svalt begränsas [[radiatorns yttemperatur till cirka 75 °C|sc-mccalip-thermal]]."
+    },
+    {
+      "typ": "text",
+      "text": "Forskning från HotCarbon '26 (arXiv:2606.26150v2) förstärker bilden av kylningen som systemets flaskhals. I en simulering av en tät 6×6-satellitsvärm blir kärnnoderna värmefällor på [[84,1 °C (357,2 K) mot 71,4 °C (344,5 K) i periferin|sc-hc-temp]]. Med termisk lastbalansering (TLB) ökar forskarna den simulerade [[livslängden med 6,15 procent i svärmkärnan och 1,71 procent i monolitiska utloppsnoder|sc-hc-mttf]] samt lyfter [[monolitisk MFU från 75,1 till 82,7 procent|sc-hc-mfu]] (i svärmen var ökningen marginell, [[0,2 procentenheter från 90,0 till 90,2 procent|sc-hc-mfu-swarm]]). Samtidigt betonar författarna att [[noll koldioxid i drift bara flyttar miljöbördan till raketuppskjutningarnas inbäddade utsläpp och framtida rymdbaserat e-avfall|sc-hc-carbon]]."
+    },
+    {
+      "typ": "varning",
+      "rubrik": "Blanda inte ihop Starcloud och Nvidias Kyber Galaxy",
+      "text": "Flera rubriker kopplar samman Starclouds godkännande med Nvidias nya rymdplattform. Men den 1 december 2026 lanserades [[Kyber Galaxy (72 Nvidia Rubin-GPU:er och 36 Vera-CPU:er)|sc-nv-kyber]] i partnerskap med SpaceX för Starmind – inte som ett bekräftat Starcloud-rack. Nvidia uppger att formatet ger [[samma densitet som markversionen på en tredjedel av storleken|sc-nv-size]], men pressmeddelandet saknar uppgifter om minneskapacitet, bandbredd, TDP, processnod och styckpris. Elon Musk hävdar att [[rymden blir den mest ekonomiskt attraktiva platsen för beräkning när Starship blir helt återanvändbar|sc-nv-musk]], men några oberoende driftdata från omloppsbana finns ännu inte."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Tillsynsgapet växer – och Europa står på en annan skala"
+    },
+    {
+      "typ": "text",
+      "text": "Den tredje konfliktlinjen handlar om vad som händer när hundratusentals satelliter godkänns en aktör i taget. I DA 26-1400 slår FCC fast att [[varken del 25 eller del 100 bedömer kollisionsrisk på samlad nivå|sc-fcc-no-aggregate]], [[avslår DarkSkys begäran om miljöprövning (PEIS) under NEPA|sc-fcc-nepa-deny]] – även under nuvarande regler med hänvisning till att [[raketuppskjutningars utsläpp ligger utanför FCC:s mandat och återinträdeseffekter ses som spekulativa|sc-fcc-nepa-caveat]] – och konstaterar att reglerna [[inte omfattar skydd av optisk astronomi|sc-fcc-astronomy]] utöver frivilliga åtaganden."
+    },
+    {
+      "typ": "text",
+      "text": "Mot det står två tunga invändningar. Policyorganisationen Secure World Foundation lämnade den 30 november in fyra formella FCC-yttranden (gällande SpaceX, Starcloud, Blue Origin och Cowboy Space) med krav på [[systemnivåanalyser av kumulativ kollisionsrisk, avveckling och aggregerade störningar|sc-swf-filing]] samt en [[parallell Notice of Inquiry om externaliteter för mycket stora konstellationer|sc-swf-noi]]. Samtidigt [[begärde DarkSky International, Environment America och PEER (med Earthjustice som ombud) omprövning av SpaceX:s miljonbeslut den 23 december|sc-ds-petition]]. De pekar på att dagens [[cirka 17 000 satelliter i omloppsbana|sc-ds-17k]] skulle [[mångdubblas omkring 60 gånger utan miljöprövning|sc-ds-60x]], och DarkSkys vd Ruskin Hartley varnar för [[en permanent förändrad natthimmel med förödande effekter på samhällen och djurliv|sc-ds-hartley]]."
+    },
+    {
+      "typ": "text",
+      "text": "Kontrasten mot Europa är slående. Medan amerikanska aktörer säkrar spektrumoptioner för tiotusentals och en miljon satelliter, tog tyska NeuralSat (Würzburg) den 23 december ett blygsamt men konkret steg: ett kontrakt med bulgariska EnduroSat för demonstratorn Neuron-0, [[en 16U CubeSat planerad till fjärde kvartalet 2027 med SpaceX Transporter-22|sc-es-launch]], finansierad av en [[pre-seed-runda på 2,9 miljoner euro inför ett planerat nätverk på 72 satelliter till 2032|sc-es-neuron]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Vad svenska företags- och teknikledare bör ta med sig"
+    },
+    {
+      "typ": "text",
+      "text": "För svenska bolag som planerar AI-kapacitet för 2027–2030 är orbitala datacenter inget alternativ till markbundna hallar, utan en långsiktig optionsmarknad driven av amerikanska regulatoriska undantag. Besluten visar däremot hur desperat branschen letar efter vägar runt markbundna flaskhalsar kring elnät, vatten och långsamma tillståndsprocesser – samma friktion som nu syns i lokala överklaganden och politisk oro kring svenska datacenteretableringar. Den praktiska slutsatsen i år är att behandla rubriker om 88 000 eller 1 000 000 AI-satelliter som optionsrättigheter till 2040, inte som leveranssäker beräkningskraft, och följa två konkreta kontrollpunkter: om FCC tvingas till kumulativa miljö- och kollisionsprövningar, och när uppskjutningskostnad samt oberoende termisk driftdata faktiskt presenteras."
+    }
+  ],
+  "teknik": {
+    "titel": "Varför vakuumkylning och reservradio styr orbitala datacenter",
+    "steg": [
+      {
+        "namn": "Endast strålningskylning",
+        "text": "I vakuum saknas luft och vatten för konvektion. All spillvärme från GPU:er och absorberat solljus måste strålas ut via stora radiatorer, vars yttemperatur enligt McCalip behöver hållas kring 75 °C."
+      },
+      {
+        "namn": "Termisk överhörning i svärm",
+        "text": "AI-träning med låg latens tvingar noderna tätt ihop. I HotCarbon '26-simuleringen blockerar satelliter i en 6×6-svärm varandras sikt mot kall rymd, vilket pressar kärntemperaturen till 84,1 °C mot 71,4 °C i kanten."
+      },
+      {
+        "namn": "Optisk drift, smal reservradio",
+        "text": "FCC-tillstånden omfattar bara oskyddad reserv-TT&C i Ka-bandet (i normalläge noll och max cirka 200 satelliter samtidigt enligt Starclouds egen uppskattning). Själva datatrafiken förutsätts gå via laserlänkar som ännu saknar bevisad megakonstellationsdrift."
+      }
+    ],
+    "avvagning": "En solsynkron gryning–skymning-bana (dawn-dusk SSO) ger enligt bolagen nära kontinuerlig solenergi och inget sötvattenbehov i drift, men tvingar hela miljö- och kostnadsnotan framåt till raketstarter, radiatorarea och oreparerbar hårdvara.",
+    "begransning": "Ingen av operatörerna har ännu publicerat oberoende mätdata för långvarig kylning, strålningsfel eller optisk bandbredd i flersatellitskalor – och Starclouds enda experimentsatellit fick ett extra felrapporteringsvillkor."
+  },
+  "forlopp": {
+    "rubrik": "Tidslinje och nyckelröster",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "September 2024",
+        "rubrik": "Starcloud publicerar sitt vitpapper",
+        "text": "Bolaget (då Lumen Orbit) skissar [[0,002 USD/kWh|sc-wp-cost]] vid [[cirka 30 USD/kg uppskjutning|sc-wp-launch]] och en [[4×4 km solfångare för 5 GW|sc-wp-array]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "25 november 2026",
+        "rubrik": "FCC godkänner SpaceX Starmind",
+        "text": "DA 26-1273 ger SpaceX ram för [[1 000 000 satelliters reserv-TT&C|sc-sx-grant]] med [[efterskänkt borgenkrav|sc-sx-bond-waived]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "30 november 2026",
+        "belagg": "sc-swf-filing"
+      },
+      {
+        "slag": "handelse",
+        "datum": "1 december 2026",
+        "rubrik": "Nvidia och SpaceX lanserar Kyber Galaxy",
+        "text": "Rymdversionen av Vera Rubin NVL72 presenteras för Starmind med [[72 Rubin-GPU:er och 36 Vera-CPU:er|sc-nv-kyber]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "1 december 2026",
+        "belagg": "sc-nv-musk"
+      },
+      {
+        "slag": "rost",
+        "datum": "29 december 2026",
+        "belagg": "sc-ds-hartley"
+      },
+      {
+        "slag": "handelse",
+        "datum": "31 december 2026",
+        "rubrik": "FCC godkänner Starcloud DA 26-1400",
+        "text": "Villkorat tillstånd för [[88 000 satelliters reserv-TT&C|sc-fcc-grant]] med [[extra felrapporteringsvillkor efter Starcloud-1|sc-fcc-anomaly]]."
+      }
+    ]
+  },
+  "fragor": [
+    "Vilka specifika anomalier drabbade experimentsatelliten Starcloud-1, och hur bekräftar bolaget att de åtgärdas innan uppskalning?",
+    "Vad förklarar att Starclouds egen energikostnadsuppskattning mer än fördubblades från ~0,002 USD/kWh (2024) till ~0,005 (november 2026, utan utskriven enhet)?",
+    "Tvingar DarkSkys, Environment Americas och PEER:s omprövningsbegäran FCC att införa samlad NEPA- eller kollisionsprövning för megakonstellationer?",
+    "Vilka verkliga siffror gäller för Kyber Galaxys TDP, minnesbandbredd, strålningsskydd och optisk prestanda i omloppsbana – och når uppskjutningspriset någonsin under 100 USD/kg?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna. Varje markerat påstående har ett ordagrant utdrag ur källan. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-02",
+      "text": "Faktagranskning före publicering: korrigerade maskinkontrollfynd för gq-prior-val och sc-fcc-no-aggregate, skapade belägg för paneldatumet (sc-fcc-adopted), anropssignal (sc-fcc-callsign), noll i normalläge i Ka-bandet (sc-fcc-kaband-zero), NEPA-motiveringen (sc-fcc-nepa-caveat), svärm-MFU (sc-hc-mfu-swarm) och DarkSky-omprövningen (sc-ds-petition), korrigerade avsändare i sc-fcc-kaband-200 samt lade till förbehåll om Starclouds interna kostnads- och vattenskillnader, McCalips vertikala integrationsförbehåll och enhet på Orbital LCOE-panelen."
+    },
+    {
+      "datum": "2027-01-02",
+      "text": "Första versionen publicerad utifrån FCC:s beslut DA 26-1400 och DA 26-1273, Starclouds vitpapper och blogg, Andrew McCalips kostnadsmodell, HotCarbon '26 (arXiv:2606.26150v2), Nvidias och EnduroSats pressmeddelanden samt yttranden från Secure World Foundation och DarkSky International."
+    }
+  ]
+}

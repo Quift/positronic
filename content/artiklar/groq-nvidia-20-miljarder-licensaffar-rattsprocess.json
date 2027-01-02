@@ -1,0 +1,161 @@
+{
+  "slug": "groq-nvidia-20-miljarder-licensaffar-rattsprocess",
+  "led": "marknad",
+  "profiler": [],
+  "etikett": "Bolagsstyrning",
+  "rubrik": "Groq ber domstol avvisa tvist om Nvidias 20-miljarders licensaffär",
+  "ingress": "Groq uppmanar Delaware Court of Chancery att avvisa en grupptalan från två tidigare ingenjörer som hävdar att Nvidias licensavtal i praktiken var en försäljning utan föregående aktieägaromröstning. Fallet sätter ljuset på hur AI-branschens så kallade licens-acquihires prövas både bolagsrättsligt och konkurrensrättsligt. Utfallet kan bli vägledande för om styrelser kan runda ägarinflytande genom att dela upp affärer i flera steg.",
+  "kort": "Ingenjörerna kallar affären en dold försäljning medan federala myndigheter skärper tonen.",
+  "publicerad": "2027-01-02",
+  "uppdaterad": "2027-01-02",
+  "instrument": {
+    "typ": "panel",
+    "titel": "Groqs värderingar och affärens delar (miljarder USD)",
+    "rutor": [
+      {
+        "namn": "Licens",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.85,
+          "min": "0",
+          "max": "20 mdr USD"
+        },
+        "varde": "17 mdr",
+        "under": "Plus 3 mdr i aktier",
+        "belagg": "gq-deal-terms"
+      },
+      {
+        "namn": "Före affär",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.345,
+          "min": "0",
+          "max": "20 mdr USD"
+        },
+        "varde": "6,9 mdr",
+        "under": "Värdering sep 2025",
+        "belagg": "gq-prior-val"
+      },
+      {
+        "namn": "LLC-värde",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.175,
+          "min": "0",
+          "max": "20 mdr USD"
+        },
+        "varde": "3,5 mdr",
+        "under": "Kapitalrunda aug 2026",
+        "belagg": "gq-llc-val"
+      },
+      {
+        "namn": "Omröstning",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "I efterhand",
+        "under": "Sex veckor efter avslut",
+        "belagg": "gq-ratification"
+      }
+    ],
+    "not": "Siffror återgivna ur Tom's Hardwares genomgång av Groqs avvisningsyrkande och stämningsansökan (2027-01-02)."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "Enligt domstolshandlingar som offentliggjordes denna vecka, återgivna av Tom's Hardware med hänvisning till Financial Times, ber AI-chipbolaget Groq domstolen i Delaware att avvisa en föreslagen grupptalan kring [[Nvidias 20-miljardersuppgörelse från december 2025|gq-deal-terms]]. Bakom stämningen står två tidigare Groq-ingenjörer och aktieägare, [[Benjamin Serebrin och Joshua Rubin, som lämnade in talan i slutet av september|gq-suit-filing]]. Kärnfrågan är om licens- och rekryteringsaffärer – så kallade reverse acquihires – kan genomföras utan att aktieägarna får rösta i förväg."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Licens på papperet, flytt av kärntruppen"
+    },
+    {
+      "typ": "text",
+      "text": "Upplägget bestod av [[17 miljarder USD för en licens till Groqs LPU-teknik samt 3 miljarder USD i Nvidia-aktier|gq-deal-terms]] avsatta för anställda som gick över. På papperet behöll Groq rättigheterna att licensiera tekniken till andra, men enligt stämningsansökan blev [[lite kvar i praktiken när mellan 150 och 200 ingenjörer samt grundaren och vd:n Jonathan Ross migrerade till Nvidia|gq-migration]]."
+    },
+    {
+      "typ": "text",
+      "text": "Kärandena hänvisar till Delawares bolagsrätt, där [[majoriteten av aktieägarna måste godkänna försäljning av alla eller i huvudsak alla tillgångar|gq-delaware-law]]. De pekar också på att [[aktieägarnas skriftliga ratificering den 4 februari kom sex veckor efter att affären avslutats|gq-ratification]], när den enligt dem inte längre kunde rivas upp."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Groqs försvar: skilda steg och 2,5× pris"
+    },
+    {
+      "typ": "text",
+      "text": "Groq tillbakavisar att transaktionen var en samlad försäljning. I avvisningsyrkandet argumenterar bolaget att det rörde sig om flera separata beslut där [[varje steg godkändes separat av en annorlunda sammansatt styrelse under åtta månader och ratificerades av aktieägarna|gq-defense]]."
+    },
+    {
+      "typ": "text",
+      "text": "På prisfrågan hävdar Groq att styrelsen drev upp Nvidia till 17 miljarder USD – [[nästan 2,5 gånger bolagets värdering på cirka 6,9 miljarder USD i september 2025|gq-prior-val]]. Kärandena riktar dock skarp kritik mot slututbetalningen när bolaget ombildades till ett LLC i juni 2026: de kallar den en undervärdering med hänvisning till att [[LLC:t värderades till 3,5 miljarder USD mindre än två månader senare|gq-llc-val]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Konkurrensmyndigheter kliver in i gråzonen"
+    },
+    {
+      "typ": "text",
+      "text": "Rättsprocessen utspelar sig samtidigt som amerikanska tillsynsmyndigheter snävar åt spelreglerna för licens-acquihires. Den 17 december 2026 slog FTC och justitiedepartementet (DOJ) fast att [[upplägg som kombinerar tekniklicens med rekrytering av nyckelpersonal normalt ska behandlas som tillgångsförvärv|gq-ftc-doj]], även när licensen är icke-exklusiv."
+    },
+    {
+      "typ": "text",
+      "text": "Det uttalandet gäller federal konkurrensrätt och nämner inte Groq eller Nvidia vid namn, men förstärker bilden av en växande styrningsrisk i AI-sektorn. Samtidigt kvarstår en paradoxal affärsbild: [[Groq drivs nu främst som ett AI-molnbolag, och nye vd:n Sachin Gupta uppger att bolaget under 2027 ska installera Nvidias Groq 3 LPX-system|gq-lpx-cloud]] – alltså Nvidias version av Groqs egen ursprungsteknik."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Därför spelar prejudikatet roll utanför Delaware"
+    },
+    {
+      "typ": "text",
+      "text": "Målet har ännu inte avgjorts, men stämningen riktar sig uttryckligen mot Groq, dess dåvarande styrelseledamöter och dess tidigare president – inte mot Nvidia. Kärandena begär att domstolen ska ogiltigförklara licensen eller döma ut skadestånd samt kräva tillbaka fördelar som insiders påstås ha fått. För investerare, anställda med personaloptioner och konkurrenter även i Europa blir frågan principiell: när ett stort techbolag köper kärnteknik och nyckelpersonal via licensavtal riskerar minoritetsägare och anställda att förlora sitt skydd vid ägarförändring, samtidigt som konkurrensmyndigheter får svårare att pröva affärerna innan de är genomförda."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Turerna i Groq–Nvidia-affären",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "24 december 2025",
+        "rubrik": "Licens- och aktieavtal sluts",
+        "text": "Nvidia avtalar [[17 miljarder USD i licensavgift och 3 miljarder USD i aktier|gq-deal-terms]] till anställda."
+      },
+      {
+        "slag": "handelse",
+        "datum": "4 februari 2026",
+        "rubrik": "Aktieägare ratificerar i efterhand",
+        "text": "Godkännandet sker [[sex veckor efter att licensen stängdes|gq-ratification]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "22 juni 2026",
+        "rubrik": "Ombildning till LLC och slututbetalning",
+        "text": "Återstående aktier löses in; kort därefter [[värderas LLC:t till 3,5 miljarder USD|gq-llc-val]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "17 december 2026",
+        "rubrik": "FTC och DOJ varnar för ”reverse acquihires”",
+        "text": "Myndigheterna behandlar dem normalt som [[tillgångsförvärv även vid icke-exklusiv licens|gq-ftc-doj]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "Januari 2027",
+        "rubrik": "Groq begär avvisning i Delaware",
+        "text": "Bolaget hävdar [[separata steg och pris långt över värderingen i september 2025|gq-defense]]."
+      }
+    ]
+  },
+  "fragor": [
+    "Kommer Delaware Court of Chancery att bedöma stegen från december 2025 till sommaren 2026 som separata transaktioner eller som en enda sammanhållen försäljning?",
+    "Vilka följder får ett eventuellt prejudikat för andra AI-labb och chipbolag som använt licens-acquihires i stället för traditionella uppköp?",
+    "Vad blir nästa steg i DOJ:s rapporterade informationsbegäran mot Nvidia om Groq-upplägget?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällan. Varje markerat påstående har ett ordagrant utdrag i beläggregistret. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-02",
+      "text": "Brief publicerad utifrån Tom's Hardwares rapportering om Groqs avvisningsyrkande (med hänvisning till Financial Times)."
+    }
+  ]
+}

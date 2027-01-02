@@ -1,0 +1,152 @@
+{
+  "slug": "google-ftc-1-miljard-forlikning-gemini-skolor",
+  "led": "makt",
+  "profiler": [
+    "google"
+  ],
+  "etikett": "Reglering & samtycke",
+  "rubrik": "Google betalar 1 miljard dollar i FTC-förlikning om Gemini i skolor",
+  "ingress": "Efter ett klagomål från amerikanska FTC ingår Google den hittills största förlikningen under barnskyddslagen COPPA – 1 miljard USD – och tvingas låta skolor använda Google Search utan Gemini. Myndigheten hänvisar till interna Google-meddelanden där samtycke beskrivs som ett ”farthinder” i AI-kapplöpningen. Uppgörelsen markerar ett tydligt skifte från frivilliga löften till verkställbara krav mot techbolagens standardval.",
+  "kort": "99 procent av övervakade barnkonton höll Gemini avstängt när det inte var standard.",
+  "publicerad": "2027-01-02",
+  "uppdaterad": "2027-01-02",
+  "instrument": {
+    "typ": "panel",
+    "titel": "FTC-uppgörelsen i siffror",
+    "rutor": [
+      {
+        "namn": "Förlikning",
+        "matare": {
+          "slag": "lampa",
+          "pa": true
+        },
+        "varde": "1 mdr USD",
+        "under": "Största COPPA-uppgörelsen",
+        "belagg": "gf-settlement-size"
+      },
+      {
+        "namn": "Kvar avstängt",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.99,
+          "min": "0 %",
+          "max": "100 %"
+        },
+        "varde": "99 %",
+        "under": "Övervakade barnkonton · maj 2026",
+        "belagg": "gf-child-99"
+      },
+      {
+        "namn": "Läste mejlet",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.25,
+          "min": "0 %",
+          "max": "100 %"
+        },
+        "varde": "~25 %",
+        "under": "Av 1 milj skoladministratörer",
+        "belagg": "gf-admin-email"
+      },
+      {
+        "namn": "Sök utan AI",
+        "matare": {
+          "slag": "lampa",
+          "pa": true
+        },
+        "varde": "Tvingas",
+        "under": "Skolor får välja bort Gemini",
+        "belagg": "gf-settlement-size"
+      }
+    ],
+    "not": "Samtliga uppgifter hämtade ur The Guardians genomgång av FTC:s klagomål och förlikning (2026-12-31)."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "Google går med på att betala [[1 miljard USD i en förlikning med amerikanska Federal Trade Commission (FTC) – den i särklass största uppgörelsen under lagen COPPA|gf-settlement-size]]. Som en del av uppgörelsen tvingas bolaget dessutom låta skolor köra en version av Google Search utan Gemini och AI Overviews. Domen synliggör vad som händer när tillsynsmyndigheter skiftar från frivilliga säkerhetsåtaganden till hårda ingrepp mot standardinställningar som rundar samtycke."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Från frivilligt till ”farthinder”"
+    },
+    {
+      "typ": "text",
+      "text": "Kärnan i FTC:s klagomål från den 16 december 2026 är hur Google drev igenom AI för barn under 13 och skolelever för att snabba på tillväxten. Enligt myndigheten beskrev anställda i intern kommunikation [[samtycke som ett ”farthinder” som skulle sakta ned användartillväxten|gf-speed-bump]]."
+    },
+    {
+      "typ": "text",
+      "text": "Googles egna siffror i klagomålet förklarar varför bolaget drev igenom standardaktivering. När Gemini först fanns tillgängligt frivilligt för äldre elever i slutet av läsåret 2024/2025 använde [[högst 16 000 elever tjänsten – av 170 miljoner elever och lärare i Google Workspace for Education|gf-16k-students]]. Och när bolaget i oktober 2025 slog av Gemini som standard på övervakade barnkonton [[förblev tjänsten avstängd på 99 procent av kontona ännu i maj 2026|gf-child-99]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Sommarmejlet och ultimatumet i november"
+    },
+    {
+      "typ": "text",
+      "text": "I juni 2025 mejlade Google [[1 miljon skoladministratörer om att elever som standard skulle kunna chatta med Gemini, men enligt FTC läste bara cirka en fjärdedel utskicket|gf-admin-email]] när skolåret redan höll på att avslutas. Spänningen briserade i november 2026 när Google meddelade att [[skolor som valde bort AI-verktygen inte skulle få använda Google Search alls|gf-nov-ultimatum]] med motiveringen att AI var för djupt inbäddad."
+    },
+    {
+      "typ": "text",
+      "text": "Motreaktionen blev snabb. New Yorks borgmästare Zohran Mamdani införde ett [[ettårigt AI-moratorium i förskoleklass till årskurs 8|gf-nyc-moratorium]] och anklagade bolaget för att utnyttja monopolmakt. Googles talesperson Jose Castaneda svarar att [[FTC plockat ut citat selektivt och att bolaget inte delar myndighetens bild av sina säkerhets- och integritetsprocesser|gf-google-reply]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Skarpare spelregler även utanför USA"
+    },
+    {
+      "typ": "text",
+      "text": "Enligt Tracy Pizzo, tidigare chef för Responsible AI på Google, visar strategin hur barn- och elevprodukter låter bolaget [[nå användare som i teorin saknar eget val|gf-pizzo]]. Common Sense Medias vd Jim Steyer kallar uppgörelsen [[en vändpunkt där techbolagen underskattat allmänhetens motstånd|gf-steyer]]."
+    },
+    {
+      "typ": "text",
+      "text": "Trots att COPPA är amerikansk lag pekar utgången på en princip som skär rakt in i europeisk och svensk skolupphandling. När leverantörer hävdar att generativa AI-funktioner är för djupt inbyggda för att stängas av i kärntjänster som sök eller kontorssviter, visar FTC-uppgörelsen att sådana tekniska argument kan falla snabbt under politiskt och juridiskt tryck. För offentliga upphandlare, skolhuvudmän och dataskyddsombud blir den viktigaste lärdomen att kräva uttryckliga standardlägen där AI är avstängd vid leverans, samt tydliga avtalsvillkor för hur data från minderåriga och elever får behandlas. Google svarade i samband med uppgörelsen att man ska ge skolor och familjer större kontroll, men debatten lär nu flyttas vidare till hur standardval utformas i övriga globala AI-produkter."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Vägen till miljardförlikningen",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "Juni 2025",
+        "rubrik": "Sommarmejl till 1 miljon skoladministratörer",
+        "text": "Enligt FTC [[läser endast omkring en fjärdedel utskicket|gf-admin-email]] om att Gemini aktiveras som standard."
+      },
+      {
+        "slag": "handelse",
+        "datum": "Oktober 2025",
+        "rubrik": "AI stängs av som standard för barnkonton",
+        "text": "I maj 2026 har [[99 procent av de övervakade kontona fortfarande Gemini avstängt|gf-child-99]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "November 2026",
+        "rubrik": "Ultimatum om Google Search",
+        "text": "Google uppger att skolor som väljer bort AI [[inte kan använda Google Search alls|gf-nov-ultimatum]]; New York inför moratorium."
+      },
+      {
+        "slag": "handelse",
+        "datum": "16 december 2026",
+        "rubrik": "FTC lämnar in klagomål och förlikning",
+        "text": "Uppgörelsen på [[1 miljard USD inkluderar Search utan Gemini för skolor|gf-settlement-size]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "31 december 2026",
+        "belagg": "gf-pizzo"
+      }
+    ]
+  },
+  "fragor": [
+    "Kommer Google att erbjuda motsvarande AI-fria version av Google Search även till europeiska och svenska skolor utan krav från myndigheter?",
+    "Hur kontrollerar FTC att Google faktiskt skiljer ut AI Overviews från elevkonton i praktiken?",
+    "Blev 1 miljard USD en tillräckligt hög prislapp för att ändra standardvalstrategin även i konsumentprodukter för vuxna?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällan. Varje markerat påstående har ett ordagrant utdrag i beläggregistret. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-02",
+      "text": "Brief publicerad utifrån The Guardians rapportering om FTC:s klagomål och miljardförlikning."
+    }
+  ]
+}

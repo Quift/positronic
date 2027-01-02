@@ -1,0 +1,138 @@
+{
+  "slug": "anthropic-claude-desktop-integritet-grupptalan",
+  "led": "makt",
+  "profiler": [],
+  "etikett": "Klienttelemetri",
+  "rubrik": "Grupptalan mot Anthropic om dold telemetri i Claude Desktop",
+  "ingress": "Två Claude-användare har lämnat in en föreslagen grupptalan på 56 sidor mot Anthropic efter att bolaget utan samtycke aktiverat telemetrikomponenten Umber Finch i Claude Desktop. Anthropic uppger att testet kördes på färre än 10 procent av kontona för att motverka bedrägerier, men medger samtidigt att koden var bredare än vad testet krävde. Målet blottar spänningen mellan aggressivt missbruksskydd och användarnas rätt till insyn i AI-skrivbordsappar.",
+  "kort": "Stämningen pekar på 11 rättsliga grunder, samtidigt som Sift-kritiken fortsätter.",
+  "publicerad": "2027-01-02",
+  "uppdaterad": "2027-01-02",
+  "instrument": {
+    "typ": "panel",
+    "titel": "Umber Finch: omfattning och stämningsläget",
+    "rutor": [
+      {
+        "namn": "Andel konton",
+        "matare": {
+          "slag": "visare",
+          "lage": null,
+          "min": "0 %",
+          "max": "10 %"
+        },
+        "varde": "< 10 %",
+        "under": "Exakt siffra ej angiven",
+        "belagg": "uf-anthropic-response"
+      },
+      {
+        "namn": "Samtycke",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Saknades",
+        "under": "Ingen fråga före start",
+        "belagg": "uf-anthropic-response"
+      },
+      {
+        "namn": "Team/Enterprise",
+        "matare": {
+          "slag": "lampa",
+          "pa": false
+        },
+        "varde": "Undantagna",
+        "under": "Gällde konsumentkonton",
+        "belagg": "uf-exclusions"
+      },
+      {
+        "namn": "Åtalspunkter",
+        "matare": {
+          "slag": "lampa",
+          "pa": true
+        },
+        "varde": "11 punkter",
+        "under": "56 sidor · 30 dec 2026",
+        "belagg": "uf-counts"
+      }
+    ],
+    "not": "Anthropic uppger ”fewer than 10%” av alla konton 15–27 december 2026. Visaren lämnas olåst eftersom exakt andel inte redovisats."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "Den [[30 december 2026 lämnade Ryan Boswell (Texas) och James Downey (Michigan) in en föreslagen grupptalan mot Anthropic|uf-filing]] i Northern District of California. Stämningsansökan omfattar [[56 sidor och 11 rättsliga grunder|uf-counts]] enligt lagstiftning i Kalifornien, Michigan och Texas. Bakgrunden är komponenten Umber Finch – ett dolt telemetriverktyg i Claude Desktop som enligt rapporteringen [[kunde logga hårdvaru-ID, nätverksdetaljer och sessionsaktivitet inklusive musrörelser och tangenttryckningar|uf-capabilities]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Dold telemetri mot missbruksskydd"
+    },
+    {
+      "typ": "text",
+      "text": "Fallet illustrerar en växande konflikt för AI-skrivbordsappar: hur långt leverantörer får gå i jakten på kontofarmar och gråmarknadsåterförsäljare utan att ge användarna tydlig insyn. [[Anthropic hävdar att Umber Finch var ett bedrägeriförebyggande test som kördes på färre än 10 procent av alla Claude-konton den 15–27 december|uf-anthropic-response]], men medger samtidigt att koden var ”bredare än testet krävde” och kunde ge tillgång till data bolaget valde att inte samla in."
+    },
+    {
+      "typ": "text",
+      "text": "Testet upptäcktes först efter att en extern utvecklare uppmärksammade koden på X. Anthropic-medarbetaren Addy Osmani uppgav därefter att komponenten stängts av, men antydde att [[tester kan återupptas om bolaget beslutar att göra det till en del av sitt missbruksskydd|uf-osmani]]. Bolaget har lovat större transparens framöver och meddelar att insamlade data ska raderas, [[med förbehåll för lagstadgad arkivering|uf-exclusions]]."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Vilka konton och villkor som berörs"
+    },
+    {
+      "typ": "text",
+      "text": "Enligt Anthropic omfattades inte Team-, Enterprise- och Government-konton. Också [[stämningen avgränsas till Free-, Pro-, Max- och Ultra-användare i Claude Desktop|uf-classes]], medan rena webb-, mobil- och API-användare undantas."
+    },
+    {
+      "typ": "text",
+      "text": "Grupptalan landar samtidigt i ett känsligt läge för Anthropic. Bolaget möter nämligen [[parallell kritik för att ha styrt användardata till tredjepartstjänsten Sift via dold CNAME-cloaking|uf-sift]]. Därtill visar Anthropics arkiverade integritetspolicy, som trädde i kraft den 10 december 2026, att [[bolaget även efter opt-out använder in- och utdata för modellförbättring om konversationer flaggas för säkerhetsgranskning eller rapporteras|uf-policy-optout]], och att automatiserade AI-system kan granska kontoaktivitet efter potentiell skada."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Vad säkerhets- och IT-chefer bör kontrollera"
+    },
+    {
+      "typ": "text",
+      "text": "För europeiska och svenska organisationer blir skiljelinjen mellan skrivbordsklient och API allt skarpare. En lokalt installerad app som kan ta emot fjärrutlösta telemetrikomponenter ställer helt andra krav på nätverksinsyn, klientstyrning och leverantörsgranskning än ren API-användning i en kontrollerad servermiljö. Även när företagsavtal uttryckligen undantas från ett enskilt test väcker incidenten två praktiska frågor inför 2027: hur tydligt leverantörerna skiljer konsument- från företagskod i gemensamma appar, och hur mycket enhets- och beteendedata som faktiskt krävs för att stoppa kontomissbruk."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Umber Finch och rättsprocessen",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "10 december 2026",
+        "rubrik": "Ny integritetspolicy träder i kraft",
+        "text": "Tydliggör att flaggade konversationer används för [[modellförbättring även efter opt-out|uf-policy-optout]]."
+      },
+      {
+        "slag": "handelse",
+        "datum": "15–27 december 2026",
+        "rubrik": "Umber Finch aktiveras på under 10 procent av kontona",
+        "text": "Körs i Claude Desktop som [[bedrägeritest utan förhandssamtycke|uf-anthropic-response]]."
+      },
+      {
+        "slag": "rost",
+        "datum": "December 2026",
+        "belagg": "uf-osmani"
+      },
+      {
+        "slag": "handelse",
+        "datum": "30 december 2026",
+        "rubrik": "Grupptalan lämnas in i Kalifornien",
+        "text": "[[56 sidor och 11 rättsliga grunder|uf-counts]] omfattande konsumentplaner i Claude Desktop."
+      }
+    ]
+  },
+  "fragor": [
+    "Vilka exakta datapunkter samlade Umber Finch faktiskt in och skickade tillbaka från de drabbade kontona?",
+    "Hur dokumenterar och styrker Anthropic att all insamlad data raderas, och vilken andel hålls kvar under lagstadgad arkivering?",
+    "Blir målet i Kalifornien en prövosten för hur långt AI-klienter får gå med fjärrstyrd telemetri utan uttryckligt användarsamtycke?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällorna. Varje markerat påstående har ett ordagrant utdrag i beläggregistret. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-02",
+      "text": "Brief publicerad utifrån Tom's Hardwares rapportering och Anthropics arkiverade integritetspolicy (2026-12-10)."
+    }
+  ]
+}

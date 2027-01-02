@@ -1,0 +1,155 @@
+{
+  "slug": "epoch-ai-2026-kapacitets-och-benchmark-sammanfattning",
+  "led": "vetenskap",
+  "profiler": [
+    "claude-opus-5-6"
+  ],
+  "etikett": "Kapacitet & mätfel",
+  "rubrik": "Epoch AI: 13 gånger billigare intelligens – men svaga tester döljer farten",
+  "ingress": "Epoch AI:s första årssummering för 2027 visar hur snabbt både förmåga, prisfall och hårdvaruvolym rörde sig under 2026. Samtidigt pekar organisationen på ett återkommande mätfel: ett index fyllt med svagare tester underskattar utvecklingen vid fronten med cirka tre månader. Slutsatsen tvingar både inköpare och beslutsfattare att granska hur tester byggs, inte bara vilket poängtal som toppar listorna.",
+  "kort": "16 av 38 granskade externa benchmarks klassas som bristfälliga av Epoch AI.",
+  "publicerad": "2027-01-02",
+  "uppdaterad": "2027-01-02",
+  "instrument": {
+    "typ": "panel",
+    "titel": "2026 i fyra mätpunkter enligt Epoch AI",
+    "rutor": [
+      {
+        "namn": "Erdős-topp",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.37,
+          "min": "0 %",
+          "max": "100 %"
+        },
+        "varde": "37 %",
+        "under": "Upp från 3 % i sep",
+        "belagg": "ep-erdos"
+      },
+      {
+        "namn": "Prisfall",
+        "matare": {
+          "slag": "lampa",
+          "pa": true
+        },
+        "varde": "13×/år",
+        "under": "Sedan 2023 · Epoch AI",
+        "belagg": "ep-price-decline"
+      },
+      {
+        "namn": "Rubin-skepp",
+        "matare": {
+          "slag": "lampa",
+          "pa": true
+        },
+        "varde": "200 000",
+        "under": "Estimat t.o.m. okt 2026",
+        "belagg": "ep-rubin"
+      },
+      {
+        "namn": "Granskade",
+        "matare": {
+          "slag": "visare",
+          "lage": 0.289,
+          "min": "0",
+          "max": "38"
+        },
+        "varde": "11 av 38",
+        "under": "16 flawed · 11 oklara",
+        "belagg": "ep-reviews"
+      }
+    ],
+    "not": "Samtliga värden avser Epoch AI:s egna sammanställningar och uppskattningar per 2 januari 2027."
+  },
+  "block": [
+    {
+      "typ": "text",
+      "text": "I årets första nyhetsbrev summerar forskningsorganisationen Epoch AI 2026 som ett år där tre frontier-modeller – OpenAI:s GPT-Ada och GPT-6.3 Astra samt Anthropics Opus 5.6 – avslutade året [[inom några få poäng från varandra i toppen av Epoch Capabilities Index (ECI)|ep-three-models]]. På kort tid har flera svåra prov hoppat kraftigt: toppresultatet på [[FrontierMath Erdős steg från 3 procent i september till 37 procent i slutet av december|ep-erdos]], medan andelen lösta uppgifter på långa kodprovet [[MirrorCode gick från 43 procent i juni till 99 procent|ep-mirrorcode]]. Det betyder att mätinstrumenten snabbt tappar upplösning just när beslutsunderlag som mest behöver precision."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Sammanblandade benchmarks snedvrider bilden"
+    },
+    {
+      "typ": "text",
+      "text": "Kärnan i Epoch AI:s genomgång handlar om mätkvalitet och sammanblandade jämförelser. När organisationen byggde om ECI med 19 extra, svagare benchmarks och utan poängtak [[underskattade detta ”naiva” index frontier-förmågan med cirka tre månader|ep-naive-eci]]."
+    },
+    {
+      "typ": "text",
+      "text": "Samma problem märks i organisationens granskning av externa tester: av [[38 granskade benchmarks klassas bara 11 som Verified, medan 16 bedöms som Flawed och 11 saknar tillräcklig publicerad information|ep-reviews]] för en dom. Utan tydliga modellkort, öppna vikter, kontrollerade ablationer eller redovisad hårdvarubudget riskerar jämförelser att dölja både verkliga genombrott och rena metodfel."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Prisfall och mer inferenstid ändrar ekonomin"
+    },
+    {
+      "typ": "text",
+      "text": "Minst lika tung som topplistorna är kostnadskurvan. Enligt Epoch AI har kostnaden för en given AI-kapacitetsnivå [[fallit cirka 13 gånger per år sedan 2023|ep-price-decline]] – fyra gånger snabbare än DNA-sekvensering och sex gånger snabbare än rå beräkningskraft."
+    },
+    {
+      "typ": "text",
+      "text": "Samtidigt går mer kraft till inferens. I ett budgeterat experiment inom forskningsmatematik fann Epoch AI att en [[svärm på 32 agenter löste ungefär lika många problem som en ensam körning med median på 21 dagar|ep-inference-swarm]], men på kortare väggtid. Det understryker att en modells statiska benchmark-poäng inte längre räcker för att förutsäga vad den levererar när budget och parallellism skruvas upp."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Rubin och elnätet sätter den fysiska takten"
+    },
+    {
+      "typ": "text",
+      "text": "På hårdvarusidan uppskattar Epoch AI att Nvidia [[skeppade omkring 200 000 Rubin-GPU:er till och med oktober 2026|ep-rubin]], motsvarande cirka 1,8 miljoner H100. Bolagets AI-chip uppges ha [[förbrukat 6–9 procent av världens EUV-kapacitet 2026, upp från cirka 1 procent 2023|ep-euv]]."
+    },
+    {
+      "typ": "text",
+      "text": "Den praktiska flaskhalsen förblir dock tiden det tar att få igång hallarna. Bland 65 spårade AI-datacenter är [[mediantiden för att nå 100 MW IT-effekt 31 månader|ep-dc-median]], med ett extremt spann från cirka fyra månader till nästan fem år. Det betyder att leverantörernas korta mjukvarucykler krockar med mångåriga bygg- och nätanslutningsprojekt."
+    },
+    {
+      "typ": "rubrik",
+      "text": "Vad som spelar roll för inköpare under 2027"
+    },
+    {
+      "typ": "text",
+      "text": "För europeiska och svenska teknikledare pekar Epoch AI:s genomgång på tre konkreta kontrollpunkter. För det första bör modellval inte avgöras av ett enskilt topptal på ett test som inte klarat oberoende metodgranskning. För det andra blir kostnad per löst uppgift – särskilt när inferensbudgeten växer med agentiska arbetsflöden – ett mer rättvisande mått än pris per token. För det tredje avgör hårdvaruleveranser och elnätskapacitet vilka aktörer som faktiskt kan skala när efterfrågan fortsätter stiga. Medan mjukvarans pris per förmågenivå faller brant, rör sig både mätmetodik och fysisk utbyggnad på helt andra tidsskalor."
+    }
+  ],
+  "forlopp": {
+    "rubrik": "Mätpunkter under 2026",
+    "poster": [
+      {
+        "slag": "handelse",
+        "datum": "Juni 2026",
+        "rubrik": "MirrorCode lanseras",
+        "text": "Bästa modellen löser initialt [[43 procent av uppgifterna|ep-mirrorcode]], jämfört med 99 procent vid årsskiftet."
+      },
+      {
+        "slag": "handelse",
+        "datum": "September 2026",
+        "rubrik": "Erdős på 3 procent och Benchmark Reviews startas",
+        "text": "Startpunkten före språnget till [[37 procent i december|ep-erdos]] och starten för granskningen av 38 externa tester."
+      },
+      {
+        "slag": "handelse",
+        "datum": "Oktober 2026",
+        "rubrik": "Rubin-skeppningar når uppskattade 200 000",
+        "text": "Motsvarande cirka [[1,8 miljoner H100-ekvivalenter|ep-rubin]] enligt Epoch AI:s hårdvarumodell."
+      },
+      {
+        "slag": "handelse",
+        "datum": "2 januari 2027",
+        "rubrik": "The Epoch Brief summerar året",
+        "text": "Redovisar [[tre månaders underskattning|ep-naive-eci]] i ett index med svagare tester."
+      }
+    ]
+  },
+  "fragor": [
+    "Hur snabbt mättas FrontierMath Erdős och andra nya öppna prov om hoppet på fyra månader upprepas under 2027?",
+    "Hur många av de 11 otillräckligt dokumenterade testerna i Epoch AI:s granskning kan verifieras om leverantörerna öppnar sina protokoll?",
+    "Står sig uppskattningen på 200 000 skeppade Rubin-GPU:er och 6–9 procent EUV-andel när branschdata och leverantörsrapporter för Q4 2026 publiceras?"
+  ],
+  "tillkomst": "Texten är skriven med AI och kontrollerad av AI mot originalkällan. Varje markerat påstående har ett ordagrant utdrag i beläggregistret. Ingen människa har granskat den ännu.",
+  "historik": [
+    {
+      "datum": "2027-01-02",
+      "text": "Brief publicerad utifrån The Epoch Brief - January 2, 2027 (Epoch AI)."
+    }
+  ]
+}
